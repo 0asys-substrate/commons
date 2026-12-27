@@ -366,6 +366,21 @@ w462823502,Centro de salud de San Felipe,12.4447,-86.8814,0,0,1,EONET_20409,"Tel
 w593554301,Hospital Primario de Telica,12.5237,-86.8646,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/593554301
 w683438457,Hospital España de Chinandega,12.6256,-87.1436,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/683438457
 n1423930144,屋久島徳洲会病院,30.4183,130.5867,0,0,0,EONET_20411,"Kikai Volcano, Japan",https://www.openstreetmap.org/node/1423930144
+n14143599006,,-2.028,-78.0695,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/14143599006
+n14163029582,EsValmed,-1.7304,-78.5983,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/14163029582
+n2290364899,Iess Macas,-2.3125,-78.1157,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/2290364899
+n3035724825,Sub Centro de Salud Infa,-2.3083,-78.1166,0,0,1,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/3035724825
+n3575457456,Centro de Salud Chingazo Bajo,-1.6269,-78.5814,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/3575457456
+n4734586927,"Centro de Salud ""Sangay""",-1.7855,-77.9827,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/4734586927
+n6164632085,centro n3,-1.6818,-78.6316,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/6164632085
+n8032482729,Dra. Jessica Minta,-1.6996,-78.6429,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/node/8032482729
+w169496680,Iess Macas,-2.3124,-78.1155,0,0,1,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/169496680
+w170975844,Hospital General de Macas,-2.2827,-78.1247,0,0,1,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/170975844
+w242554704,Subcentro de salud Chambo,-1.7257,-78.598,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/242554704
+w306571045,Hospital Provincial General Docente de Riobamba,-1.682,-78.644,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/306571045
+w747156298,Subentro de salud medico San Luis,-1.7104,-78.6429,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/747156298
+w778704710,,-1.9375,-78.7119,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/778704710
+w954362044,,-1.7915,-78.5792,0,0,0,EONET_4156,"Sangay Volcano, Ecuador",https://www.openstreetmap.org/way/954362044
 n13665962303,subcentro,-0.4247,-77.8452,0,0,0,EONET_4269,"Reventador Volcano, Ecuador",https://www.openstreetmap.org/node/13665962303
 n13676631141,C.S El Chaco,-0.342,-77.8135,0,0,0,EONET_4269,"Reventador Volcano, Ecuador",https://www.openstreetmap.org/node/13676631141
 n13722184786,Medicentro Hermano Pedro,14.5417,-91.417,1,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/13722184786
@@ -740,6 +755,149 @@ w995999556,真栄会新村病院,31.5854,130.5403,0,0,0,EONET_6104,"Aira Volcano
 n2828277446,Puskesmas Lamakera,-8.4331,123.1634,0,0,0,EONET_6470,"Lewotobi Volcano, Indonesia",https://www.openstreetmap.org/node/2828277446
 n3036351674,RSUD Larantuka,-8.3157,123.0152,0,0,0,EONET_6470,"Lewotobi Volcano, Indonesia",https://www.openstreetmap.org/node/3036351674
 w481191701,Rumah Sakit Umum Daerah dr. Hendrikus Fernandez Larantuka,-8.3157,123.0151,0,0,0,EONET_6470,"Lewotobi Volcano, Indonesia",https://www.openstreetmap.org/way/481191701
+n10017098156,Sanatorio El Frutal,14.5253,-90.5518,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/10017098156
+n10038466557,CREFIRE,14.6101,-90.5984,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/10038466557
+n10254080143,Prosaf,14.5261,-90.5881,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/10254080143
+n10286865361,Sanatorio Belén,14.5299,-90.5872,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/10286865361
+n10286919275,Patronato del Diabetico,14.5331,-90.5848,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/10286919275
+n11190663037,Hospital Inside Health,14.5927,-90.5142,1,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/11190663037
+n11254244337,Igss de autonomía consulta externa de enfermedades,14.6041,-90.5279,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/11254244337
+n11254244437,Oftalmó,14.6082,-90.5102,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/11254244437
+n11254244438,Igss zona 9 biopsias,14.6051,-90.5173,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/11254244438
+n12920233463,Zher Medical,14.6117,-90.5097,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/12920233463
+n12954832795,Hospital Miraflores,14.5926,-90.5146,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/12954832795
+n13541951908,BlueMedical,14.5502,-90.4544,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/13541951908
+n13885898035,Centro De Salud,14.7197,-90.6432,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/13885898035
+n13885898047,IGSS,14.7162,-90.6453,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/13885898047
+n13989075033,Hospital Regional de Chimaltenango,14.6367,-90.7991,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/13989075033
+n1466215604,Fundación Pediátrica Guatemalteca,14.6479,-90.5147,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/1466215604
+n1999152313,IGSS,14.6083,-90.5323,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/1999152313
+n2125888877,Clínicas,14.6648,-90.5688,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/2125888877
+n2147082051,Hospital Nacional de Salud Mental Federico Mora,14.6641,-90.4783,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/2147082051
+n2277281681,Centro de Salud,14.5007,-90.9541,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/2277281681
+n2410124789,Centro de Salud,14.6259,-90.4511,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/2410124789
+n2521303877,Centro Médico,14.4802,-90.5335,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/2521303877
+n2632891959,Centro de Salud,14.7446,-91.1543,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/2632891959
+n294933619,Unidad Asistencial,14.7228,-90.6431,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/294933619
+n3610090088,Hospital de Rehabilitación Doctor Jorge Von Ahn,14.6372,-90.5219,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/3610090088
+n3610144954,"APROFAM, zona 5",14.6235,-90.5029,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/3610144954
+n3707166273,Centro Clínico Urgencias Médicas,14.6237,-90.551,1,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/3707166273
+n3928663855,Hospitalito Atitlán,14.6501,-91.2249,1,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/3928663855
+n3936168377,IGSS,14.5645,-90.735,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/3936168377
+n3986834693,Instituto de Cancerología y Hospital Doctor Bernatdeo del Valle S - INCAN,14.6164,-90.541,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/3986834693
+n4076052533,IGSS,14.6267,-91.1451,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4076052533
+n4076052539,Monseñor Gregorio Schaffer,14.6371,-91.149,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4076052539
+n4298911160,Hospital Nacional de Solola Juan de Dios Rodas,14.7643,-91.1766,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4298911160
+n4309601661,Centro Clinico Panajachel Hospitalito,14.7531,-91.1439,1,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4309601661
+n4324630648,Clínica,14.7371,-91.1495,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4324630648
+n4334394300,Visión Integral,14.6066,-90.5238,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4334394300
+n4334398324,Unidad Nacional De Oncologia Pediatrica,14.6118,-90.5439,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4334398324
+n4423012290,"Centro de Salud, zona 3",14.6257,-90.5284,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4423012290
+n4529431489,Hospicio,14.563,-90.6395,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4529431489
+n4587671691,IGSS,14.4791,-90.5362,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4587671691
+n4860498121,IGSS De Jubilados,14.6089,-90.5332,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4860498121
+n4860498122,IGSS De Rehabilitación,14.607,-90.5323,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4860498122
+n4923344722,,14.4718,-90.6388,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4923344722
+n4945112222,UNICAR,14.6114,-90.5435,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/4945112222
+n5045648976,Centro de Salud Zona 1,14.634,-90.5108,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5045648976
+n5150942550,"Centro de Salud, Masagua",14.2054,-90.8465,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5150942550
+n5159116987,Puesto de Salud de la Cruces,14.1142,-91.1515,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5159116987
+n5321054150,Centro de Salud,14.0867,-91.0506,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5321054150
+n5321054156,IGSS La Gomera,14.0836,-91.0512,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5321054156
+n5468094521,APROFAN,14.6421,-90.5205,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5468094521
+n5609773641,Centro de Salud San Pedro Sacatepéquez,14.6872,-90.6469,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/5609773641
+n613379529,Hospital Novicentro,14.6018,-90.5627,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/613379529
+n6486850543,Hospital Nacional Especializado de Villa Nueva,14.5094,-90.6181,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/6486850543
+n6704578085,Liga Guatemalteca del Corazón,14.6347,-90.5182,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/6704578085
+n6704578185,Liga Guatemalteca del Corazón - Central.,14.635,-90.5185,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/6704578185
+n7058767486,Hospital Villa San Francisco,14.5268,-90.5885,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/7058767486
+n7058767491,Hospital,14.521,-90.5748,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/7058767491
+n7058767497,Centro de Salud,14.5257,-90.5876,1,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/7058767497
+n7058767510,Blue Medical,14.5206,-90.5646,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/7058767510
+n7274730385,Centro de Salud,14.6948,-91.2788,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/7274730385
+n775889012,Sanatorio los Pinos,14.5724,-90.5261,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/775889012
+n775902343,Liga Guatemalteca del Corazón,14.5969,-90.5556,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/775902343
+n922956616,Centro Hospitalario La Paz - Zona 10,14.6105,-90.5055,1,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/922956616
+n922963937,Hospital Los Cedros,14.646,-90.5112,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/922963937
+n922998738,Clínicas Multimédica,14.5741,-90.4831,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/922998738
+n923010292,Hospital Santa Margarita,14.6385,-90.5169,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/923010292
+n923432057,Hospital Privado La Asuncion,14.6241,-90.5035,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/923432057
+n923463129,Sanatorio Nuestra Señora de Fátima,14.6023,-90.5425,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/node/923463129
+w1067840253,Hospital Nacional Pedro de Bethancourt,14.5706,-90.7315,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1067840253
+w1084036350,FUNDACION GUATEMALA SANA,14.496,-90.711,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1084036350
+w1106721609,Hospital Modular Zona 11 Instituto Guatemalteco de Seguridad Social,14.6105,-90.5443,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1106721609
+w1125502212,Sumédica / IGSS,14.5285,-90.5906,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1125502212
+w1125891049,"Labsur, S. A.",14.5437,-90.5842,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1125891049
+w1137332921,Hospital Regional de Chimaltenango,14.6365,-90.7989,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1137332921
+w1155911724,Puesto de Salud de San Lucas Sacatepéquez,14.6099,-90.6558,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1155911724
+w117683083,Centro de Salud Santa Elena,14.6655,-90.4715,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/117683083
+w1177982562,Sanatorio Privado El Buen Samaritano,14.819,-90.9159,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1177982562
+w1258438287,Hospital Herrera Llerandi,14.6052,-90.51,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1258438287
+w1360452705,Dana Hospital y Clinicas Veterinarias,14.6131,-90.4828,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1360452705
+w1455013443,Hospital Nasir de Humanity First,14.6488,-90.705,1,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1455013443
+w1458950598,Hospital Distrital Materno Neonatal,14.3247,-91.056,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1458950598
+w1461881591,Puesto de salud,14.8269,-91.0123,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/1461881591
+w233568184,Sanatorio Nuestra Señora del Pilar,14.6097,-90.499,1,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/233568184
+w245726248,Hospital Doctor Rodolfo Robles,14.6073,-90.5594,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/245726248
+w247307069,Hospital infantil Juan Pablo II,14.6393,-90.587,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/247307069
+w303213462,Multimédica Vista Hermosa,14.5822,-90.4848,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/303213462
+w313585834,Hospital Nacional de Chimaltenango,14.6522,-90.8138,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/313585834
+w363401513,"Pediatría de la Unidad Periférica del IGSS, zona 5",14.6279,-90.4952,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/363401513
+w400066008,IGSS,14.6054,-90.5172,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/400066008
+w400891291,Centro Médico,14.6102,-90.5098,1,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/400891291
+w400891972,Hospital Universitario Esperanza,14.6053,-90.509,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/400891972
+w400917746,Clínicas Centro Médico II,14.6105,-90.5107,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/400917746
+w401308812,IGSS,14.6039,-90.528,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/401308812
+w401471533,IGSS Camip 2,14.6152,-90.5111,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/401471533
+w401630884,Hospital Privado Napoles,14.6155,-90.5106,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/401630884
+w402203275,Hospital Hermano Pedro,14.5548,-90.7327,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/402203275
+w402775985,Aprofam,14.3058,-90.7876,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/402775985
+w403124522,Hospital y Clínicas Medica Centro S.A.,14.5039,-90.5651,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/403124522
+w403508300,IGSS,14.4266,-91.157,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/403508300
+w403681321,Centro de Salud Villa Canales,14.4856,-90.5343,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/403681321
+w403899831,"Hospital Nacional, Escuintla",14.287,-90.7723,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/403899831
+w403948865,IGSS Escuintla,14.2952,-90.7822,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/403948865
+w404292730,Policlínicas del IGSS,14.6319,-90.5141,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/404292730
+w404454513,Hospital Yarden,14.6234,-90.5479,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/404454513
+w404466664,Hospital de Diabetes,14.6303,-90.5543,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/404466664
+w405494188,Hospital Santa Rita,14.6409,-90.5187,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/405494188
+w405498926,Hospital Angeles,14.6345,-90.5195,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/405498926
+w405560125,Hospital General San Juan de Dios,14.6395,-90.5209,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/405560125
+w406213988,Polimédica S.C.,14.6082,-90.5865,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/406213988
+w406322639,Hopsital Oftalmológico Municipal de Mixco,14.6293,-90.605,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/406322639
+w406623588,Centro de Salud,14.6667,-90.569,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/406623588
+w406679593,Hospital Virgen de Loreto,14.5727,-90.5341,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/406679593
+w406862685,Area de Salud Guatemala Central,14.6302,-90.5412,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/406862685
+w41405260,Sanatorio Hermano Pedro,14.6032,-90.5597,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/41405260
+w431943870,Hospital Nacional de Solola Juan de Dios Rodas,14.7643,-91.1766,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/431943870
+w441648468,Centro de Salud de La Gomera,14.0866,-91.0508,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/441648468
+w453531432,Centro de Salud,14.7168,-90.7735,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/453531432
+w46929029,Centro de Salud,14.4933,-90.7097,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/46929029
+w475150586,Centro de Atención Permanente,14.7717,-91.2142,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/475150586
+w476397402,Hospital Concepción,14.5465,-90.455,1,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/476397402
+w53542525,Hospital General de Accidentes IGSS 7-19,14.6432,-90.5695,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/53542525
+w550963303,Instituto Guatemalteco de Seguridad Social,14.0832,-91.051,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/550963303
+w572197686,Hospital Carroll Behrhorst,14.6623,-90.8187,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/572197686
+w670772268,CENTRO MEDICO CHIMALTECO,14.6594,-90.8187,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/670772268
+w700247301,IGSS,14.5153,-90.5781,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/700247301
+w719514966,Centro de Salud Tecpan Guatemala,14.761,-90.9926,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/719514966
+w719517047,Hospital de Tecpan,14.7523,-90.9919,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/719517047
+w74187882,Hospital San Vicente,14.6303,-90.5396,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/74187882
+w746722910,Centro de Atención Permanente,14.5722,-90.4972,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/746722910
+w747924515,SantaCatarina+,14.5695,-90.4946,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/747924515
+w755750933,,14.521,-90.5748,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/755750933
+w759647386,Antiguo Hospital,14.7447,-90.8846,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/759647386
+w79842203,IGSS Zona 6,14.6514,-90.4944,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/79842203
+w81398329,Hospital Roosevelt,14.6138,-90.5423,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/81398329
+w921490108,Centro Médico Renacer,14.6297,-90.5748,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/921490108
+w955150316,Sanatorio Monte Verde,14.6493,-90.5794,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/955150316
+w961804932,Sanatorio Las Majadas,14.626,-90.5595,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/961804932
+w963962357,Centro Hospitalario La Paz,14.5856,-90.5187,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/963962357
+w966589641,Sanatorio Monte Real S.A.,14.649,-90.5747,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/966589641
+w987207864,Fundabiem,14.6165,-90.6069,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/987207864
+w987738713,Puesto de Salud Aldea Llano de Animas,14.4582,-90.6004,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/987738713
+w988357955,Instituto Guatemalteco de Seguridad Social IGSS,14.4826,-90.6264,0,0,0,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/988357955
+w988366452,Hospital Nacional de Amatitlán,14.4816,-90.6263,0,0,1,EONET_980,"Fuego Volcano, Guatemala",https://www.openstreetmap.org/way/988366452
 n7458039086,Duff Scott Hospital,-26.8631,26.8026,0,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7458039086
 n7459014797,Life Anncron Hospital,-26.8409,26.6681,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7459014797
 n7459150094,Marmed Klerksdorp,-26.8395,26.6685,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7459150094
@@ -842,6 +1000,7 @@ n775411497,"Ayurvedic Health Centre, Kilar",33.0812,76.4072,0,0,0,EQ1584610,Eart
 n810046393,"Ayurvedic Health Centre, Triloknath",32.6841,76.6959,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/810046393
 w302432572,District Civil Hosptial,32.5588,76.1228,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/way/302432572
 w767444918,"Civil Hospital, Killar",33.0812,76.4069,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/way/767444918
+n12084960436,Беморхонаи марказии ноҳияи Ишкашим ба номи Бораков Султоналӣ,36.7242,71.6109,0,0,0,EQ1584688,Earthquake in Afghanistan,https://www.openstreetmap.org/node/12084960436
 n14127584971,hospital viejo Delfina Torres de Concha,0.9766,-79.6541,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14127584971
 n14138506837,centro de salud,0.5016,-79.4304,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14138506837
 n14277997501,Solca Esmeraldas,0.9258,-79.6604,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14277997501
@@ -862,3 +1021,9 @@ w412779440,Clínica Piedrahíta,0.9654,-79.6515,0,0,1,FL1104167,Flood in Ecuador
 w412802319,,0.9006,-79.7071,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/412802319
 w476963809,Distrito de salud 08D06 Rioverde,1.0743,-79.4122,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/476963809
 w702906482,Centro de Salud Tipo A Chontaduro,0.9304,-79.4351,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/702906482
+n13208798641,Ancien Hopital de Kyabe,9.4532,18.9389,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/node/13208798641
+w203539271,Hôpital Central de Sarh مستشفى صارح المركزي,9.1388,18.3902,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/203539271
+w241995048,Centre de Santé de Maíngara مركز ماينكرا الصحي,9.1175,18.3919,0,0,1,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/241995048
+w769276883,Health District Administration,9.453,18.9385,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/769276883
+w771282609,Baptist Health Center Complex,9.4696,18.9807,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/771282609
+w783977872,Centre de Santé Kemkian,9.1614,18.3654,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/783977872
