@@ -30,6 +30,7 @@ Each address stays the same and always gives the newest data. No account is need
 | File | Contents |
 |---|---|
 | [past-disasters.csv](https://raw.githubusercontent.com/0asys-substrate/commons/main/data/past-disasters.csv) | Disasters since 2001, from GDACS |
+| [flood-rain.csv](https://raw.githubusercontent.com/0asys-substrate/commons/main/data/flood-rain.csv) | Rain each day from 30 days before a flood to a week after. Being filled in, current and serious floods first |
 | [events-now.csv](https://raw.githubusercontent.com/0asys-substrate/commons/main/data/events-now.csv) | Current events |
 | [earthquakes.csv](https://raw.githubusercontent.com/0asys-substrate/commons/main/data/earthquakes.csv) | Earthquakes of magnitude 4.5 and up |
 | [hospitals.csv](https://raw.githubusercontent.com/0asys-substrate/commons/main/data/hospitals.csv) | Hospitals within 50 km of an event, and which facts are filled in |
@@ -44,6 +45,7 @@ In Google Sheets: `=IMPORTDATA("address")`. In Python: `pandas.read_csv("address
 | `event` | Disasters and active volcanoes, with when each began |
 | `event_change` | Every change of an event's alert level or severity, from 27 December 2026 |
 | `past_event` | Disasters since 2001 |
+| `flood_rain` | Rain before each flood, day by day, and the usual amount for serious and recent ones |
 | `past_year` | Which past years have been collected |
 | `quake` | Earthquakes of magnitude 4.5 and up, kept for one year |
 | `project` | Volunteer mapping projects |
@@ -61,6 +63,7 @@ The map is at https://commons.0asys.com. It has a 90-day timeline, and each plac
 - Past disasters come from the GDACS archive. It starts at a different year for each kind, and later years are reported more fully, so more records don't have to mean more disasters.
 - Left out of the past list: earthquakes with a green alert (they are in the earthquakes file, for the last months) and wildfires with a green alert (one to two thousand a month).
 - Floods, wildfires and droughts are one point each, at the middle of the area they cover.
+- GDACS can date a flood a few days before its heaviest rain, so the rain file covers the week after as well. The rain comes from a weather model, at one point in the middle of the flooded area. Rain upstream, melting snow and dam failures don't show, and short cloudbursts can be missed. "Usual" is the average of the same dates in the five years before.
 - The earthquake record starts 90 days before collection began, in late September 2026.
 - Only earthquakes of magnitude 4.5 and up are included.
 
@@ -75,7 +78,7 @@ Each source keeps its own terms. Check them before you reuse the data.
 | [USGS](https://earthquake.usgs.gov) | Earthquakes |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Hospitals. © OpenStreetMap contributors, available under the Open Database License |
 | [HOT Tasking Manager](https://tasks.hotosm.org) | Volunteer mapping projects |
-| [Open-Meteo](https://open-meteo.com) | Weather, and place search from [GeoNames](https://www.geonames.org) |
+| [Open-Meteo](https://open-meteo.com) | Weather, rain before floods, and place search from [GeoNames](https://www.geonames.org) |
 | [EOX](https://s2maps.eu) | Map and satellite tiles. Sentinel-2 cloudless 2016, contains modified Copernicus Sentinel data 2016 |
 | [NASA Blue Marble](https://visibleearth.nasa.gov/collection/1484/blue-marble) | Picture on the globe |
 | [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) | Heights and sea floor, from SRTM, GMTED2010, ETOPO1 and other public surveys |

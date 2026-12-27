@@ -25,7 +25,7 @@ On OpenStreetMap, don't guess and don't copy from other maps.
 
 ## What is needed next
 
-- Rain before each flood and dry days before each fire. The Open-Meteo archive has both.
+- Dry days before each fire. The Open-Meteo archive has them, and `collect.mjs` already does the same for rain before floods.
 - A longer earthquake record, so that "more than usual" can be measured.
 - Dated copies of the database that researchers can cite.
 - Hospitals around past disasters, without putting more load on the OpenStreetMap query server.

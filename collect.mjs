@@ -13,6 +13,8 @@ const PROJECTS_PER_RUN = Number(process.env.PROJECTS_PER_RUN ?? 40);
 const HISTORY_DAYS = 90; // earthquakes given to the map's timeline
 const ARCHIVE_FROM = 2001; // GDACS lists nothing earlier
 const ARCHIVE_EVERY_HOURS = 20, ARCHIVE_RECHECK_DAYS = 120; // once a day, look again at recent months: GDACS corrects them
+const RAIN_CALLS_PER_RUN = Number(process.env.RAIN_CALLS_PER_RUN ?? 1500); // Open-Meteo allows 10,000 a day; four runs use 6,000 at most
+const RAIN_DAYS = 30, RAIN_AFTER = 7, RAIN_NORMAL_YEARS = 5; // the week after counts too: GDACS often dates a flood a few days before its main rain
 const EVENT_KEEP_HOURS = 48; // an event leaves the map this long after its source stops listing it
 
 const now = new Date().toISOString();
@@ -31,6 +33,8 @@ CREATE TABLE IF NOT EXISTS run(id INTEGER PRIMARY KEY, started TEXT NOT NULL, so
 CREATE TABLE IF NOT EXISTS event_change(event_id TEXT NOT NULL REFERENCES event(id) ON DELETE CASCADE, at TEXT NOT NULL, alert TEXT, severity TEXT, PRIMARY KEY(event_id, at));
 CREATE TABLE IF NOT EXISTS past_event(id TEXT PRIMARY KEY, type TEXT NOT NULL, name TEXT NOT NULL, alert TEXT, started TEXT NOT NULL, ended TEXT, lat REAL NOT NULL, lon REAL NOT NULL,
   severity TEXT, country TEXT, iso3 TEXT, glide TEXT);
+CREATE TABLE IF NOT EXISTS flood_rain(event_id TEXT PRIMARY KEY, start_day TEXT NOT NULL, lat REAL NOT NULL, lon REAL NOT NULL, rain_7d REAL, rain_30d REAL, after_7d REAL,
+  normal_7d REAL, normal_30d REAL, normal_after_7d REAL, daily TEXT NOT NULL, checked TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS past_year(year INTEGER PRIMARY KEY, checked TEXT NOT NULL);
 `);
 // GDACS writes 'Magnitude 0' for events that have no magnitude, such as floods
@@ -202,6 +206,46 @@ await collect('Open-Meteo', async () => {
   return save(wanted, (e, i) => { const c = data[i].current; put.run(e.id, now, c.temperature_2m, c.wind_speed_10m, c.precipitation); });
 });
 
+// Rain in the 30 days up to each flood's first day, and the week after. Each flood is asked for once, current ones first, then serious ones, and the answer is kept.
+// Serious and recent floods also get the usual rain for the same dates: the average of the five years before.
+await collect('Open-Meteo rain archive', async () => {
+  const day = (iso, back = 0, years = 0) => { const d = new Date(iso.slice(0, 10) + 'T00:00:00Z'); d.setUTCFullYear(d.getUTCFullYear() - years); return new Date(+d - back * 864e5).toISOString().slice(0, 10); };
+  const cost = (RAIN_DAYS + RAIN_AFTER) / 14, sum = (list, from, to) => round(list.slice(from, to).reduce((a, b) => a + b, 0), 1), year = new Date(Date.now() - 365 * 864e5).toISOString();
+  // Asked again when GDACS moves the flood, and once more 15 days after the start, when the week after is over and the first weather figures have been corrected.
+  const wanted = db.prepare(`SELECT p.* FROM past_event p LEFT JOIN flood_rain r ON r.event_id=p.id WHERE p.type='FL' AND p.started < ? AND (r.event_id IS NULL OR r.start_day<>substr(p.started,1,10) OR r.lat<>p.lat OR r.lon<>p.lon
+    OR (julianday(r.checked)-julianday(r.start_day) < 15 AND julianday('now')-julianday(r.start_day) >= 15)) ORDER BY EXISTS (SELECT 1 FROM event e WHERE e.id=p.id AND e.last_seen >= ?) DESC, p.alert IN ('Orange','Red') DESC, p.started DESC, p.id`).all(day(now, 1), expired);
+  const windows = [];
+  let spent = 0;
+  for (const e of wanted) {
+    const after = Math.min(RAIN_AFTER, Math.round((Date.parse(day(now, 1)) - Date.parse(day(e.started))) / 864e5)); // a flood that has just begun has fewer days so far
+    const years = e.alert === 'Orange' || e.alert === 'Red' || e.started >= year ? RAIN_NORMAL_YEARS : 0;
+    if (spent + cost * (years + 1) > RAIN_CALLS_PER_RUN) break;
+    spent += cost * (years + 1);
+    windows.push({ e, years, after });
+  }
+  const put = db.prepare('INSERT OR REPLACE INTO flood_rain VALUES(?,?,?,?,?,?,?,?,?,?,?,?)');
+  let done = 0, empty = 0;
+  for (let i = 0; i < windows.length;) {
+    const batch = [], ask = [];
+    while (i < windows.length && ask.length + windows[i].years + 1 <= 60) { const w = windows[i++]; w.at = ask.length; for (let y = 0; y <= w.years; y++) ask.push([w.e.lat, w.e.lon, day(w.e.started, RAIN_DAYS - 1, y), day(w.e.started, -w.after, y), RAIN_DAYS + w.after]); batch.push(w); }
+    const col = n => ask.map(a => a[n]).join(',');
+    const data = [await getJson(`https://archive-api.open-meteo.com/v1/archive?latitude=${col(0)}&longitude=${col(1)}&start_date=${col(2)}&end_date=${col(3)}&daily=precipitation_sum&timezone=GMT`)].flat();
+    if (data.length !== ask.length) throw new Error('Rain answer does not match the places asked for');
+    const rain = data.map((d, n) => { const v = d.daily?.precipitation_sum; return v?.length === ask[n][4] && d.daily.time[0] === ask[n][2] && v.every(x => typeof x === 'number' && x >= 0) ? v : null; });
+    db.exec('BEGIN');
+    for (const { e, years, after, at } of batch) {
+      const own = rain[at], before = rain.slice(at + 1, at + 1 + years);
+      if (!own) { empty++; continue; }
+      const normal = (from, to) => years && before.every(Boolean) ? round(before.reduce((a, v) => a + sum(v, from, to), 0) / years, 1) : null, whole = after === RAIN_AFTER;
+      put.run(e.id, day(e.started), e.lat, e.lon, sum(own, 23, 30), sum(own, 0, 30), whole ? sum(own, 30, 37) : null, normal(23, 30), normal(0, 30), whole ? normal(30, 37) : null, own.map(v => round(v, 1)).join(' '), now);
+      done++;
+    }
+    db.exec('COMMIT');
+    if (i < windows.length) await sleep(15000); // stays under 600 calls a minute
+  }
+  return { records: done, note: `${wanted.length - done} floods still to do${empty ? `, ${empty} without complete figures` : ''}` };
+});
+
 db.exec('DELETE FROM run WHERE id <= (SELECT max(id) FROM run) - 500');
 db.prepare("DELETE FROM quake WHERE time < ?").run(new Date(Date.now() - 365 * 864e5).toISOString());
 
@@ -231,6 +275,9 @@ const csv = (name, rows) => { if (rows.length) writeFileSync(new URL(`data/${nam
 csv('events-now', ev.map(e => ({ id: e.id, kind: KIND[e.t], name: e.n, alert: e.a, started_utc: e.st, last_update: e.d, latitude: e.la, longitude: e.lo, severity: e.s, hospitals_within_50_km: e.ht, source: e.src, report: e.u })));
 csv('past-disasters', db.prepare('SELECT * FROM past_event ORDER BY started, id').all().map(e => ({ id: e.id, kind: KIND[e.type], name: e.name, alert: e.alert, started_utc: e.started, ended_utc: e.ended, latitude: e.lat, longitude: e.lon,
   severity: e.severity, country: e.country, iso3: e.iso3, glide: e.glide, report: `https://www.gdacs.org/report.aspx?eventid=${e.id.slice(2)}&eventtype=${e.type}` })));
+csv('flood-rain', db.prepare("SELECT r.*, p.name, p.alert, p.country, p.iso3 FROM flood_rain r JOIN past_event p ON p.id=r.event_id ORDER BY r.start_day, r.event_id").all().map(r => ({ id: r.event_id, name: r.name, alert: r.alert, first_day: r.start_day, latitude: r.lat, longitude: r.lon, country: r.country, iso3: r.iso3,
+  week_before_mm: r.rain_7d, month_before_mm: r.rain_30d, week_after_mm: r.after_7d, usual_week_before_mm: r.normal_7d, usual_month_before_mm: r.normal_30d, usual_week_after_mm: r.normal_after_7d,
+  daily_from: new Date(Date.parse(r.start_day) - (RAIN_DAYS - 1) * 864e5).toISOString().slice(0, 10), daily_mm: r.daily })));
 csv('earthquakes', db.prepare('SELECT id, time AS time_utc, magnitude, depth_km, place, lat AS latitude, lon AS longitude FROM quake ORDER BY time, id').all());
 csv('hospitals', db.prepare('SELECT h.*, e.name AS event_name FROM hospital h JOIN event e ON e.id=h.event_id ORDER BY h.event_id, h.osm_id').all().map(h => ({ osm_id: h.osm_id, name: h.name, latitude: h.lat, longitude: h.lon, has_phone: h.has_phone, has_beds: h.has_beds,
   has_emergency: h.has_emergency, near_event: h.event_id, near_event_name: h.event_name, openstreetmap: `https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[h.osm_id[0]]}/${h.osm_id.slice(1)}` })));
