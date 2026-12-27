@@ -1,4 +1,168 @@
 osm_id,name,latitude,longitude,has_phone,has_beds,has_emergency,near_event,near_event_name,openstreetmap
+n2828277446,Puskesmas Lamakera,-8.4331,123.1634,0,0,0,EONET_12813,"Lewotolok Volcano, Indonesia",https://www.openstreetmap.org/node/2828277446
+n4677039938,Puskesmas,-8.2307,123.7141,0,0,0,EONET_12813,"Lewotolok Volcano, Indonesia",https://www.openstreetmap.org/node/4677039938
+n5529612065,Rumah Sakit Bukit,-8.3907,123.409,0,0,1,EONET_12813,"Lewotolok Volcano, Indonesia",https://www.openstreetmap.org/node/5529612065
+n8480114206,Rumah Sakit St. Damian,-8.3786,123.4121,0,0,1,EONET_12813,"Lewotolok Volcano, Indonesia",https://www.openstreetmap.org/node/8480114206
+w1026578430,Rumah Sakit Umum Daerah Lewoleba,-8.3593,123.4613,0,0,0,EONET_12813,"Lewotolok Volcano, Indonesia",https://www.openstreetmap.org/way/1026578430
+w287434912,Rumah Sakit St. Damian,-8.3786,123.4121,0,0,1,EONET_12813,"Lewotolok Volcano, Indonesia",https://www.openstreetmap.org/way/287434912
+n10050218355,Issstep,19.0616,-98.3087,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10050218355
+n10169999413,C5i,19.1132,-98.2785,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10169999413
+n10616889225,Sanatorio y Maternidad Guadalupe,19.0672,-98.308,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10616889225
+n10656520219,Central de Médicos San Gabriel,19.065,-98.3097,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10656520219
+n10753994464,urgencias de UMF 12,19.0645,-98.3019,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10753994464
+n10753994465,"umf 012, Clinica 12 Imss",19.0648,-98.3018,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10753994465
+n10753994466,unidad de medicina familiar 12,19.0647,-98.3019,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/10753994466
+n13929476842,Fifty Doctors,19.0204,-98.265,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/13929476842
+n14003724701,Hospital Guadalupe,19.0343,-98.1907,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/14003724701
+n14115825902,Vilaseca Esparza,19.0472,-98.1877,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/14115825902
+n14115825903,Vilaseca Esparza,19.0472,-98.1877,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/14115825903
+n14176027369,Hospital Materno Infantil,19.0596,-98.2307,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/14176027369
+n14444886216,,19.3238,-98.4976,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/14444886216
+n1570740175,Cruz Roja Mexicana Delegación Zacatelco,19.2001,-98.238,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1570740175
+n1570740183,IMSS Unidad Médico Familiar No. 7,19.2149,-98.2413,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1570740183
+n1570740184,ISSSTE Unidad de Medicina Familiar,19.2061,-98.2492,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1570740184
+n1571942285,Centro de Bienestar IMSS Solidaridad,19.2064,-98.2487,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1571942285
+n1668236317,Hospital Guadalupe,19.0339,-98.1908,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1668236317
+n1739477425,Centro de Salud,19.3203,-98.3086,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1739477425
+n1739477426,Centro de Salud,19.3284,-98.3269,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1739477426
+n1739477427,Centro de Salud,19.3292,-98.305,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1739477427
+n1739477428,Centro de Salud,19.331,-98.3468,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1739477428
+n1739477429,Centro de Salud,19.3339,-98.3357,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1739477429
+n1739477430,Centro de Salud,19.3341,-98.3151,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1739477430
+n1865860578,IMSS Yautepec,18.8871,-99.0636,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1865860578
+n1928447541,Centro de salud,19.0686,-98.3192,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/1928447541
+n2324874934,Hospital General Milpa Alta,19.2008,-99.011,1,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/2324874934
+n2575296335,Centro de Salud,19.0537,-98.4125,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/2575296335
+n2587526190,Clínica de la Policia Municipal Auxiliar,19.0378,-98.1874,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/2587526190
+n2972085296,UMF 571 IMSS (Clínica 1),19.0438,-98.2094,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/2972085296
+n2983675258,Hospital IMSS La Margarita,19.0086,-98.1826,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/2983675258
+n3031658790,Ayuda Psicológica en Línea,18.9769,-98.2142,1,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3031658790
+n3187316332,Hospital de la Mujer,18.9868,-98.2419,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3187316332
+n3187316333,Hospital General de Puebla,18.9866,-98.242,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3187316333
+n3187316334,Laboratorio Estatal de Sangre,18.9858,-98.2425,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3187316334
+n3209780122,Hospital Angelopolitano,19.0322,-98.2154,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3209780122
+n3299762876,Hospital General de Cholula,19.0171,-98.2655,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3299762876
+n3354597890,Clinica de Maternidad Dr. Arenas,19.2548,-98.8925,1,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3354597890
+n356158382,Centro de Salud,19.2933,-98.2467,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/356158382
+n3802810510,ABC Colombres,19.0534,-98.1571,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/3802810510
+n4206935593,Hospital Agua Santa,18.9866,-98.2421,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/4206935593
+n4346701991,Sanatorio Humboldt,19.0453,-98.179,1,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/4346701991
+n4768064956,Hospital San Pablo,19.1265,-98.1999,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/4768064956
+n4768079563,ISSSTEP,19.0229,-98.2021,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/4768079563
+n4825552248,,19.1981,-98.4878,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/4825552248
+n4917829093,,18.9892,-98.236,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/4917829093
+n496687174,,19.3078,-98.9203,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/496687174
+n5120993682,IMSS Clínica Número 34,18.9066,-98.4402,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5120993682
+n5123550769,,19.0365,-98.2022,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5123550769
+n5125680079,,18.8738,-98.7115,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5125680079
+n5203520921,Hospital Christus Muguerza Upaep,19.0453,-98.2049,1,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5203520921
+n5277965494,Unidad Medicina Familiar 11,19.2907,-98.4465,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5277965494
+n5539517222,CENTRO DE SALUD,18.885,-98.6908,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5539517222
+n5800001858,centro de salud temoac,18.7676,-98.7793,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/5800001858
+n6737769585,Hospital General Ixtapaluca Dr Pedro López,19.3199,-98.852,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/6737769585
+n7152131883,Centro de Salud,18.9732,-98.2468,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/7152131883
+n7894554671,HOSPITAL DE TRAUMATOLOGIA,19.084,-98.1825,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/7894554671
+n7906054501,ISSSTE Estancia Infantil No. 67,19.0359,-98.1991,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/7906054501
+n7909102557,hospital de parabrisas,19.0339,-98.213,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/7909102557
+n7909123540,Pascal Hospital & Boutique Matriz,19.0283,-98.2085,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/7909123540
+n8534730990,Cessa,19.2625,-98.5111,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/8534730990
+n8674456196,Hospital Militar,18.8127,-98.9302,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/8674456196
+n9786714028,AS Medical Group,19.0205,-98.2647,1,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/9786714028
+n995703365,Cruz Roja Mexicana,19.2822,-98.4378,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/995703365
+n995703393,Dr Francisco Macías Alonso,19.2823,-98.4371,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/node/995703393
+r7755429,Hospital De S Juan,18.9087,-98.4388,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/relation/7755429
+r8676680,Christus Muguerza Hospital Betania,19.0345,-98.1882,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/relation/8676680
+w1111220703,Hospital San Alejandro,19.0578,-98.2163,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/1111220703
+w1190177382,Centro Mental,19.0696,-98.2764,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/1190177382
+w138157522,,19.3308,-98.3762,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/138157522
+w151396252,Traumatologia y Ortopedia,19.0552,-98.2144,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/151396252
+w151396253,Hospital General Zona Norte de Puebla,19.0786,-98.1843,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/151396253
+w1518562753,Doctor Jonathan Zagoya,19.2388,-98.3111,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/1518562753
+w152849429,Clinica 6 IMSS,19.0658,-98.2169,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/152849429
+w160260016,Hospital Comunitario Villa Vicente Guerrero,19.1186,-98.1716,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/160260016
+w160260017,Hospital Comunitario de Zacatelco,19.203,-98.2491,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/160260017
+w160260021,Hospital General del Nativitas,19.2242,-98.3178,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/160260021
+w187458072,Hospital Ángeles,19.0214,-98.2351,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/187458072
+w187458081,Hospital Puebla,19.0305,-98.2284,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/187458081
+w298609641,Hospital Militar Regional,19.0188,-98.1751,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/298609641
+w312830280,Zona Hospitalaria,18.985,-98.2415,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/312830280
+w32073981,IMSS Hospital General de Zona 1,19.299,-98.2473,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/32073981
+w359905538,,19.0386,-98.3138,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/359905538
+w359906599,Unidad Medica Rural,19.0305,-98.3205,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/359906599
+w362123536,Clinica ISSSTE Capu,19.077,-98.2013,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/362123536
+w366334772,Centro de Salud Santiago Tulyehualco,19.2557,-99.0109,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/366334772
+w380342831,Hospital para el Niño Poblano,19.0344,-98.2447,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/380342831
+w385053013,Beneficencia Española,19.0559,-98.2103,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/385053013
+w418609469,Hospital Psiquiatrico,19.32,-98.9582,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/418609469
+w418995941,HOSPITAL GENERAL,18.8454,-98.9388,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/418995941
+w422771899,IMSS UMF Nº 7,18.9916,-98.2415,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/422771899
+w458138993,IMSS Cuautla,18.811,-98.9492,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/458138993
+w458139008,ISSSTE Cuautla,18.8137,-98.9476,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/458139008
+w467853560,Casa de Salud,18.934,-98.9009,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/467853560
+w526490334,Hospital La Soledad,18.9113,-98.4395,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/526490334
+w526628004,,18.9111,-98.4346,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/526628004
+w526927924,HGZ 5 METEPEC,18.9319,-98.4711,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/526927924
+w527135083,Mexican City Regional,18.8582,-98.4444,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/527135083
+w536854961,IMSS,18.61,-98.4648,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/536854961
+w539263997,,18.6419,-98.3749,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/539263997
+w544186010,CESSA,19.2765,-98.4423,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/544186010
+w546140114,CRIT,19.2928,-98.4388,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/546140114
+w551384435,IMSS AYALA,18.7699,-98.9829,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/551384435
+w553388840,Hospital Materno-Infantil Leona Vicario,19.3063,-98.8599,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/553388840
+w584103365,IMSS San Rafael,19.2063,-98.7689,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/584103365
+w588464578,Centro de Salud T-II Santa Catarina Yecahuizotl,19.3078,-98.9681,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/588464578
+w612060389,Unidad Medica Familiar 87,19.0376,-98.7901,0,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/612060389
+w622801128,ISSEMYM Hospital Regional de Valle de Chalco,19.3022,-98.95,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/622801128
+w625146208,Hospital General de Chalco,19.268,-98.8938,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/625146208
+w625317972,Cruz Roja Mexicana Chalco,19.273,-98.8976,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/625317972
+w627191589,"Hospital y Urgencias ""Dr. Fernando Quiroz""",19.2735,-98.9417,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/627191589
+w627278981,Hospital General de Zona 71,19.26,-98.8935,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/627278981
+w627892271,UMA/MF 180,19.2873,-98.9165,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/627892271
+w628042982,UMF 181,19.2787,-98.9475,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/628042982
+w676402964,Hospital Regional de Alta Especialidad de Ixtapaluca,19.3204,-98.855,1,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/676402964
+w730820775,,19.0338,-98.1908,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/730820775
+w764197132,Protección Civil y Centro Integral DIF,19.207,-98.786,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/764197132
+w768238950,Casa de Salud San Miguel,18.9129,-98.7528,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/768238950
+w787815611,Centro de salud Milpa Alta,19.1973,-99.017,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/787815611
+w868836798,Hospital Materno Infantil Tlahuac,19.265,-98.9981,1,0,1,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/868836798
+w883151107,Cruz Roja Mexicana,19.0482,-98.1879,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/883151107
+w886964801,Hospital Traumatología y Ortopedia,19.0867,-98.1986,1,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/886964801
+w892926431,Hospital Universitario de Puebla,19.0395,-98.2134,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/892926431
+w912241082,,19.1856,-98.2382,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/912241082
+w925059126,,18.6705,-98.8069,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/925059126
+w925404127,,18.851,-98.9361,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/925404127
+w936140210,,18.8127,-98.9302,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/936140210
+w965484516,,18.8553,-98.874,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/965484516
+w96664794,,19.1761,-98.2338,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/96664794
+w96664806,OPD Salud,19.1764,-98.234,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/96664806
+w970275370,,18.8295,-98.9444,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/970275370
+w97564883,Hospital de Especialidades Manuel Avila Camacho (IMSS San José),19.0511,-98.1919,0,0,0,EONET_13342,"Popocatepetl Volcano, Mexico",https://www.openstreetmap.org/way/97564883
+n4959853329,BAM C,10.6203,123.0068,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/node/4959853329
+n7359502953,Dr. Pablo O. Torre Memorial Hospital,10.6825,122.9582,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/node/7359502953
+r18042989,San Carlos City Hospital,10.4941,123.403,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/relation/18042989
+w1086116308,Pacuan Community Primary Hospital,10.0772,123.1559,0,1,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/1086116308
+w1360860052,Hinigaran Community Hospital,10.2711,122.8535,0,0,1,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/1360860052
+w151363652,Riverside Medical Center,10.6831,122.958,1,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/151363652
+w151363653,Riverside Medical Hospital,10.6831,122.9581,0,0,1,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/151363653
+w158171506,Adventist Medical Center - Bacolod,10.6476,122.9495,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/158171506
+w173723685,San Carlos Doctor Hospital,10.491,123.4211,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/173723685
+w284480394,Valladolid District Hospital,10.4486,122.8277,0,0,1,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/284480394
+w289624100,Don Salvador Benedicto Memorial District Hospital,10.4227,122.9139,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/289624100
+w291623265,Governor William Villegas Memorial Hospital,10.1322,123.2769,1,1,1,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/291623265
+w308832184,Bago City Hospital,10.5353,122.8473,1,1,1,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/308832184
+w310683911,Canlaon District Hospital,10.4011,123.2135,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/310683911
+w507866123,Corazon Locsin Montelibano Memorial Regional Hospital,10.6725,122.9507,1,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/507866123
+w507866551,South Bacolod General Hopital,10.6145,122.926,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/507866551
+w507866595,Doctor's Hospital,10.6781,122.9604,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/507866595
+w511885452,Bacolod Queen of Mercy Hospital,10.6899,122.9714,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/511885452
+w519184343,Gov. Valeriano M. Gatuslao Memorial Hospital,10.1168,122.8712,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/519184343
+w519186891,Ignacio Lacson Arroyo Sr. Memorial District Hospital,10.2061,122.9838,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/519186891
+w526755204,Metro Bacolod Hospital and Medical Center,10.6615,122.9847,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/526755204
+w53441367,Doctor's Hospital,10.6781,122.9605,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/53441367
+w768842150,Villanueva Clinical Laboratory,10.6805,122.9542,1,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/768842150
+w777980460,Teresita L. Jalandoni Provincial Hospital,10.8077,122.9772,1,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/777980460
+w800880953,Binalbagan Infirmary,10.1949,122.8598,0,0,1,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/800880953
+w830403523,Allied Care Experts Medical Center (ACEMC) - Bacolod,10.7087,122.9631,0,0,0,EONET_15811,"Kanlaon Volcano, Philippines",https://www.openstreetmap.org/way/830403523
 n3475007567,La Sierra,2.1806,-76.7616,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3475007567
 n3566501760,Hospital Piendamó,2.6488,-76.5364,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3566501760
 n3660282248,Hospital Paispamba,2.2551,-76.6153,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3660282248

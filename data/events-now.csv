@@ -1,10 +1,10 @@
 id,kind,name,alert,started_utc,last_update,latitude,longitude,severity,hospitals_within_50_km,source,report
 EONET_10631,Volcano,"Sheveluch Volcano, Russia",Watch,2024-08-17T00:00:00.000Z,2024-08-17,56.653,161.36,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=300270
 EONET_12367,Volcano,"Kilauea Volcano, Hawaii",Watch,2024-12-23T00:00:00.000Z,2024-12-23,19.421,-155.287,Active volcano,,NASA EONET,https://science.nasa.gov/earth/earth-observatory/restless-kilauea-launches-lava-and-ash/
-EONET_12813,Volcano,"Lewotolok Volcano, Indonesia",Watch,2025-02-19T00:00:00.000Z,2025-02-19,-8.274,123.508,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=264230
-EONET_13342,Volcano,"Popocatepetl Volcano, Mexico",Watch,2025-04-10T00:00:00.000Z,2025-04-10,19.023,-98.622,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=341090
+EONET_12813,Volcano,"Lewotolok Volcano, Indonesia",Watch,2025-02-19T00:00:00.000Z,2025-02-19,-8.274,123.508,Active volcano,6,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=264230
+EONET_13342,Volcano,"Popocatepetl Volcano, Mexico",Watch,2025-04-10T00:00:00.000Z,2025-04-10,19.023,-98.622,Active volcano,132,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=341090
 EONET_15330,Volcano,"Krasheninnikov Volcano, Russia",Watch,2025-08-25T00:00:00.000Z,2025-08-25,54.596,160.27,Active volcano,,NASA EONET,https://science.nasa.gov/earth/earth-observatory/krasheninnikova-remains-restless/
-EONET_15811,Volcano,"Kanlaon Volcano, Philippines",Watch,2025-09-10T00:00:00.000Z,2025-09-10,10.4096,123.13,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=272020
+EONET_15811,Volcano,"Kanlaon Volcano, Philippines",Watch,2025-09-10T00:00:00.000Z,2025-09-10,10.4096,123.13,Active volcano,26,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=272020
 EONET_16202,Volcano,"Puracé Volcano, Colombia",Watch,2025-12-02T00:00:00.000Z,2025-12-02,2.3095,-76.3948,Active volcano,25,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=351060
 EONET_16203,Volcano,"Ambae Volcano, Vanuatu",Watch,2025-12-03T00:00:00.000Z,2025-12-03,-15.389,167.835,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=257030
 EONET_17165,Volcano,"Mayon Volcano, Philippines",Watch,2026-01-07T00:00:00.000Z,2026-01-07,13.257,123.685,Active volcano,52,NASA EONET,https://science.nasa.gov/earth/earth-observatory/eruption-at-mayon/
@@ -36,7 +36,7 @@ EONET_6369,Volcano,"Ibu Volcano, Indonesia",Watch,2023-06-06T00:00:00.000Z,2023-
 EONET_6452,Volcano,"Dukono Volcano, Indonesia",Watch,2023-11-07T00:00:00.000Z,2023-11-07,1.6992,127.8783,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=268010
 EONET_6462,Volcano,"Marapi Volcano, Indonesia",Watch,2023-12-03T00:00:00.000Z,2023-12-03,-0.38,100.474,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=261140
 EONET_6470,Volcano,"Lewotobi Volcano, Indonesia",Watch,2023-12-28T00:00:00.000Z,2023-12-28,-8.542,122.775,Active volcano,,NASA EONET,https://earthobservatory.nasa.gov/images/153549/mount-lewotobi-laki-laki-spews-ash
-EONET_9679,Volcano,"Suwanosejima Volcano, Japan",Watch,2024-08-02T00:00:00.000Z,2024-08-02,29.638,129.714,Active volcano,,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=282030
+EONET_9679,Volcano,"Suwanosejima Volcano, Japan",Watch,2024-08-02T00:00:00.000Z,2024-08-02,29.638,129.714,Active volcano,0,NASA EONET,https://volcano.si.edu/volcano.cfm?vn=282030
 EONET_980,Volcano,"Fuego Volcano, Guatemala",Watch,2002-01-04T00:00:00.000Z,2002-01-04,14.473,-90.88,Active volcano,,NASA EONET,http://emergency.copernicus.eu/mapping/list-of-components/EMSR289
 EQ1584266,Earthquake,Earthquake in South Africa,Green,2026-12-25T02:47:09.000Z,2026-12-25,-27.0567,26.5181,"Magnitude 4.8M, Depth:10km",14,GDACS,https://www.gdacs.org/report.aspx?eventid=1584266&episodeid=1754352&eventtype=EQ
 EQ1584274,Earthquake,Earthquake in Bolivia,Green,2026-12-25T03:29:13.000Z,2026-12-25,-21.6658,-66.6767,"Magnitude 4.5M, Depth:236.364km",,GDACS,https://www.gdacs.org/report.aspx?eventid=1584274&episodeid=1754361&eventtype=EQ
