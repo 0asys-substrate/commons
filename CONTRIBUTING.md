@@ -1,10 +1,10 @@
 # How to help
 
-You don't have to write code. Pick what suits you.
+You don't have to write code. Pick what suits you. If you would rather give money, [Donate](https://commons.0asys.com/#donate) links to relief and mapping organisations; no money passes through this project.
 
 | What | You need | Where |
 |---|---|---|
-| Trace buildings and roads from satellite pictures | A computer and a free OpenStreetMap account | [Help out](https://commons.0asys.com/#help) lists the projects nearest to today's disasters |
+| Trace buildings and roads from satellite pictures | A computer and a free OpenStreetMap account | [Contribute](https://commons.0asys.com/#help) lists the projects nearest to today's disasters |
 | Fill in a hospital's phone, beds or emergency care | To know the place, or the hospital's own website, and a free OpenStreetMap account | Open a place on [the map](https://commons.0asys.com) and choose Edit beside the hospital |
 | Suggest a public source | The link, and a free GitHub account | [Suggest data](https://github.com/0asys-substrate/commons/issues/new?template=suggest-data.yml) |
 | Report a mistake | A free GitHub account | [Report a mistake](https://github.com/0asys-substrate/commons/issues/new?template=report-mistake.yml) |
