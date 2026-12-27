@@ -1,0 +1,25 @@
+name: Suggest data
+description: A public source that would help here
+title: "Data: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the source
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it show, and who would use it?
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Which part of the world and which years does it cover?
+  - type: input
+    id: terms
+    attributes:
+      label: Licence or terms of use
+      description: If you don't know, say so. We check before using it.

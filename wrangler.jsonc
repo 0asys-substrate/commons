@@ -1,0 +1,11 @@
+{
+  // Puts the map online as plain files. The data is read from this repo's data/latest.json, so new data needs no new deploy.
+  "name": "commons",
+  "compatibility_date": "2026-12-01",
+  // only these five files go online
+  "build": { "command": "node -e \"const f=require('fs');f.rmSync('.site',{recursive:true,force:true});for(const x of ['index.html','globe.jpg','globe-height.png','data/latest.json','data/past-disasters.csv'])f.cpSync(x,'.site/'+x)\"" },
+  "assets": { "directory": "./.site" },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "commons.0asys.com", "custom_domain": true }]
+}

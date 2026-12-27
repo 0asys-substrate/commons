@@ -1,0 +1,326 @@
+osm_id,name,latitude,longitude,has_phone,has_beds,has_emergency,near_event,near_event_name,openstreetmap
+n3475007567,La Sierra,2.1806,-76.7616,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3475007567
+n3566501760,Hospital Piendamó,2.6488,-76.5364,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3566501760
+n3660282248,Hospital Paispamba,2.2551,-76.6153,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3660282248
+n3763124111,Hospital Silvia,2.6109,-76.3829,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/3763124111
+n4354003669,Mamá Dominga,2.6314,-76.3434,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/4354003669
+n4514213962,Punto de atención Coconuco,2.3433,-76.4959,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/4514213962
+n4514434154,IPSI Totoguampa,2.5108,-76.4049,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/4514434154
+n5624622437,Espíritu Santo,2.4785,-76.5952,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/5624622437
+n5902456059,Totoguampa,2.6365,-76.5264,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/5902456059
+n5905194389,Clínica de estética dental,2.4475,-76.6255,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/5905194389
+n6506331986,Hospital mama dominga,2.6413,-76.5277,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/6506331986
+n671851434,Clínica La Estancia,2.4507,-76.5972,0,0,1,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/671851434
+n6789228392,Centro de Salud Chapa,2.1934,-76.6324,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/6789228392
+n7237054144,Hospital Isnos,1.9241,-76.2166,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/7237054144
+n7489905185,Puesto de salud loma de la virgen,2.4284,-76.6147,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/7489905185
+n9025695327,Ipsi Minga,2.4549,-76.6018,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/node/9025695327
+w1282851361,Hospital de Purace,2.3827,-76.453,0,0,1,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/1282851361
+w1286846928,Hospital Coconuco,2.3433,-76.496,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/1286846928
+w132381097,Hospital Susana Lopez de valencia,2.4373,-76.6193,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/132381097
+w217701259,Hospital Municipal,2.3543,-76.6858,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/217701259
+w234350984,Toribio Maya,2.4853,-76.5637,0,0,1,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/234350984
+w487236297,Maria Occidente,2.4568,-76.6325,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/487236297
+w519488111,Hospital Cajibío,2.6225,-76.5683,0,0,0,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/519488111
+w525967400,ESE Tierradentro (Oriente) - Inzá,2.5485,-76.062,0,0,1,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/525967400
+w95175556,Hospital Universitario San José,2.4499,-76.5999,0,0,1,EONET_16202,"Puracé Volcano, Colombia",https://www.openstreetmap.org/way/95175556
+n10212070319,Elsenor Infirmary,13.2937,123.7892,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/10212070319
+n10302100702,Lourdes Hospital,13.4221,123.414,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/10302100702
+n10904453815,Buhi Community Hospital,13.4115,123.5124,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/10904453815
+n11337299770,GSAC General Hospital Inc,12.9796,124.0159,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/11337299770
+n4243939525,Jaime B. Berces Memorial Hospital,13.3604,123.7257,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/4243939525
+n4852866321,"Daraga Doctors' Hospital, Inc.",13.1541,123.7108,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/4852866321
+n5080458052,Tabaco Doctor's Infirmary,13.362,123.7314,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/5080458052
+n6433552285,Dr. Erlinda B. Estanislao Memorial Hospital,13.0292,123.4434,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/6433552285
+n8432055017,RHU UMBERG,12.9857,124.007,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/8432055017
+n9403775015,Children of Abraham Puericulture Center,13.1437,123.7279,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/9403775015
+n9454659753,Sts. Peter and Paul Hospital of Sorsogon Inc.,12.9793,124.0159,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/9454659753
+n9459126086,Pantao District Hospital,13.1935,123.3274,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/node/9459126086
+w1005777914,Legazpi City Hospital,13.1454,123.7447,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1005777914
+w1006007676,Cagraray District Hospital,13.3261,123.8795,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1006007676
+w1025967126,,13.1938,123.3278,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1025967126
+w1026040569,Don Alfonso Bichara Memorial Hospital,13.0704,123.6959,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1026040569
+w1080465456,"Zone Medical and Intervention Hospital, Inc.",13.2392,123.5309,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1080465456
+w1097207789,Rapu-Rapu District Hospital,13.1885,124.1318,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1097207789
+w1135915752,Dr. Lorenzo P. Ziga Memorial District Hospital,13.3578,123.7216,1,1,1,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1135915752
+w1135924151,Allied Care Experts Medical Center - Legazpi,13.1586,123.7337,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1135924151
+w1168901788,Donsol District Hospital,12.9121,123.5995,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1168901788
+w1168909248,Castilla District Hospital,12.9803,123.7955,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1168909248
+w1187256678,Ocampo District Hospital,13.5721,123.4176,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1187256678
+w1191170580,Tiwi Doctors Hospital,13.4394,123.6837,0,1,1,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1191170580
+w1204836442,Tigaon Primary Hospital,13.6106,123.4841,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1204836442
+w1302795608,Villanueva-Tanchuling Hospital,13.4188,123.4015,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1302795608
+w1338331146,Manito Municipal Hospital,13.1211,123.8713,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1338331146
+w1339745133,Metro Health Specialists Hospital Inc.,12.9822,124.0242,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1339745133
+w1426525550,Retuerma General Hospital,13.1894,123.6035,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/1426525550
+w163101154,Garcia General Hospital,13.1887,123.602,0,0,1,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/163101154
+w166555909,Josefina Belmonte Duran Albay Provincial Hospital,13.2399,123.5552,0,0,1,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/166555909
+w247912814,Estevez Memorial Hospital,13.1382,123.7409,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/247912814
+w249138505,Ago General Hospital,13.1396,123.7309,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/249138505
+w251116285,Sta Teresita Hospital,13.1386,123.7429,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/251116285
+w274474191,"Albay Doctors Hospital, Inc.",13.1498,123.7533,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/274474191
+w274475182,Sta. Maria Josefa Foundation Hospital,13.413,123.4064,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/274475182
+w274475355,Medical Mission Group Hospital,13.4169,123.3943,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/274475355
+w32481631,University of Santo Tomas - Legazpi Hospital,13.1464,123.735,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/32481631
+w330503423,Abandoned Andres-Maria Rios Memorial,13.33,123.7359,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/330503423
+w344186713,Doctor Amando D. Cope Memorial Hospital,13.361,123.7296,0,0,1,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/344186713
+w387469528,Bicol Regional Hospital and Medical Center,13.1469,123.7244,1,0,1,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/387469528
+w389135639,"Tanchuling General Hospital, Inc.",13.1438,123.7519,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/389135639
+w405837614,Tabaco College Hospital,13.3565,123.7262,1,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/405837614
+w444359724,Cabredo Hospital,13.3563,123.7291,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/444359724
+w572171764,Saint Anthony Infirmary,13.3524,123.687,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/572171764
+w739674385,,12.98,123.8082,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/739674385
+w775136324,Dr. Manuel T. Fuentebella Memorial Hospital,13.6047,123.5207,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/775136324
+w781670408,Sorsogon Medical Mission Group Hospital and Health Services Cooperative,12.9784,123.9871,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/781670408
+w855868932,Dr. Robosa Hospital,13.4523,123.3706,1,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/855868932
+w862064398,Sorsogon Provincial Hospital,12.9834,123.9884,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/862064398
+w867640716,Our Lady Mediatrix Hospital,13.4203,123.4053,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/867640716
+w885969505,Josefina Belmonte Duran Albay Provincial Hospital Polangui Extension,13.2924,123.4904,0,0,0,EONET_17165,"Mayon Volcano, Philippines",https://www.openstreetmap.org/way/885969505
+n6505015087,Hospital,-15.6352,-71.5985,0,0,0,EONET_17166,"Sabancaya Volcano, Peru",https://www.openstreetmap.org/node/6505015087
+n10976155161,Hospitalito Zona 7,12.1684,-86.3431,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/10976155161
+n11336736077,Policlínica (Clínica) Dr. Eduardo Selva. Hospital Carlos Roberto Huembes.,12.1305,-86.3152,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/11336736077
+n11901588969,bodega HCRH,12.1286,-86.3128,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/11901588969
+n12497456558,,11.9057,-86.0728,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/12497456558
+n13592028501,Hospital Veterinarios Asociados,12.0976,-86.2394,1,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/13592028501
+n1719342702,Tanyari,12.1174,-86.2481,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/1719342702
+n1748811798,Hospital Monte España,12.1149,-86.2652,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/1748811798
+n2342008660,Hospital de Especialidades,12.1355,-86.2839,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2342008660
+n2397753644,Centro de salud Primero de Mayo,12.1251,-86.2245,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2397753644
+n2491505142,Puesto de Salud Mártires de Julio,12.1383,-86.2385,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2491505142
+n2539247394,Hospital Cruz Azul,11.9152,-86.1435,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2539247394
+n2609917095,Puesto Médico Comunal,12.1417,-86.2142,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2609917095
+n2633057081,Médicos Unidos,12.1433,-86.2327,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2633057081
+n2782561554,Cruz Roja,12.1248,-86.3107,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2782561554
+n2782561950,Hospital Psiquiátrico Nacional,12.1386,-86.3089,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2782561950
+n2782574038,Centro de Salud Salomón Moreno,12.1056,-86.2225,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/2782574038
+n3323910271,,12.16,-86.2029,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/3323910271
+n3888086356,Puesto de salud de La Villa,11.9827,-86.0789,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/3888086356
+n4144720289,Puesto de Salud Marvin Corrales,11.9025,-86.2574,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/4144720289
+n4193810499,Servicios Médicos Especializados Hospital Carazo,11.8431,-86.1974,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/4193810499
+n4220232489,Centro De Salud Roberto Herrera Rios,12.1364,-86.2672,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/4220232489
+n4297087489,Hospital amistad México Nicaragua,12.0278,-86.2028,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/4297087489
+n5086728399,Colegio Odontológico,12.0854,-86.2675,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/5086728399
+n5171369678,pnc Granada,11.9312,-85.9645,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/5171369678
+n5429410927,,11.8439,-86.1956,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/5429410927
+n5825407453,Abrahante Díaz Clinic,12.1487,-86.2871,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/5825407453
+n5915117187,Farmacia SABA,12.0557,-86.2,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/5915117187
+n6240801591,Centro de Salud Altagracia,12.13,-86.2996,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6240801591
+n6276690649,Centro de Salud Cuajachillo # 2,12.1182,-86.3808,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6276690649
+n6791915892,Bodega Salud Integral,12.1474,-86.2893,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791915892
+n6791915895,Hospital Bolonia,12.1391,-86.2821,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791915895
+n6791915986,Caja (Walquiria),12.1313,-86.3136,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791915986
+n6791915990,meyboll salas (caja),12.1486,-86.2886,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791915990
+n6791915991,Hospital Solidaridad (Consulta Externa),12.1498,-86.2498,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791915991
+n6791916186,Hospital Conchita Palacios,12.1225,-86.2258,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791916186
+n6791916187,,12.1278,-86.2249,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791916187
+n6791916285,MINSA - Adquisición,12.1257,-86.2256,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791916285
+n6791916389,bodega,12.0874,-86.2343,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791916389
+n6791917487,Bodega de Hospital Monte España,12.1139,-86.2652,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791917487
+n6791917492,Regulación de Salud,12.1263,-86.2257,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/6791917492
+n7180000792,Centro de Salud Ticuantepe.,12.0277,-86.2028,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/7180000792
+n7214571468,Centro de Salud Alejandro Dávila Bolaños,11.9852,-86.0998,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/7214571468
+n7560715285,Aldo Chavarría M,12.1402,-86.3084,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/7560715285
+n8790493917,Emergencia Vivían pellas,12.0868,-86.2341,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/8790493917
+n9883611019,Portón Emergencia Hospital Carlos Roberto Huembes,12.1314,-86.3129,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/node/9883611019
+r20440426,Hospital Carlos Roberto Huembes,12.1313,-86.3135,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/relation/20440426
+r20689862,Hospital Amistad Japón-Nicaragua,11.9373,-85.9771,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/relation/20689862
+r2142858,Hospital El Maestro,11.8601,-86.2424,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/relation/2142858
+r3439386,Hospital Cruz Azul,12.1405,-86.2659,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/relation/3439386
+w1015714778,Hospital Dermatológico,12.148,-86.2988,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/1015714778
+w110139036,El Samaritano Centro de Salud (AMOS),12.1168,-86.3323,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/110139036
+w113063252,Hospital Primario Nilda Patricia Velasco,12.1634,-86.3579,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/113063252
+w162783767,Hospital Central de Managua,12.1158,-86.2505,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/162783767
+w170679457,Hospital monte España,12.1835,-86.0959,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/170679457
+w204594790,"Centro de Salud ""Sócrates Flores""",12.1549,-86.2913,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/204594790
+w225061215,Hospital Escuela Manolo Morales,12.1224,-86.246,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/225061215
+w225365885,Hospital Oftalmológico,12.1477,-86.277,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/225365885
+w225366162,Hospital Antonio Lenín Fonseca,12.1487,-86.3118,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/225366162
+w225367293,Hospital Carlos Roberto Huembes,12.1313,-86.3135,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/225367293
+w229346879,Hospital Salud Integral,12.1482,-86.2895,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/229346879
+w231387499,Centro de Salud Primero de Mayo,12.1251,-86.2245,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/231387499
+w239002175,Carlos Marx Hospital,12.1468,-86.2187,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/239002175
+w262313881,"Centro de Salud ""La Villa""",11.9401,-85.9506,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/262313881
+w262907958,Clinica Salud Digna,12.1288,-86.2245,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/262907958
+w263436971,Centro Nacional de Radiologia,12.1222,-86.3048,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/263436971
+w263436976,"Hospital Occidental de Managua ""Dr. Fernando Vélez Paiz""",12.1214,-86.3062,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/263436976
+w281466478,Clínica Atención al Hombre,12.1193,-86.2529,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/281466478
+w306066379,Hospital Santiago,11.8424,-86.201,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/306066379
+w333295052,Hospital Yolanda Mayorga,12.2054,-86.0925,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/333295052
+w333486897,Hospital Solidaridad,12.2011,-86.0962,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/333486897
+w333486898,Hospital Su Medico,12.2012,-86.0967,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/333486898
+w363530474,Hospital Militar Escuela Dr. Alejandro Dávila Bolaños,12.133,-86.2794,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/363530474
+w364263472,Centro de Salud San Judas,12.1086,-86.2968,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/364263472
+w380514971,Hospital San José,11.8551,-86.2365,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/380514971
+w38704053,Hospital SUMEDICO,12.1392,-86.2825,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/38704053
+w38706801,Hospital Bautista,12.1416,-86.2626,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/38706801
+w38709922,Escuela Nacional de Enfermería,12.1383,-86.2739,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/38709922
+w38711892,Hospital Infantil La Mascota,12.1241,-86.2359,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/38711892
+w38822603,Hospital de la Mujer Bertha Calderón Roque,12.1243,-86.2986,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/38822603
+w407758623,Hospital Japón-Nicaragua,11.9373,-85.9771,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/407758623
+w419010424,Centro de Salud Pedro Altamirano,12.1266,-86.2447,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/419010424
+w419551041,Hospital Carlos Roberto Huembes filial El Carmen,12.1469,-86.2838,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/419551041
+w419564897,Hospital Solidaridad,12.1492,-86.2505,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/419564897
+w419574357,Centro Oncológico de Quimioterapia y Cuidados Paliativos Dr. Clemente Guido,12.1511,-86.2352,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/419574357
+w420347791,Medihospital S.A.,12.1424,-86.2804,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/420347791
+w420608859,Hospital Granada,11.9359,-85.9662,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/420608859
+w437519704,Centro de Salud La Mascota,11.8631,-86.2299,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/437519704
+w447745786,,12.1202,-86.2383,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/447745786
+w590170956,Hospital Comandante Hilario Sánchez,11.9749,-86.0812,0,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/590170956
+w595230150,Hospital Amistad Mexico Nicaragua,12.0282,-86.2028,0,0,0,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/595230150
+w963634329,Hospital Metropolitano Vivian Pellas,12.0859,-86.2342,1,0,1,EONET_20102,"Masaya Volcano, Nicaragua",https://www.openstreetmap.org/way/963634329
+n12750598295,,12.268,-86.5542,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/12750598295
+n2449663456,Farmacia León,12.4373,-86.8769,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/2449663456
+n4161805532,Hospital Primario El Sauce,12.8932,-86.5358,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/4161805532
+n4272703090,Rvdo José Shendell,12.4913,-87.1787,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/4272703090
+n5169648410,Sanatorio Luisa Lacayo,12.4537,-86.8681,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5169648410
+n5246238121,Centro de Diagnostico CDC,12.6281,-87.1304,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5246238121
+n5352835021,Hospital España,12.6261,-87.144,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5352835021
+n5353340922,Centro de Salud,12.6342,-87.1393,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5353340922
+n5354635624,Centro de Salud La Cazuelita,12.6317,-87.1391,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5354635624
+n5436392604,La Fraternidad,12.4387,-86.8767,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5436392604
+n5436392606,Clínica,12.4387,-86.8763,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5436392606
+n5440194023,Centro de Salud,12.6315,-87.1318,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/node/5440194023
+r17783293,Hospital Dr. Mauricio Abdalah,12.5652,-87.1633,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/relation/17783293
+r20574393,Hospital Dr. Mauricio Abdalah,12.5652,-87.1636,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/relation/20574393
+r21417221,Hospital Primario de Chichigalpa,12.5893,-87.0224,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/relation/21417221
+w1092739552,La Fraternidad Hospital,12.5727,-87.0266,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/1092739552
+w1094366618,Hospital Dr. Mauricio Abdalah,12.5652,-87.1636,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/1094366618
+w147186267,Hospital Escuela Óscar Danilo Rosales,12.4336,-86.8781,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/147186267
+w237016911,,12.4372,-86.8769,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/237016911
+w315633308,Hospital Primario de Chichigalpa,12.5893,-87.0224,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/315633308
+w387950677,Clinimax,12.4359,-86.8809,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/387950677
+w408076316,Hospital Primario El Sauce,12.8932,-86.5359,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/408076316
+w415145643,Auditorio Hospital Escuela Dr. Driel Guevara Guerrero,12.4335,-86.8775,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/415145643
+w417373111,Hospital La Fraternidad,12.4542,-86.8687,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/417373111
+w417397570,Hospital La Fraternidad,12.4421,-86.8792,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/417397570
+w417922727,Clínica Amocsa,12.436,-86.875,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/417922727
+w417931847,Hospital Fraternidad Edificio San José,12.4413,-86.8796,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/417931847
+w419020327,Amocsa,12.6281,-87.1307,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/419020327
+w454591852,Hospital Regional,12.962,-86.8201,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/454591852
+w462817809,Hospital Escuela Óscar Danilo Rosales,12.4529,-86.8679,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/462817809
+w462823502,Centro de salud de San Felipe,12.4447,-86.8814,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/462823502
+w593554301,Hospital Primario de Telica,12.5237,-86.8646,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/593554301
+w683438457,Hospital España de Chinandega,12.6256,-87.1436,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/683438457
+n1423930144,屋久島徳洲会病院,30.4183,130.5867,0,0,0,EONET_20411,"Kikai Volcano, Japan",https://www.openstreetmap.org/node/1423930144
+n7458039086,Duff Scott Hospital,-26.8631,26.8026,0,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7458039086
+n7459014797,Life Anncron Hospital,-26.8409,26.6681,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7459014797
+n7459150094,Marmed Klerksdorp,-26.8395,26.6685,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7459150094
+n7616409703,Klerksdorp-Tshepong Hospital,-26.8778,26.6626,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7616409703
+w1103925325,Klerksdorp-Tshepong Hospital,-26.8778,26.6625,0,0,0,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/1103925325
+w1104138331,,-26.8405,26.6682,0,0,0,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/1104138331
+w1105409820,,-27.3837,26.6579,0,0,0,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/1105409820
+w1554599667,West Vaal Hospital (CLOSED),-26.9633,26.673,0,0,0,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/1554599667
+w479660686,Wilmed Park Private Hospital,-26.8304,26.678,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/479660686
+w791866141,Lenmed Hospital,-26.8471,26.6696,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/791866141
+w792064645,Tshepong Hospital,-26.8862,26.6169,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/792064645
+w792869861,Nala Hospital,-27.389,26.62,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/792869861
+w792906416,Bophelo Clinic,-27.1788,26.1124,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/792906416
+w981519484,Duff Scott Hospital,-26.8632,26.802,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/way/981519484
+w1580390094,,39.6784,72.8879,0,0,0,EQ1584335,Earthquake in Kyrgyzstan,https://www.openstreetmap.org/way/1580390094
+n1309729539,津曲胃腸整形外科,31.5863,131.0059,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1309729539
+n1316915038,福留内科胃腸科,31.3935,130.9198,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1316915038
+n1316915052,藤後クリニック,31.4764,131.1031,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1316915052
+n1423861719,特別養護老人ホーム寿楽園,31.4698,131.229,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423861719
+n1423862681,再生会鈴木病院,31.624,131.3555,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423862681
+n1423863006,十善会県南病院,31.474,131.2334,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423863006
+n1423864076,同仁会谷口病院,31.6128,131.4223,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423864076
+n1423867141,小玉共立外科,31.6148,131.3741,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423867141
+n1423869846,愛泉会日南病院,31.61,131.4206,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423869846
+n1423869851,愛鍼会山元病院,31.6005,131.3814,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423869851
+n1423869946,文誠会百瀬病院,31.5392,131.3787,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423869946
+n1423870440,春光会日南春光会病院,31.5907,131.3984,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423870440
+n1423870441,春光会東病院,31.536,131.3739,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423870441
+n1423882573,県立日南病院,31.5909,131.3952,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423882573
+n1423924777,内之浦町立病院,31.2825,131.0734,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423924777
+n1423927505,岩川病院,31.593,131.0039,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423927505
+n1423927857,左右会病院芳春苑,31.5046,131.0883,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423927857
+n1423927858,左右会藤後病院,31.4771,131.1028,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423927858
+n1423930258,愛誠会昭南病院,31.5958,130.9865,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423930258
+n1423930484,春陽会中央病院,31.3518,130.947,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423930484
+n1423930514,曽於郡医師会立有明病院,31.4573,131.0664,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423930514
+n1423930515,曽於郡医師会立病院,31.57,131.0336,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423930515
+n1423930860,松下病院,31.4715,131.0903,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423930860
+n1423935468,豊泉会大山病院,31.4716,131.1273,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/1423935468
+n4224814597,串間市民病院,31.4646,131.2179,0,0,0,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/node/4224814597
+w1318953806,串間市民病院,31.4642,131.218,0,0,1,EQ1584407,Earthquake in Japan,https://www.openstreetmap.org/way/1318953806
+n12821572597,Hospital,33.1394,75.9523,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/12821572597
+n3045063823,T B Hosptial,32.5618,76.1305,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/3045063823
+n6986550290,"Sukhmani Hospital, Chamba",32.5549,76.1233,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/6986550290
+n6988324616,"District Ayurvedic Hospital, Chamba",32.5682,76.1206,1,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/6988324616
+n6990660867,"Civil Hospital, Tissa",32.8337,76.1564,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/6990660867
+n7007152171,"Regional Hospital, Chamba",32.5587,76.1221,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/7007152171
+n7637726848,Lady Wellington Hospital,32.7414,76.6341,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/7637726848
+n7637726853,Rana Hospital,32.5643,76.1137,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/7637726853
+n7637726862,NHPC Hospital,32.7254,76.0907,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/7637726862
+n7668961173,Sub District Hospital,33.0297,75.9132,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/7668961173
+n775411497,"Ayurvedic Health Centre, Kilar",33.0812,76.4072,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/775411497
+n810046393,"Ayurvedic Health Centre, Triloknath",32.6841,76.6959,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/node/810046393
+w302432572,District Civil Hosptial,32.5588,76.1228,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/way/302432572
+w767444918,"Civil Hospital, Killar",33.0812,76.4069,0,0,0,EQ1584448,Earthquake in India,https://www.openstreetmap.org/way/767444918
+n12514915188,合江想建中医医院,28.8333,105.8,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/node/12514915188
+n1780008808,合江县第三人民医院,28.8641,105.9207,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/node/1780008808
+n3006114528,泸天化医院,28.7762,105.3777,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/node/3006114528
+n5728633662,合江健欣兴康医院建欣院区,28.8205,105.8222,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/node/5728633662
+n5817086642,合江康城肾病专科医院,28.8093,105.8312,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/node/5817086642
+w1022584435,甘雨镇卫生院,28.8593,106.0195,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1022584435
+w1042845225,隆昌市妇幼保健院,29.3517,105.2746,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1042845225
+w1086587470,西南医科大学附属口腔医院,28.8973,105.3766,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1086587470
+w1118925021,重庆医科大学附属永川医院新区分院,29.3642,105.9513,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1118925021
+w1159106871,隆昌市西区医院,29.3569,105.2273,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1159106871
+w1215592795,江津区第二人民医院新院区,29.0634,106.1302,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1215592795
+w1420394430,泸县人民医院,29.1598,105.3695,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1420394430
+w1420394464,泸州福欣医院,29.1448,105.3729,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1420394464
+w1420394485,泸州市北部残疾人康复中心,29.1571,105.35,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1420394485
+w1420425748,玉蟾街道卫生院,29.1489,105.3771,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1420425748
+w1450460017,江阳区中医医院,28.8835,105.5814,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/1450460017
+w517497139,隆昌通康医院,29.3531,105.26,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/517497139
+w603224779,合江县人民医院,28.8042,105.8313,0,0,1,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/603224779
+w603458065,合江健欣兴康医院,28.8268,105.8162,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/603458065
+w603564818,合江县白鹿镇卫生院,28.9152,105.9796,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/603564818
+w607845369,符阳街道社区卫生服务中心,28.811,105.8295,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/607845369
+w607932126,西南医科大学附属医院,28.8914,105.4414,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/607932126
+w621379926,合江精神康复医院,28.8309,105.7906,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/621379926
+w630626927,合江优扬医院,28.81,105.8305,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/630626927
+w729848724,泸州市中医医院城南院区,28.8139,105.3934,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/729848724
+w729848739,西南医疗康健中心·西南医科大学附属医院,28.9009,105.3819,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/729848739
+w729937748,泸州锦欣妇产医院,28.8948,105.3977,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/729937748
+w916568570,永川区人民医院,29.3538,105.9235,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/916568570
+w932374110,合江县中医医院,28.8344,105.7991,0,0,1,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/932374110
+w979388517,龙马潭区人民医院,28.9897,105.4489,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/979388517
+w979575089,西南医科大学附属中医医院,28.8989,105.421,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/979575089
+w980172885,泸州市人民医院,28.8709,105.4724,0,0,0,EQ1584449,Earthquake in China,https://www.openstreetmap.org/way/980172885
+n10740210772,Puskesmas Miangas,5.5545,126.5824,0,0,0,EQ1584536,Earthquake in Indonesia,https://www.openstreetmap.org/node/10740210772
+n12821572597,Hospital,33.1394,75.9523,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/12821572597
+n3045063823,T B Hosptial,32.5618,76.1305,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/3045063823
+n6986550290,"Sukhmani Hospital, Chamba",32.5549,76.1233,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/6986550290
+n6988324616,"District Ayurvedic Hospital, Chamba",32.5682,76.1206,1,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/6988324616
+n6990660867,"Civil Hospital, Tissa",32.8337,76.1564,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/6990660867
+n7007152171,"Regional Hospital, Chamba",32.5587,76.1221,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/7007152171
+n7637726848,Lady Wellington Hospital,32.7414,76.6341,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/7637726848
+n7637726853,Rana Hospital,32.5643,76.1137,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/7637726853
+n7637726862,NHPC Hospital,32.7254,76.0907,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/7637726862
+n7668961173,Sub District Hospital,33.0297,75.9132,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/7668961173
+n775411497,"Ayurvedic Health Centre, Kilar",33.0812,76.4072,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/775411497
+n810046393,"Ayurvedic Health Centre, Triloknath",32.6841,76.6959,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/node/810046393
+w302432572,District Civil Hosptial,32.5588,76.1228,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/way/302432572
+w767444918,"Civil Hospital, Killar",33.0812,76.4069,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/way/767444918
+n14127584971,hospital viejo Delfina Torres de Concha,0.9766,-79.6541,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14127584971
+n14138506837,centro de salud,0.5016,-79.4304,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14138506837
+n14277997501,Solca Esmeraldas,0.9258,-79.6604,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14277997501
+n4141346039,Por definir,0.9007,-79.7071,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/4141346039
+n4309386089,Sub centro de Salud,0.9165,-79.6929,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/4309386089
+n4361558589,Hospital Juan Carlos Huaqui,0.8739,-79.839,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/4361558589
+n4400512394,sub centro #1,0.9513,-79.6514,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/4400512394
+n4437750092,Esmeralda Red cross,0.9516,-79.6507,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/4437750092
+n4962971521,Español,0.9592,-79.6497,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/4962971521
+n5097099121,Clínica Alfa,0.9645,-79.6526,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/5097099121
+n6734038885,Hospital del Sur,0.9144,-79.6916,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/6734038885
+w220539650,,0.6092,-80.0199,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/220539650
+w264534194,Hospital del IESS,0.9564,-79.6527,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/264534194
+w361640796,Dispensario Medico San Jose,0.9622,-79.6272,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/361640796
+w412738128,,0.8308,-79.6305,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/412738128
+w412738332,,0.963,-79.6612,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/412738332
+w412779440,Clínica Piedrahíta,0.9654,-79.6515,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/412779440
+w412802319,,0.9006,-79.7071,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/412802319
+w476963809,Distrito de salud 08D06 Rioverde,1.0743,-79.4122,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/476963809
+w702906482,Centro de Salud Tipo A Chontaduro,0.9304,-79.4351,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/702906482
