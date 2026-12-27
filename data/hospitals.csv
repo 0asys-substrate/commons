@@ -366,6 +366,380 @@ w462823502,Centro de salud de San Felipe,12.4447,-86.8814,0,0,1,EONET_20409,"Tel
 w593554301,Hospital Primario de Telica,12.5237,-86.8646,0,0,1,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/593554301
 w683438457,Hospital España de Chinandega,12.6256,-87.1436,0,0,0,EONET_20409,"Telica Volcano, Nicaragua",https://www.openstreetmap.org/way/683438457
 n1423930144,屋久島徳洲会病院,30.4183,130.5867,0,0,0,EONET_20411,"Kikai Volcano, Japan",https://www.openstreetmap.org/node/1423930144
+n13665962303,subcentro,-0.4247,-77.8452,0,0,0,EONET_4269,"Reventador Volcano, Ecuador",https://www.openstreetmap.org/node/13665962303
+n13676631141,C.S El Chaco,-0.342,-77.8135,0,0,0,EONET_4269,"Reventador Volcano, Ecuador",https://www.openstreetmap.org/node/13676631141
+n13722184786,Medicentro Hermano Pedro,14.5417,-91.417,1,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/13722184786
+n14137317701,Hospital de Especialidades,15.0444,-91.4122,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/14137317701
+n2189091048,Farmacia y Clínica de Prevencion del Cancer Club Los Once,14.539,-91.6798,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/2189091048
+n2189091282,Direccion de Area de Salud,14.5387,-91.6797,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/2189091282
+n2189091375,Centro de Salud,14.5387,-91.6794,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/2189091375
+n2632891959,Centro de Salud,14.7446,-91.1543,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/2632891959
+n3928663855,Hospitalito Atitlán,14.6501,-91.2249,1,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/3928663855
+n4076052533,IGSS,14.6267,-91.1451,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4076052533
+n4076052539,Monseñor Gregorio Schaffer,14.6371,-91.149,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4076052539
+n4264093291,IGSS Ofice Suchitepéquez,14.5308,-91.5025,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4264093291
+n4298911160,Hospital Nacional de Solola Juan de Dios Rodas,14.7643,-91.1766,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4298911160
+n4309601661,Centro Clinico Panajachel Hospitalito,14.7531,-91.1439,1,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4309601661
+n4324630648,Clínica,14.7371,-91.1495,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4324630648
+n4456709975,PUESTO DE SALUD DE CAJOLA,14.9239,-91.6132,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4456709975
+n4457188377,Centro de Salud,14.5422,-91.4581,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4457188377
+n4458147890,Fundabiem Coatepeque,14.6979,-91.846,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4458147890
+n4458154151,Hospital,14.6989,-91.8695,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4458154151
+n4553135692,Hospital Nacional Dr Jose Felipe Flores,14.9143,-91.3801,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4553135692
+n4630325095,Hospital San Francisco,14.9669,-91.8062,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/4630325095
+n5988087085,Español,14.5375,-91.503,1,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/5988087085
+n6418719585,Centro Quiropractico y Terapia Fisica,14.8437,-91.5281,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/6418719585
+n6469723686,IGSS Coatepeque,14.703,-91.8538,1,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/6469723686
+n7064022087,Centro de salud,14.9687,-91.7758,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/7064022087
+n7157605247,Centro de Atención Permanente,14.6455,-91.5587,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/7157605247
+n7274730385,Centro de Salud,14.6948,-91.2788,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/7274730385
+n8660786675,"Centro de Rehabilitacion Integral ""Hermano Pedro""",14.8322,-91.5245,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/node/8660786675
+r17323013,Hospital Rodolfo Robles,14.8321,-91.5296,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/relation/17323013
+r6035782,Liga Guatemalteca del Corazon,14.5368,-91.4991,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/relation/6035782
+r9538243,Centro hospitalario La Paz,14.8448,-91.5278,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/relation/9538243
+w1064266858,,14.5575,-91.7052,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/1064266858
+w129570295,Hospital Privado Quetzaltenango,14.8413,-91.5275,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/129570295
+w159217996,IGSS,14.5361,-91.5207,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/159217996
+w365886480,Hospital Materno Infantil LA FLORESTA,14.8575,-91.5423,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/365886480
+w376552289,Hospital Nacional San Marcos,14.9545,-91.8073,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/376552289
+w377210796,,14.5798,-91.6239,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/377210796
+w400871389,IGSS,14.5442,-91.6788,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/400871389
+w401666857,Centro de Rehabilitación FUNDABIEM,14.5277,-91.6859,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/401666857
+w403127612,Hospital Medicentro,14.8476,-91.5156,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/403127612
+w403947545,Hospital Regional de Occidente,14.8596,-91.5393,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/403947545
+w404301997,Centro de Diagnostico por Imagenes,14.5385,-91.6743,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/404301997
+w404303408,Farmacia La Salud,14.5376,-91.6751,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/404303408
+w405335616,Hospital del IGGS,14.8372,-91.5025,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/405335616
+w406486966,Hospital San Rafael,14.8319,-91.5188,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/406486966
+w406513264,Centro Medico El Angel,14.8303,-91.5178,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/406513264
+w431943870,Hospital Nacional de Solola Juan de Dios Rodas,14.7643,-91.1766,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/431943870
+w448357389,Centro de Salud,15.0386,-91.4065,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/448357389
+w448683960,Centro de Salud de Cajola,14.9239,-91.6133,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/448683960
+w448862413,Centro de Salud,14.8355,-91.536,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/448862413
+w448870099,Centro Oncológico,14.8479,-91.5149,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/448870099
+w475150586,Centro de Atención Permanente,14.7717,-91.2142,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/475150586
+w490171225,Centro de Salud CAIMI,15.1198,-91.8085,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/490171225
+w490171226,Hospitalito Rope,15.1251,-91.8055,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/490171226
+w612781952,,14.5951,-91.7283,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/612781952
+w613916094,Sanatorio Miranda,14.6997,-91.8646,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/613916094
+w614641878,,14.547,-91.6763,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/614641878
+w766373162,Centro de Atención Permanante,14.6455,-91.5587,0,0,1,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/766373162
+w934501776,,14.8322,-91.5245,0,0,0,EONET_4624,"Santa Maria Volcano, Guatemala",https://www.openstreetmap.org/way/934501776
+n1309729539,津曲胃腸整形外科,31.5863,131.0059,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1309729539
+n1309761745,清水整形外科,31.7251,130.777,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1309761745
+n1316915038,福留内科胃腸科,31.3935,130.9198,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1316915038
+n1316915052,藤後クリニック,31.4764,131.1031,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1316915052
+n1317965186,有川医院,31.5386,130.5343,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1317965186
+n1317971388,光輪会鹿児島クリニック,31.5363,130.5355,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1317971388
+n1319639261,鹿児島 宮田眼科,31.5862,130.5453,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1319639261
+n1334381195,Hashiguchi Clinic,31.5907,130.5577,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1334381195
+n1336759838,長嶺整形外科 (Nagamine),31.5898,130.5578,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1336759838
+n1345401147,上町いまきいれ病院,31.6023,130.5587,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1345401147
+n1357317913,西園医院,31.6021,130.5594,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1357317913
+n1359214347,照国クリニック,31.5932,130.5517,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1359214347
+n13619753937,じんごあんクリニック,31.6261,130.4003,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/13619753937
+n1370718161,徳永クリニック,31.5357,130.5304,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1370718161
+n1374674678,大山クリニック,31.581,130.5429,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1374674678
+n1423860190,ベテスダクリニック,31.7326,131.0874,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423860190
+n1423860455,一誠会都城新生病院,31.733,131.0516,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423860455
+n1423860768,三股町国民健康保険病院,31.7323,131.1317,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423860768
+n1423861923,仁愛会横山病院,31.7181,131.0483,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423861923
+n1423862544,倫生会三州病院,31.7257,131.081,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423862544
+n1423862599,八日会大悟病院,31.7434,131.1333,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423862599
+n1423864435,啓仁会城南病院,31.7333,131.0641,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423864435
+n1423864979,国民健康保険高原病院,31.9291,131.0079,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423864979
+n1423865110,国立病院機構都城病院,31.7394,131.0858,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423865110
+n1423866437,宏仁会海老原記念病院,31.7306,131.1038,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423866437
+n1423866456,宗正病院,31.7197,131.0566,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423866456
+n1423869508,幸仁会飯田病院,31.7237,131.0643,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423869508
+n1423869723,弘征会西浦病院,31.7267,131.0904,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423869723
+n1423869807,恵心会永田病院,31.7056,131.0405,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423869807
+n1423869934,敬和会戸嶋病院,31.7428,131.0899,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423869934
+n1423870414,明和会宮田眼科病院,31.7242,131.0668,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423870414
+n1423870840,橘病院,31.7259,131.0659,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423870840
+n1423870846,都城明生病院,31.7704,131.0824,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423870846
+n1423870926,池之上病院,31.7422,131.0755,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423870926
+n1423871113,清和会共立病院,31.7233,131.067,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423871113
+n1423871272,清陵会隅病院,31.8757,131.0648,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423871272
+n1423871371,牧会小牧病院,31.7312,131.0933,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423871371
+n1423884219,豊徳会丸田病院,31.7213,131.0584,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423884219
+n1423904928,あさひ会金子病院,31.7072,130.278,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423904928
+n1423905015,うの病院,31.3582,130.8774,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423905015
+n1423905256,たからべ会財部記念病院,31.7043,130.9623,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423905256
+n1423905258,たちばな会オレンジ学園,31.6549,130.8244,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423905258
+n1423905376,はやしだ整形外科病院,31.62,130.404,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423905376
+n1423906095,一誠会三宅病院,31.5241,130.5142,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423906095
+n1423906096,七徳会ザ王病院,31.7463,130.6656,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423906096
+n1423906098,七徳会大井病院,31.7364,130.6668,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423906098
+n1423906131,三心会西田病院,31.2384,130.6388,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423906131
+n1423923740,世光会伊藤病院,31.2458,130.6256,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423923740
+n1423923777,中島病院,31.6549,131.0185,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423923777
+n1423923812,いちき串木野市医師会立脳神経外科センター,31.7204,130.3017,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423923812
+n1423924139,二三和会尾辻病院,31.2719,130.2969,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924139
+n1423924194,人天会鹿児島こども病院,31.6424,130.3869,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924194
+n1423924203,仁威会かんまち尾辻病院,31.6038,130.5577,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924203
+n1423924204,仁心会松下病院,31.7304,130.7326,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924204
+n1423924208,仁心会西原保養院,31.3882,130.8309,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924208
+n1423924212,仁愛会花倉病院,31.6474,130.5817,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924212
+n1423924437,健康会南九州リハビリテーション病院,31.7283,130.7535,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924437
+n1423924440,健誠会湯田内科病院,31.6724,130.3308,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924440
+n1423924470,全隆会指宿竹元病院,31.2561,130.6219,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924470
+n1423924621,共助会三州脇田丘病院,31.5501,130.5338,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423924621
+n1423925548,千一会児玉・上前共立病院,31.3848,130.8586,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925548
+n1423925553,卓翔会市比野記念病院,31.7857,130.4009,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925553
+n1423925554,協愛病院,31.7506,130.761,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925554
+n1423925598,南洲整形外科病院,31.703,130.2833,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925598
+n1423925655,博仁会宮之城病院,31.8948,130.453,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925655
+n1423925657,博悠会温泉病院,31.6753,130.349,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925657
+n1423925666,参篤会高原病院,31.6566,131.0181,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925666
+n1423925723,聖仁会南薩ケアほすぴたる,31.389,130.395,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925723
+n1423925724,同潤会永井病院,31.8226,130.3029,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925724
+n1423925846,向陽会やまびこ医療福祉センター,31.6555,130.5159,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925846
+n1423925851,向陽会伊集院病院,31.6333,130.3981,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925851
+n1423925970,和敬会平和台病院,31.3887,130.8735,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423925970
+n1423926099,国分中央病院,31.7418,130.7687,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926099
+n1423926135,国立療養所星塚敬愛園,31.342,130.8587,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926135
+n1423926286,垂水市立医療センター垂水中央病院,31.4906,130.6943,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926286
+n1423926304,垂水温泉病院,31.4969,130.6987,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926304
+n1423926574,大徳会桜ケ丘病院,31.3789,130.8284,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926574
+n1423926603,大誠会若松記念病院,31.8156,130.3031,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926603
+n1423926731,天神会黒木外科胃腸科病院,31.574,130.5319,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926731
+n1423926737,天陽会中央病院,31.5941,130.5591,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926737
+n1423926738,天陽会桜島病院,31.5681,130.6163,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926738
+n1423926881,孝誠会富岡胃腸科外科病院,31.544,130.5399,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423926881
+n1423927220,尚和会知覧保養院,31.3462,130.4403,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927220
+n1423927230,尚愛会隼人尚愛会病院,31.7367,130.7257,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927230
+n1423927505,岩川病院,31.593,131.0039,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927505
+n1423927655,川内市医師会立市民病院,31.7978,130.3494,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927655
+n1423927846,川辺生協病院,31.3919,130.4033,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927846
+n1423927857,左右会病院芳春苑,31.5046,131.0883,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927857
+n1423927858,左右会藤後病院,31.4771,131.1028,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423927858
+n1423929979,常清会精神科神経科尾辻病院,31.5568,130.5419,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423929979
+n1423930026,康陽会花牟怜禮病院,31.7194,130.2664,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930026
+n1423930225,恵仁会鮫島整形外科病院,31.3862,130.8589,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930225
+n1423930228,恵和会白浜病院,31.5871,130.533,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930228
+n1423930232,恵愛会上村病院,31.8176,130.3036,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930232
+n1423930235,恵泉会上小鶴病院,31.8305,130.2966,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930235
+n1423930237,恵陽会加治木整形外科病院,31.7333,130.6651,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930237
+n1423930248,愛心会大隅鹿屋病院,31.3773,130.8608,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930248
+n1423930254,愛育会愛育病院,31.5343,130.5319,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930254
+n1423930258,愛誠会昭南病院,31.5958,130.9865,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930258
+n1423930266,慈光会宮薗病院,31.2044,130.5397,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930266
+n1423930275,慈恵会土橋病院,31.5886,130.5434,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930275
+n1423930282,慈愛会谷山病院,31.541,130.5319,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930282
+n1423930284,慈生会ウエルフェア九州病院,31.259,130.3513,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930284
+n1423930371,敬和会隼人病院,31.7227,130.7452,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930371
+n1423930372,敬安会伊達病院,31.814,130.3053,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930372
+n1423930376,敬愛会玉里病院,31.612,130.5404,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930376
+n1423930378,敬生会久木田整形外科病院,31.268,130.2983,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930378
+n1423930380,Yokomine Orthopaedic Clinic,31.5877,130.5597,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930380
+n1423930391,新杏会新杏クリニック,31.5413,130.5374,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930391
+n1423930400,ひおき診療所,31.5953,130.3433,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930400
+n1423930406,日新会有馬病院,31.6699,130.8561,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930406
+n1423930466,明心会吉野病院,31.6493,130.5708,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930466
+n1423930467,明昌会福田病院,31.3875,130.8708,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930467
+n1423930468,明星会園田病院,31.2761,130.2935,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930468
+n1423930472,明正会今林整形外科病院,31.2542,130.6334,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930472
+n1423930483,春田整形外科病院,31.7216,130.2672,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930483
+n1423930484,春陽会中央病院,31.3518,130.947,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930484
+n1423930485,春風会田上記念病院,31.5993,130.4848,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930485
+n1423930489,昭泉会外科馬場病院,31.5033,130.3592,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930489
+n1423930514,曽於郡医師会立有明病院,31.4573,131.0664,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930514
+n1423930515,曽於郡医師会立病院,31.57,131.0336,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930515
+n1423930521,有隣会伊敷病院,31.6141,130.5371,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930521
+n1423930523,有馬純小児科整形外科病院,31.5882,130.5522,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930523
+n1423930524,朋愛会おばま病院,31.3869,130.8599,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930524
+n1423930658,杏政会鶴田中央病院,31.9497,130.484,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930658
+n1423930659,杏林会丸田病院,31.7193,130.268,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930659
+n1423930846,東風会三船病院,31.6333,130.6011,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930846
+n1423930860,松下病院,31.4715,131.0903,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930860
+n1423930869,松城会隼人温泉病院,31.7659,130.7568,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930869
+n1423930890,松翠会森園病院,31.8218,130.3035,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930890
+n1423930891,松船会エムケイリハビリテーション病院,31.8737,130.4394,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930891
+n1423930910,枕崎市立病院,31.2716,130.3027,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930910
+n1423930929,柏葉会水間病院,32.0109,130.6435,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930929
+n1423930954,桃蹊会霧島桜ヶ丘病院,31.8796,130.8185,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930954
+n1423930971,森産婦人科,31.2706,130.2971,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930971
+n1423930974,椎原会有馬病院,31.423,130.321,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930974
+n1423930977,検見崎病院,31.3878,130.8455,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930977
+n1423930990,楽山会児玉整形外科病院,31.5233,130.516,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423930990
+n1423931049,樟南会中郷病院,31.8285,130.314,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423931049
+n1423931149,池田病院,31.5871,130.5387,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423931149
+n1423931231,沖縄徳洲会垂水徳洲会病院,31.4966,130.701,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423931231
+n1423932024,浩誠会霧島杉安病院,31.848,130.8555,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423932024
+n1423932129,済生会鹿児島病院,31.5849,130.5579,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423932129
+n1423932414,猪鹿倉会パールランド病院,31.6235,130.5044,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423932414
+n1423932428,玉昌会加治木温泉病院,31.7499,130.6635,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423932428
+n1423932431,玉栄会整形外科田平病院,31.5871,130.5516,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423932431
+n1423933065,県民健康プラザ鹿屋医療センター,31.3936,130.8693,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933065
+n1423933095,県立北薩病院,32.0282,130.5792,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933095
+n1423933147,県立整肢園,31.5492,130.5228,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933147
+n1423933243,川原クリニック,31.8184,130.305,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933243
+n1423933380,石踊病院,31.3869,130.8505,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933380
+n1423933408,碧仁会井ノ上病院,31.4017,130.8629,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933408
+n1423933409,碩済会加治木記念病院,31.73,130.648,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933409
+n1423933412,碩済会フィオーレ第一病院,31.7387,130.6629,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423933412
+n1423934429,秋津会徳田脳神経外科病院,31.3953,130.8463,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934429
+n1423934449,稲津病院,31.8978,130.4539,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934449
+n1423934455,立翔会立志病院,31.95,130.4666,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934455
+n1423934597,緑心会横山記念病院,31.6602,130.5856,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934597
+n1423934656,聖仁会指宿温泉病院,31.2608,130.6239,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934656
+n1423934657,聖医会サザン・リージョン病院,31.2766,130.2937,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934657
+n1423934665,聖成会産科・婦人科柿木病院,31.5867,130.5516,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934665
+n1423934718,肝属郡医師会立病院,31.2603,130.7901,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934718
+n1423934720,育生会坂口病院,31.8235,130.2997,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934720
+n1423934739,至誠会中村温泉病院,31.2534,130.4559,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934739
+n1423934771,英幸会鹿屋ひ尿器科病院,31.3793,130.874,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934771
+n1423934785,菊野会菊野病院,31.3861,130.3903,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934785
+n1423934805,蒼風会児玉病院,31.3944,130.3825,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934805
+n1423934858,薩摩郡医師会病院,31.9166,130.4589,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423934858
+n1423935286,誠心会ゆのもと記念病院,31.673,130.3367,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423935286
+n1423935468,豊泉会大山病院,31.4716,131.1273,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423935468
+n1423935493,財部中央病院,31.7263,130.9927,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423935493
+n1423935502,赤崎会赤崎病院,31.211,130.5493,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423935502
+n1423936204,霧島市立医師会医療センター,31.7788,130.7621,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936204
+n1423936250,青仁会池田病院,31.4132,130.851,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936250
+n1423936263,静和会市来保養院,31.6916,130.2925,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936263
+n1423936497,鹿児島共済会南風病院,31.6041,130.5573,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936497
+n1423936696,鹿児島大学医学部附属病院,31.5478,130.5274,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936696
+n1423936700,鹿児島大学医学部附属病院霧島リハビリテーションセンター,31.8932,130.8294,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936700
+n1423936703,鹿児島大学歯学部附属病院,31.5476,130.5288,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423936703
+n1423937135,鹿児島精神衛生協会大隅病院,31.3665,130.8706,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423937135
+n1423937176,鹿児島赤十字病院,31.4606,130.5134,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/1423937176
+n2603562359,国見内科医院,31.2683,130.2976,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/2603562359
+n3928310488,吉野中央薬局,31.6396,130.5676,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/3928310488
+n4314033838,アクラス中央病院,31.5862,130.5265,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/4314033838
+n4757386195,都城市郡医師会病院,31.7804,131.087,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/4757386195
+n5407131651,魁成会宮永病院,31.7248,131.0594,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/5407131651
+n5602316964,Matsuoka emergency clinic,31.387,130.3703,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/5602316964
+n5911899370,神前クリニック,31.417,130.343,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/5911899370
+n6417957158,鹿児島市保健急病センター,31.5638,130.5511,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/6417957158
+n6984898389,開聞クリニック,31.2059,130.5392,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/6984898389
+n8868960453,,31.6054,130.4654,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/node/8868960453
+r19794770,碩済会加治木記念病院,31.73,130.648,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/relation/19794770
+r20186252,真愛みどり会真愛病院,31.42,130.3253,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/relation/20186252
+r20186253,鹿児島県立薩南病院,31.4181,130.3319,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/relation/20186253
+r21139502,仁愛会病院,31.5069,130.518,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/relation/21139502
+w1004684054,玉水会病院,31.6088,130.5349,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1004684054
+w1004684059,康成会植村病院,31.6022,130.5392,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1004684059
+w1017264093,碩済会吉田温泉病院,31.6921,130.5464,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1017264093
+w1024870345,寛容会森口病院,31.6459,130.5458,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1024870345
+w1042962135,白光会白石病院,31.591,130.5416,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1042962135
+w1043760829,陽善会坂之上病院,31.4921,130.5104,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1043760829
+w1044181119,指宿さがら病院,31.2361,130.6441,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1044181119
+w1047804406,あんびる病院,31.6104,130.5681,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1047804406
+w1058291686,キラメキテラスヘルスケアホスピタル,31.578,130.5526,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1058291686
+w1058549329,たちばないいやまクリニック,31.574,130.5469,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1058549329
+w1086661745,山川病院,31.1999,130.6038,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1086661745
+w113439252,Odawara hospital,31.5879,130.5535,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/113439252
+w117598480,司誠会野上病院,31.5396,130.5355,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/117598480
+w117754460,ヘルスサポートセンター鹿児島,31.5323,130.5338,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/117754460
+w118673955,江川耳鼻科,31.5907,130.5578,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/118673955
+w118926812,Imamura Hospital,31.5912,130.5601,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/118926812
+w119114086,前田病院,31.58,130.5431,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/119114086
+w119448000,腎愛会上山病院,31.5419,130.5387,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/119448000
+w1365868137,三省会倉内整形外科病院,31.7215,131.0636,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1365868137
+w1365868138,明成会吉松病院,31.722,131.0645,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1365868138
+w1373612895,生駒外科医院,31.241,130.6459,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1373612895
+w1383473224,みらいリハビリテーション病院,31.575,130.5539,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1383473224
+w1387455635,藤元総合病院,31.7177,131.0666,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1387455635
+w1395266447,与洲会柳田病院,31.7225,131.0716,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1395266447
+w1414897402,,31.4322,130.3376,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1414897402
+w1432161909,仁心会福山病院,31.6554,130.8253,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1432161909
+w1441553282,浜崎病院,31.7654,130.7526,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1441553282
+w1475024241,真愛みどり会真愛病院,31.42,130.3253,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1475024241
+w1475024243,鹿児島県立薩南病院,31.4181,130.3319,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1475024243
+w1482730539,,31.423,130.3214,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1482730539
+w1485302371,,31.6307,130.4001,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1485302371
+w1485595692,国立病院機構九州循環器病センター,31.6002,130.5563,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1485595692
+w1485934980,,31.6334,130.3981,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1485934980
+w1485934984,,31.6325,130.398,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1485934984
+w1487538370,,31.6423,130.3868,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1487538370
+w1489291054,,31.6405,130.395,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1489291054
+w1489296129,,31.6272,130.3975,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1489296129
+w1489296130,,31.6264,130.4005,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1489296130
+w1493341097,,31.3461,130.4403,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/1493341097
+w262576653,慈愛会クリニック,31.5924,130.5589,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/262576653
+w289071130,渡辺ファミリークリニック,31.5959,130.4567,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/289071130
+w289522974,恵徳会小田代病院,31.5766,130.5501,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/289522974
+w289523017,のぼり病院,31.5766,130.5521,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/289523017
+w304306865,内科柴田病院,31.5942,130.556,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/304306865
+w305412626,森園整形外科クリニック,31.5705,130.4959,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/305412626
+w306348193,今村総合病院,31.5566,130.558,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/306348193
+w306349116,鹿児島市医師会病院,31.5601,130.5564,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/306349116
+w338152297,整形外科中川クリニック,31.5946,130.4658,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/338152297
+w338152301,木村外科内科,31.5959,130.4636,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/338152301
+w341798420,Kagoshima Municipal Hospital,31.5744,130.5426,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/341798420
+w347967036,Tsukasa Health Care Hospital,31.5543,130.5074,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/347967036
+w373910285,厚生会小原病院,31.2695,130.2957,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/373910285
+w431458729,霧島市立医師会医療センター,31.7787,130.7617,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/431458729
+w432766798,厚地脳神経外科病院,31.5914,130.5517,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432766798
+w432766799,崎元病院,31.5916,130.5519,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432766799
+w432824273,かごしま高岡病院,31.5904,130.5492,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432824273
+w432824283,日高病院,31.5883,130.5482,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432824283
+w432824284,沖野循環器科病院,31.5895,130.5492,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432824284
+w432824987,西田橋小田原病院,31.5893,130.5459,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432824987
+w432827454,敬愛会中江病院,31.5888,130.5466,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432827454
+w432890098,Sameshima hospital,31.5855,130.5505,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/432890098
+w445106407,隆仁会ヲサメ病院,31.5829,130.5502,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/445106407
+w448910757,中川整形外科,31.7443,130.7624,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/448910757
+w509273172,済生会川内病院,31.8273,130.306,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/509273172
+w547682983,国分生協病院,31.7391,130.7624,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/547682983
+w549903127,恒心会おぐら病院,31.3868,130.8816,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/549903127
+w585604897,久保内科,31.6249,130.4021,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/585604897
+w585604898,守屋病院,31.6306,130.4001,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/585604898
+w600959353,愛人会川島病院,31.5259,130.5191,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/600959353
+w616088982,鹿児島徳洲会病院,31.5074,130.517,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/616088982
+w645161658,青雲会病院,31.7215,130.6118,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/645161658
+w645189910,国立病院機構南九州病院,31.7311,130.6437,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/645189910
+w645319497,竹内レディースクリニック,31.7317,130.6323,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/645319497
+w645965464,クオラリハビリテーション病院,31.729,130.6187,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/645965464
+w648355583,AIRA Hospital,31.7104,130.6126,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/648355583
+w652617256,尾田内科胃腸科,31.7127,130.6032,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/652617256
+w652617310,大進会希望ヶ丘病院,31.7121,130.5974,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/652617310
+w654419986,加治木温泉病院,31.75,130.6633,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/654419986
+w676445726,八反丸リハビリテーション病院,31.6037,130.5603,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/676445726
+w681515747,かばやま整形外科,31.6391,130.5673,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/681515747
+w681517328,久保クリニック,31.6401,130.5713,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/681517328
+w681517601,下川クリニック,31.6397,130.5677,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/681517601
+w683089879,米盛病院,31.5707,130.5626,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/683089879
+w718033465,鹿児島県立薩南病院,31.4181,130.3319,0,0,1,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/718033465
+w729936555,鹿児島厚生連病院,31.572,130.5671,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/729936555
+w734422208,静雄会藤元上町病院,31.7244,131.0645,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/734422208
+w743814953,国立病院機構指宿病院,31.2206,130.6454,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/743814953
+w749664644,,31.7801,131.0863,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/749664644
+w751271564,日章会南かごしまさくら病院,31.5524,130.5442,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/751271564
+w751271566,三愛会三愛病院,31.5594,130.5491,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/751271566
+w752978877,恵山会共立病院,31.5565,130.5455,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/752978877
+w752978892,総合病院鹿児島生協病院,31.5178,130.5136,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/752978892
+w752978896,三州会大勝病院,31.5577,130.5484,1,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/752978896
+w758627788,隆成会病院,31.5625,130.5481,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/758627788
+w765242307,起生会林内科胃腸科病院,31.5848,130.5364,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/765242307
+w766649756,白光会白石病院,31.591,130.5411,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/766649756
+w769035569,南さつま中央病院,31.4164,130.3214,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/769035569
+w788171723,和風会加世田病院,31.4197,130.3121,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/788171723
+w810214851,永光会栗野病院,31.9583,130.713,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/810214851
+w857762062,Aira Hospital,31.5863,130.5578,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/857762062
+w891153073,前原総合医療病院,31.6405,130.3951,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/891153073
+w895910151,神園医院,31.5837,130.5609,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/895910151
+w895910389,たけのはし大山医院,31.5792,130.556,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/895910389
+w895910424,いまきいれ総合病院,31.5779,130.5532,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/895910424
+w899402018,IWAO MEDICAL HOSPITAL,31.5822,130.5596,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/899402018
+w929185898,真愛みどり会真愛病院,31.42,130.3252,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/929185898
+w953712030,敬親会豊島病院,31.5709,130.5528,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/953712030
+w953712040,健翔会病院,31.5548,130.5498,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/953712040
+w954219427,健幸会天辰病院,31.5506,130.5174,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/954219427
+w958874228,清泉会伊集院病院,31.6083,130.5642,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/958874228
+w964930056,愛仁会植村病院,31.6168,130.5288,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/964930056
+w970097304,健生会本庄病院,31.6272,130.3976,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/970097304
+w975245818,藤和会米沢病院,31.5937,130.5432,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/975245818
+w981976615,共助会三州病院,31.6259,130.4827,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/981976615
+w983138175,リハビリホスピタル三愛,31.5592,130.5512,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/983138175
+w995999515,慈風会厚地リハビリテーション病院,31.554,130.5498,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/995999515
+w995999556,真栄会新村病院,31.5854,130.5403,0,0,0,EONET_6104,"Aira Volcano, Japan",https://www.openstreetmap.org/way/995999556
+n2828277446,Puskesmas Lamakera,-8.4331,123.1634,0,0,0,EONET_6470,"Lewotobi Volcano, Indonesia",https://www.openstreetmap.org/node/2828277446
+n3036351674,RSUD Larantuka,-8.3157,123.0152,0,0,0,EONET_6470,"Lewotobi Volcano, Indonesia",https://www.openstreetmap.org/node/3036351674
+w481191701,Rumah Sakit Umum Daerah dr. Hendrikus Fernandez Larantuka,-8.3157,123.0151,0,0,0,EONET_6470,"Lewotobi Volcano, Indonesia",https://www.openstreetmap.org/way/481191701
 n7458039086,Duff Scott Hospital,-26.8631,26.8026,0,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7458039086
 n7459014797,Life Anncron Hospital,-26.8409,26.6681,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7459014797
 n7459150094,Marmed Klerksdorp,-26.8395,26.6685,1,0,1,EQ1584266,Earthquake in South Africa,https://www.openstreetmap.org/node/7459150094
