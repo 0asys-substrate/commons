@@ -1001,6 +1001,7 @@ n810046393,"Ayurvedic Health Centre, Triloknath",32.6841,76.6959,0,0,0,EQ1584610
 w302432572,District Civil Hosptial,32.5588,76.1228,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/way/302432572
 w767444918,"Civil Hospital, Killar",33.0812,76.4069,0,0,0,EQ1584610,Earthquake in India,https://www.openstreetmap.org/way/767444918
 n12084960436,Беморхонаи марказии ноҳияи Ишкашим ба номи Бораков Султоналӣ,36.7242,71.6109,0,0,0,EQ1584688,Earthquake in Afghanistan,https://www.openstreetmap.org/node/12084960436
+w1550244198,Centro de Salud Querobamba,-14.0086,-73.8431,0,0,1,EQ1584725,Earthquake in Peru,https://www.openstreetmap.org/way/1550244198
 n14127584971,hospital viejo Delfina Torres de Concha,0.9766,-79.6541,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14127584971
 n14138506837,centro de salud,0.5016,-79.4304,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14138506837
 n14277997501,Solca Esmeraldas,0.9258,-79.6604,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14277997501
@@ -1021,6 +1022,550 @@ w412779440,Clínica Piedrahíta,0.9654,-79.6515,0,0,1,FL1104167,Flood in Ecuador
 w412802319,,0.9006,-79.7071,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/412802319
 w476963809,Distrito de salud 08D06 Rioverde,1.0743,-79.4122,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/476963809
 w702906482,Centro de Salud Tipo A Chontaduro,0.9304,-79.4351,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/way/702906482
+n3468422293,PAM - Pronto Atendimento Municipal,-20.1082,-42.4587,1,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/node/3468422293
+n3680887512,,-19.9539,-41.8333,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/node/3680887512
+r7964770,Hospital Nsa. Senhora Auxiliadora,-19.7851,-42.1426,1,0,1,FL1104216,Flood in Brazil,https://www.openstreetmap.org/relation/7964770
+r7995848,UPA - Unidade de Pronto Atendimento 24h,-19.7829,-42.1372,0,0,1,FL1104216,Flood in Brazil,https://www.openstreetmap.org/relation/7995848
+w251418210,Maternidade Grimaldo Barros de Paula,-19.7835,-42.1427,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/251418210
+w542745007,Casa de Saúde União,-19.7885,-42.1431,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/542745007
+w572396765,Hospital São Sebastião,-20.1043,-42.4524,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/572396765
+w595136675,Unidade de Saúde Básica do Bugre,-19.4244,-42.2556,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/595136675
+w684433649,Hospital Aminas,-19.835,-42.3175,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/684433649
+w713355653,CASU Hospital Irmã Denise,-19.7481,-42.1353,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/713355653
+w751983491,Hospital São Sebastião de Inhapim,-19.5562,-42.1228,0,0,0,FL1104216,Flood in Brazil,https://www.openstreetmap.org/way/751983491
+n12740351565,Centro Médico de Salto,-31.4036,-57.9495,0,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/node/12740351565
+n3868969526,Centro de Salud Sala de Primeros Auxilios Villa Zorraquin,-31.3217,-58.0149,0,0,1,FL1104305,Flood in Argentina,https://www.openstreetmap.org/node/3868969526
+n4529250390,Centro de Asistencia Médica,-31.3889,-57.9636,0,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/node/4529250390
+n4558400591,Centro Médico Pediatrico,-31.3888,-57.9534,1,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/node/4558400591
+n9499474540,Centro de Atención Primaria de la Salud,-31.1674,-58.194,1,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/node/9499474540
+w1046049442,Sanatorio Concordia Sogin,-31.3992,-58.0108,0,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/1046049442
+w1046391685,Hospital Felipe Heras,-31.4062,-58.0204,1,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/1046391685
+w1046778854,Instituto Médico Quirúrgico Garat,-31.395,-58.0279,1,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/1046778854
+w1424829515,DIMEC,-31.3893,-58.0186,0,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/1424829515
+w247402862,Hospital Departamental de Salto,-31.3923,-57.9612,1,0,1,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/247402862
+w294433482,San Jose,-30.9864,-57.9231,1,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/294433482
+w311490115,Maria Eva Duarte De Perón,-31.5272,-58.401,1,0,0,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/311490115
+w89483111,Delicia Concepción Masvernat,-31.3642,-58.0177,1,0,1,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/89483111
+w89512496,Maternal and Child Hospital Doctor Ramón Carrillo,-31.3877,-58.0406,1,1,1,FL1104305,Flood in Argentina,https://www.openstreetmap.org/way/89512496
+n11709521097,Centro de salud I-4 Castilla,-5.1829,-80.5926,0,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/node/11709521097
+n13239716983,Establecimiento de Salud Las Dalias,-5.1607,-80.6626,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/node/13239716983
+n14388378901,Hospital de la Solidaridad,-5.1979,-80.6199,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/node/14388378901
+n6863900517,Establecimiento de Salud I-2 Batánes,-5.1437,-80.1068,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/node/6863900517
+n7050468487,Establecimiento de Salud Vista Florida,-4.8773,-80.7381,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/node/7050468487
+n7082611550,Establecimiento de Salud Progreso Bajo,-4.9579,-80.5147,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/node/7082611550
+w1018726255,Hospital de Alta Complejidad de Piura,-5.1827,-80.6656,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1018726255
+w1034957866,Hospital Privado del Perú,-5.2455,-80.6528,0,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1034957866
+w1051957387,Establecimiento de Salud I-3 El Obrero,-4.9103,-80.6824,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1051957387
+w1056998804,Hospital Popular Regional Señor Cautivo,-5.1789,-80.6624,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1056998804
+w1134537644,Nuevo Hospital de Apoyo II-2 Sullana,-4.9064,-80.7253,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1134537644
+w1372149681,,-5.2015,-80.6384,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1372149681
+w1526143826,Establecimiento de Salus Santa Ana,-4.9513,-80.4528,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/1526143826
+w201126258,Hospital Regional Cayetano Heredia,-5.1869,-80.6226,1,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/201126258
+w385177976,SANNA/CLINICA BELÉN,-5.1857,-80.6277,1,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/385177976
+w397153191,Policlínico UDEP,-5.1712,-80.637,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/397153191
+w397500652,Hospital Jorge Reátegui Delgado,-5.1932,-80.6363,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/397500652
+w468265348,Establecimiento de Salud Los Algarrobos,-5.1751,-80.6464,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/468265348
+w484164115,Hospital de Apoyo de Chulucanas,-5.1037,-80.171,1,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/484164115
+w549395452,Hospital de apoyo II de Sullana,-4.8958,-80.6951,1,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/549395452
+w699814130,SISOL Salud Sullana,-4.8984,-80.6871,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/699814130
+w704105573,Hospital de Apoyo Santa Rosa,-5.184,-80.6656,1,0,1,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/704105573
+w852545213,Hospital I Essalud- Sullana,-4.9061,-80.6921,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/852545213
+w871682847,Establecimiento de Salud - La Encantada,-5.0927,-80.1983,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/871682847
+w960936214,Establecimiento de Salud San Pedro,-5.0987,-80.0307,0,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/960936214
+w960936612,Malinguitas,-5.0267,-80.2565,1,0,0,FL1104326,Flood in Peru,https://www.openstreetmap.org/way/960936612
+n10005127700,Hospital A C Camargo Câncer Center,-23.5654,-46.6351,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/10005127700
+n10250414415,Hospital Municipal De Nazaré Paulista,-23.161,-46.3942,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/10250414415
+n10900536669,Pronto Socorro Infantil,-23.4421,-46.9255,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/10900536669
+n10944473384,Hospital San Genaro,-23.5654,-46.5945,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/10944473384
+n11627004067,Consultório Odontolôgico Eliane M.A. Pinto,-23.5072,-46.869,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/11627004067
+n11776609819,Blanc,-23.5984,-46.6866,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/11776609819
+n12036484079,Beneficência Portuguesa,-23.5686,-46.6714,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12036484079
+n12316699492,Hospital Saint Patrick Jaguara,-23.5083,-46.7524,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12316699492
+n12316724384,Hospital Saint Patrick Osasco,-23.5338,-46.7766,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12316724384
+n12381270279,HOSPITAL SANTA MARCELINA- ITAQUERA,-23.5543,-46.4614,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12381270279
+n12485196777,Ícone da Visão São Paulo,-23.5794,-46.6822,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12485196777
+n12534869865,Amato,-23.5649,-46.678,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12534869865
+n12534877571,Sírio Libanês,-23.5734,-46.6681,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12534877571
+n12744833058,UBS Parque Andreense,-23.7588,-46.4608,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12744833058
+n12882260031,Albert Einstein,-23.572,-46.6696,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12882260031
+n12962118039,Ama Sapopemba.,-23.6115,-46.4933,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12962118039
+n12962123897,UBS Jardim Sapopemba.,-23.6115,-46.4928,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12962123897
+n12997883201,Hospital e Maternidade São Luiz Guarulhos,-23.4627,-46.5262,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/12997883201
+n13023067086,UBS Vila Reunidas I,-23.6044,-46.5327,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13023067086
+n13023090130,Casa do Parto - Sapopemba,-23.6042,-46.5327,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13023090130
+n13639558672,Pronto Atendimento José Pinto Ribeiro,-23.8521,-46.9435,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13639558672
+n13719902901,Santa casa,-23.5427,-46.6502,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13719902901
+n13723482485,Studio Kinesis Pilates em Santo André,-23.6642,-46.5317,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13723482485
+n13806067928,Hospital de Transplantes do Estado de São Paulo Euryclides de Jesus Zerbini,-23.5705,-46.6488,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13806067928
+n13938243002,Ambulatório Servidor Público,-23.5961,-46.6539,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13938243002
+n13938243303,Pronto Socorro Servidor Público Estadual - IAMSP,-23.5972,-46.6547,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13938243303
+n13984792902,Instituto de Infectologia Emílio Ribas,-23.5559,-46.6676,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/13984792902
+n14091972019,Unidade de Vigilância em Saúde - Pirituba,-23.4945,-46.7134,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/14091972019
+n14409258701,HCor,-23.5744,-46.6434,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/14409258701
+n1590255045,Hospital Family,-23.6057,-46.7505,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1590255045
+n1590265394,Intermédica Centro Clínico Taboão da Serra,-23.6069,-46.7539,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1590265394
+n1590265395,Fisioterapia Ortoclimed,-23.6066,-46.7542,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1590265395
+n1590265407,Predict Medicina Diagnóstica,-23.6063,-46.7543,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1590265407
+n1646829764,Pró Matre Paulista,-23.5657,-46.6494,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1646829764
+n1693998312,Hospital Militar de Área de São Paulo,-23.5697,-46.6134,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1693998312
+n1785442914,Pronto Socorro,-23.8908,-46.4204,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/1785442914
+n2762653462,Hospital Alemão Oswald Cruz,-23.5541,-46.6043,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/2762653462
+n3259907564,Hospital Vida's,-23.6751,-46.6856,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/3259907564
+n3443811672,Hospital Tide Setubal,-23.4972,-46.4401,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/3443811672
+n3501487380,Hospital Maternidade Jesus José e Maria,-23.4512,-46.5313,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/3501487380
+n4090970700,Hospital Policia Militar,-23.469,-46.6169,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4090970700
+n4341923594,Hospital Carlos Chagas,-23.472,-46.5323,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4341923594
+n4345157391,Hospital Unimed Guarulhos,-23.4694,-46.5382,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4345157391
+n4362935494,,-23.4988,-46.4774,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4362935494
+n4381762589,Examen,-23.5293,-46.6322,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4381762589
+n4588145837,Medicina Diagnóstica Lavoisier,-23.5452,-46.6431,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4588145837
+n4899871487,Hospital Total Cor,-23.5676,-46.651,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4899871487
+n4902197627,Santa Margiore,-23.5593,-46.632,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/4902197627
+n5745394212,Hospital Casa Verde,-23.5063,-46.6614,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/5745394212
+n6453422288,Hcor,-23.5757,-46.6431,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/6453422288
+n7107818985,Centro Oncológico,-23.5329,-46.2059,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/7107818985
+n7737364385,Incor,-23.5578,-46.6675,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/7737364385
+n7777718351,UBS Carmo,-23.6275,-47.0953,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/7777718351
+n8089580243,"Rua da Costa Nova do Prado, 447",-23.6655,-46.7814,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/8089580243
+n840695877,Hospital São Paulo,-23.5978,-46.6435,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/840695877
+n840722121,Hospital Amparo Maternal,-23.6001,-46.6434,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/840722121
+n8872479980,Clínica Individuar,-23.4768,-46.5327,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/8872479980
+n8902094517,Centro Hospitalar do Sistema Penitenciário CHSP/CASH,-23.5093,-46.619,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/8902094517
+n8939110117,AME Maria Zélia,-23.5324,-46.5992,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/8939110117
+n8968601017,HE Franco da Rocha,-23.3329,-46.7281,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/8968601017
+n9732582080,Hospital Municipal Dr. Aucipio da Silva Oliveira Junior,-23.2121,-46.8309,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/9732582080
+n9930024202,Pronto Atendimento Koiti Ishi,-23.6667,-46.609,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/9930024202
+n9995609616,Pronto Socorro Municipal de Itapecerica da Serra,-23.7109,-46.8489,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/node/9995609616
+r11182609,Hospital Nossa Senhora de Fátima,-23.6235,-46.5653,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/11182609
+r11197773,Centro de Saúde Doutor Victor Araujo H Mello Pinheiros,-23.5645,-46.6973,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/11197773
+r12317146,AACD - Osasco,-23.5085,-46.788,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/12317146
+r12484775,Hospital Vitória,-23.5632,-46.5618,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/12484775
+r12633804,Hospital Santa Virgínia,-23.5375,-46.5901,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/12633804
+r13517704,Hospital Doutor Vivaldo Martins Simões,-23.5249,-46.7719,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/13517704
+r14105362,IOVET - Instituto de Oncologia Veterinária,-23.5303,-46.6915,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/14105362
+r14315762,Hospital Israelita Albert Einstein,-23.5333,-46.6755,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/14315762
+r15794411,Casa da Criança Betinho Lar Espírita para Excepcionais,-23.5604,-46.5324,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/15794411
+r16113433,Hospital da Mulher,-23.5339,-46.6436,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/16113433
+r19437356,Hospital Dia : Campo Limpo,-23.6315,-46.7661,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/19437356
+r19468747,Complexo Hospitalar Cotoxó,-23.5362,-46.6883,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/19468747
+r19918291,Centro de Atenção Integral a Saúde Mental,-23.5882,-46.6382,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/19918291
+r19946802,,-23.5932,-46.6846,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/19946802
+r19960669,Pronto Socorro José Ibrahin,-23.5677,-46.7771,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/19960669
+r3281462,Conjunto Hospitalar do Mandaqui,-23.4849,-46.6314,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/3281462
+r8095963,Hospital Municipal Vereador José Storopolli,-23.5221,-46.5634,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/8095963
+r8546930,Pronto Socorro Municipal Lauro Ribas Braga,-23.512,-46.6266,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/8546930
+r9715297,Pronto Atendimento 24h,-23.7761,-46.2992,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/9715297
+r9946095,UPA III Carrão - Masataka Ota,-23.5499,-46.5339,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/relation/9946095
+w1004556890,Assistência Médica Ambulatorial Maria Zélia,-23.5318,-46.5991,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1004556890
+w1009286531,UBS Jardim das Pedras,-23.4191,-46.5904,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1009286531
+w1017607820,Unidade Mista de Saúde Monsenhor Jacob Conti,-23.1096,-46.725,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1017607820
+w1017631987,Hospital Israelita ST James Jarinu,-23.1103,-46.7295,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1017631987
+w1026086851,Unidade de Pronto Atendimento Judiapeba,-23.554,-46.2561,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1026086851
+w1028665828,Hospital São Camilo Ipiranga,-23.5834,-46.6117,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1028665828
+w1038784783,Hospital Municipal Enfermeiro Antônio Policarpo de Oliveira,-23.4116,-46.8251,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1038784783
+w1051172297,,-23.6107,-46.4795,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1051172297
+w1059899060,São Camilo,-23.5336,-46.6892,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1059899060
+w1069916104,UPA City Jaraguá,-23.4416,-46.7337,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1069916104
+w1072628517,Hospedaria de Cuidados Palhat,-23.5713,-46.6285,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1072628517
+w1072689270,Hospital Personal,-23.567,-46.5939,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1072689270
+w1072912608,Hospital Moriah,-23.615,-46.6603,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1072912608
+w1072928221,Hospital Leforte Liberdade,-23.5579,-46.6348,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1072928221
+w1073579043,Prevent Senior,-23.5644,-46.5917,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1073579043
+w1073579045,Hospital Sancta Maggiori,-23.5642,-46.5913,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1073579045
+w1074884375,Hospital Albert Sabin,-23.5258,-46.7117,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1074884375
+w1075719335,Instituto de Medicina Física e de Reabilitação,-23.5928,-46.629,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1075719335
+w1075965913,Hospital Sancta Maggiore Dubai,-23.6166,-46.702,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1075965913
+w1076258999,AE / AMA Sapopemba,-23.6116,-46.493,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1076258999
+w1077025687,Hospital Oswaldo Cruz,-23.5623,-46.638,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1077025687
+w1077044306,Centro de Referência e Treinamento DST/Aids-SP,-23.5966,-46.6358,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1077044306
+w1077056900,Hospital do Servidor Público Municipal,-23.5673,-46.639,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1077056900
+w1077106761,Hospital Sancta Maggiore,-23.5842,-46.6707,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1077106761
+w1078451884,Hospital Pérola Byington,-23.5563,-46.6393,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1078451884
+w1078460293,Hospital São Luiz Unidade Jabaquara,-23.6438,-46.6431,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1078460293
+w1078730404,Hospital Avicena,-23.544,-46.5856,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1078730404
+w1081075453,Hospital Sancta Maggiore Paraíso,-23.5709,-46.6417,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1081075453
+w1085505167,Hospital Samaritano,-23.5651,-46.6468,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1085505167
+w1102339004,Santa Casa de Francisco Morato,-23.2791,-46.7391,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1102339004
+w1110389448,Hospital Alvorada Moema,-23.6014,-46.6613,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1110389448
+w1110770140,Unidade de Pronto Atendimento Paulista,-23.4367,-46.5489,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1110770140
+w1117898016,Hospital de Clínicas de Campo Limpo,-23.2094,-46.7723,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1117898016
+w1117930079,Hospital da Cidade 65,-23.2122,-46.8309,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1117930079
+w112752680,Hospital Geral de Pedreira,-23.6811,-46.6763,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/112752680
+w1138943928,Centro Médico Hospitalar Santa Helena,-23.6878,-46.4516,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1138943928
+w1159016686,Pronto-Atendimento de Amador Bueno,-23.5357,-46.9824,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1159016686
+w1163646760,Hospital Municipal Euryclides de Jesus Zerbini,-23.6222,-46.5637,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1163646760
+w1163675476,DaVita Tratamento Renal,-23.6222,-46.5648,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1163675476
+w1164859373,Hospital Beneficência Portuguesa de São Caetano do Sul,-23.6238,-46.5654,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1164859373
+w1173178228,"Hospital e Maternidade São Luiz, São Caetano",-23.629,-46.5794,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1173178228
+w1174667885,UPA,-23.212,-46.8308,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1174667885
+w1178586003,NotreDame Intermédica,-23.6651,-46.5219,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1178586003
+w1179624563,Hospital Coração de Jesus,-23.662,-46.5274,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1179624563
+w1180141319,Hospital São José do ABC,-23.6729,-46.5147,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1180141319
+w1181009931,Hospital de Clinicas Anjo Gabriel,-23.3086,-46.5669,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1181009931
+w1183565099,Hospital Infantil Darcy Vargas,-23.5927,-46.7109,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1183565099
+w1184278876,Hospital Central São Caetano do Sul,-23.6172,-46.5722,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1184278876
+w1184570546,UPA Bangu Santo André,-23.6408,-46.5279,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1184570546
+w1190292917,Hospital Intermédica ABC,-23.6702,-46.566,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1190292917
+w1191404779,Hospital Yes,-23.5387,-46.9179,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1191404779
+w1192551236,Hospital Regional de Suzano,-23.5395,-46.3242,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1192551236
+w1198547513,Hospital da Mulher Maria José dos Santos Stein,-23.6352,-46.4998,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1198547513
+w1199224064,Pronto Socorro do Mutinga,-23.5009,-46.8147,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1199224064
+w1203970443,Hospital Municipal de Barueri Doutor Francisco Moran,-23.497,-46.872,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1203970443
+w1211147203,Unidade de Pronto Atendimento Vereador José da Rocha Gonçalves,-23.748,-46.4003,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1211147203
+w1213087693,NotreDame Intermédica Hospital e Pronto Socorro Santa Cecilia,-23.5353,-46.6546,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1213087693
+w1213830900,Hospital Regional Rota dos Bandeirantes,-23.5398,-46.8742,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1213830900
+w1214775121,Hospital Bartira,-23.6304,-46.5218,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1214775121
+w1215578277,Sabará Hospital Infantil,-23.5499,-46.6593,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1215578277
+w1215612817,Hospital e Maternidade Ipiranga Arujá,-23.3932,-46.3225,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1215612817
+w1216788483,Higienópolis Medical Center,-23.55,-46.6587,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1216788483
+w1217778553,Santa Maria,-23.5721,-46.6469,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1217778553
+w1221374253,Hospital Nove de Julho,-23.5593,-46.6553,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1221374253
+w1221447693,Hospital Leforte - Unidade Morumbi,-23.5857,-46.7175,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1221447693
+w1221785927,Hospital das Acácias,-23.6656,-46.5162,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1221785927
+w1225042198,Hospital Sancta Maggiore,-23.5801,-46.6639,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1225042198
+w1225485527,Hospital Municipal Brigadeiro,-23.5829,-46.6674,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1225485527
+w1225485537,A.C Camargo,-23.5839,-46.6693,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1225485537
+w1226469553,Casa de Saúde São João de Deus,-23.4757,-46.7549,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1226469553
+w123803627,Santa Casa de Misericórdia de Santo Amaro,-23.6502,-46.7049,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/123803627
+w124253228,Hospital Psiquátrico da Água Funda,-23.6441,-46.6274,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/124253228
+w124962731,Hospital Santa Paula,-23.6056,-46.6759,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/124962731
+w1254384569,Centro Médico São Lucas,-23.474,-46.3518,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1254384569
+w125450889,AACD Ibirapuera,-23.597,-46.6518,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/125450889
+w125450915,Complexo Hospitalar Edmundo Vasconcelos,-23.5956,-46.6523,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/125450915
+w125450939,Hospital do Servidor Público Estadual,-23.5953,-46.6536,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/125450939
+w125450941,Hospital do Servidor Público Estadual,-23.5967,-46.6541,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/125450941
+w1259561813,HMU - Hospital Municipal de Urgências,-23.4529,-46.5162,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1259561813
+w1259787186,NotreDame,-23.183,-46.8825,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1259787186
+w125998418,Hospital da Cruz Vermelha,-23.6133,-46.6563,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/125998418
+w1292169372,Prevent Senior Londres - Núcleo de Medicina Avançada e Diagnóstica,-23.5626,-46.6918,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1292169372
+w1299585078,Unidade de Pronto Atendimento Sadako Sedoguti,-23.4392,-46.3238,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1299585078
+w1315538862,Unidade de Pronto de Atendimento Doutor Luiz Antônio de Abreu Sampaio Dora,-23.4007,-46.7471,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1315538862
+w1348051378,Hospital Municipal e Maternidade Professor Mario Degni,-23.5779,-46.7647,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1348051378
+w1348051388,Unidade de Pronto Atendimento Rio Pequeno III,-23.5763,-46.765,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1348051388
+w1349207454,Hospital Sancta Maggiore - Unidade Rússia,-23.5804,-46.7109,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1349207454
+w1356971101,Hospital Cruzeiro do Sul,-23.5373,-46.7768,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1356971101
+w1356971104,Hospital São Francisco,-23.5366,-46.7768,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1356971104
+w1365739602,UBS Santo Antônio,-23.6176,-46.5747,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1365739602
+w1376493185,UBS Parque Andreense,-23.7589,-46.4607,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1376493185
+w1377317648,UPA Jardim Revista,-23.5175,-46.2928,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1377317648
+w1395613617,Pronto Socorro Infantil,-23.5282,-46.8405,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1395613617
+w1415738464,Hospital Municipal de Nazaré Paulista,-23.1612,-46.3943,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1415738464
+w1415905250,Pronto Socorro Municipal de Itapecerica da Serra,-23.7109,-46.8488,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1415905250
+w1415906664,Hospital e Maternidade Amador Aguiar,-23.5069,-46.7879,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1415906664
+w1416347427,Instituto de Reabilitação Lucy Montoro,-23.6322,-46.7351,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1416347427
+w1416347692,Centro Médico PMESP,-23.4691,-46.6192,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1416347692
+w1423327387,Hospital São Luiz Alphaville,-23.5026,-46.8372,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1423327387
+w1450959081,Pronto Socorro Doutor Osmar Mesquita,-23.4986,-46.7932,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1450959081
+w1451138444,Pronto-Socorro Doutor Antônio Flávio França,-23.5121,-46.7757,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1451138444
+w1451862942,Maternidade Estadual Leonor Bueno de Moraes,-23.336,-46.7236,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1451862942
+w1452052514,Hospital Geriátrico Dom Pedro II,-23.4668,-46.5828,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1452052514
+w1454311509,AMA Paraisópolis,-23.6166,-46.7206,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1454311509
+w1455364094,,-23.6169,-46.7233,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1455364094
+w1462178653,Centro Clínico Barra Funda,-23.5289,-46.6685,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1462178653
+w1468996382,Pronto Socorro Rômulo Fonseca Guimarães,-23.4958,-46.8119,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1468996382
+w1470035719,Hospital Santa Clara,-23.5333,-46.5274,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1470035719
+w1470035720,,-23.5336,-46.5275,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1470035720
+w1500898024,Hospital Doutor Luiz Camargo da Fonseca e Silva,-23.8903,-46.4211,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1500898024
+w1500898025,Pronto Socorro Infantil,-23.891,-46.4216,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1500898025
+w1528606251,Hospital Unimed Jundiaí - Unidade Anchieta,-23.1831,-46.8907,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1528606251
+w1528606254,Unimed Jundiaí - Pronto Atendimento Adulto,-23.1907,-46.8928,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1528606254
+w1528609154,Unimed Jundiaí - Pronto-Atendimento Infantil,-23.1837,-46.8872,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1528609154
+w154251421,Hospital e Maternidade Cristóvão da Gama,-23.6685,-46.5266,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/154251421
+w154516379,Unidade de Pronto Atendimento Perimetral,-23.6632,-46.5262,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/154516379
+w1553040127,Complexo Municipal de Saúde Aurelino Santos - Sr. Nego,-23.6582,-46.8049,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1553040127
+w1553238271,Unidade de Pronto Atendimento 24H Doutora Zilda Arns,-23.6723,-46.8044,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1553238271
+w1557742154,Sancta Maggiore,-23.6183,-46.6322,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1557742154
+w1568790004,UBS Jardim d'Abril,-23.576,-46.7751,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1568790004
+w158788584,Hospital Universitário,-23.5647,-46.7411,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/158788584
+w1593836509,Hospital Dia Mooca,-23.571,-46.5753,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1593836509
+w1595082105,Hospital da Criança,-23.6432,-46.6427,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1595082105
+w1596709718,UPA Tito Lopes,-23.499,-46.4431,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/1596709718
+w165265046,Pronto Socorro Municipal Doutor Caetano Virgílio Neto,-23.5844,-46.739,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/165265046
+w168661023,NotreDame Intermédica - Hospital Nova Vida,-23.5417,-46.9268,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/168661023
+w176499521,Hospital Beneficência Portuguesa,-23.5674,-46.6415,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/176499521
+w179454018,Pronto Socorro Infantil de Cotia,-23.6044,-46.924,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/179454018
+w179550055,Hospital da Mulher,-23.7026,-46.549,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/179550055
+w179598506,IFOR,-23.7131,-46.5472,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/179598506
+w183680002,Hospital Municipal Santa Marcelina Cidade Tiradentes - Carmem Prudente,-23.5969,-46.4037,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/183680002
+w184294613,Hospital Mairiporã,-23.3208,-46.5902,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/184294613
+w189149865,Hospital Geral Professor Doutor Waldemar de Carvalho Pinto Filho,-23.4498,-46.495,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/189149865
+w191510469,Hospital Sírio Libanês,-23.5575,-46.6538,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/191510469
+w195350819,Hospital Israelita Albert Einstein,-23.592,-46.6388,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/195350819
+w195664900,Hospital Estadual Vila Alpina,-23.5931,-46.5614,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/195664900
+w198297951,Hospital e Maternidade São Cristóvão,-23.5693,-46.5855,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/198297951
+w198710865,Santa Casa de Misericórdia de Suzano,-23.5521,-46.3067,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/198710865
+w199918914,Hospital IGESP,-23.5609,-46.6509,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/199918914
+w218135037,Hospital Municipal Vila Santa Catarina Dr. Gilson de C. Marques de Carvalho,-23.6571,-46.6534,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/218135037
+w218159198,Pronto Socorro,-23.8809,-46.7944,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/218159198
+w230494744,,-23.5357,-46.655,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/230494744
+w231104142,Hospital Municipal Doutor Ignácio Proença de Gouvêa,-23.5719,-46.5901,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/231104142
+w231290484,Hospital Novo Atibaia,-23.1172,-46.5432,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/231290484
+w231405181,Santa Casa de São Paulo,-23.5427,-46.6502,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/231405181
+w234158863,Hospital de Clínicas Luzia de Pinho Melo,-23.5106,-46.1948,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/234158863
+w236111224,Hospital de Regional Cotia,-23.6086,-46.9198,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/236111224
+w236111251,Hospital e Maternidade São Francisco,-23.6067,-46.9209,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/236111251
+w244162013,Hospital Municipal Doutor Moysés Deutsch,-23.6923,-46.7754,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/244162013
+w246791380,Hospital Veterianário Universitário Metodista,-23.7069,-46.5715,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/246791380
+w252061984,Hospital Nossa Senhora do Pari,-23.5319,-46.6212,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/252061984
+w253040761,Hospital Neo Mater,-23.6708,-46.5662,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/253040761
+w253535403,Hospital e Maternidade Santa Helena,-23.6974,-46.5476,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/253535403
+w253740051,Hospital Municipal Doutora Zilda Arns Neumann,-23.6919,-46.5871,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/253740051
+w255472872,Hospital e Maternidade Assunção,-23.7187,-46.5605,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/255472872
+w256252796,Hospital Municipal Arthur Ribeiro de Saboya,-23.6534,-46.6457,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/256252796
+w256609755,Quarteirão da Saúde,-23.6863,-46.6172,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/256609755
+w258413859,Hospital Santa Rita,-23.5822,-46.6412,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/258413859
+w258988512,Hospital e Maternidade Santa Maria da Cruz Azul,-23.566,-46.6222,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/258988512
+w259805391,Hospital Anchieta,-23.7142,-46.5445,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/259805391
+w260876142,Hospital Geral Jesus Teixeira da Costa,-23.5526,-46.4051,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/260876142
+w263262010,,-23.716,-46.5742,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/263262010
+w266958218,Hospital Central de Guaianases,-23.5379,-46.4032,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/266958218
+w273896237,Unidade de Pronto Atendimento 24H Riacho Grande,-23.7819,-46.5298,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/273896237
+w274858467,Hospital da Luz,-23.5815,-46.6402,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/274858467
+w277036814,Hospital São Rafael,-23.5797,-46.6445,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/277036814
+w277076508,Hospital A C Camargo Câncer Center,-23.5652,-46.6377,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/277076508
+w277806189,Hospital Presidente,-23.4765,-46.6106,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/277806189
+w286004712,Hospital e Maternidade NotreCare ABC,-23.6908,-46.5478,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/286004712
+w288264984,Hospital Lacan,-23.7107,-46.5679,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/288264984
+w292097736,Hospital e Maternidade Beneficência Portuguesa,-23.6602,-46.5326,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/292097736
+w292983252,Hospital Municipal Universitário,-23.6545,-46.5732,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/292983252
+w293133962,Unidade de Pronto Atendimento Demarchi / Batistini,-23.7446,-46.5642,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/293133962
+w293632415,Hospital Santa Helena,-23.6923,-46.555,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/293632415
+w294443227,Unidade de Pronto Atendimento 24H Silvina- Ferrazópolis,-23.7272,-46.5486,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/294443227
+w297784128,Complexo Hospitalar da Unimed Guarulhos,-23.4632,-46.52,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/297784128
+w298549755,Hospital Carlos Chagas,-23.4717,-46.5287,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/298549755
+w298953601,Next Saúde,-23.6866,-46.6189,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/298953601
+w301324089,Instituto Brasileiro de Controle do Câncer,-23.5476,-46.6001,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/301324089
+w301324091,Hospital Infantil Cândido Fontoura,-23.5519,-46.5852,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/301324091
+w302521940,Santa Casa,-23.1147,-46.5501,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/302521940
+w303710956,Unidade de Pronto Atendimento 24H União/Alvarenga,-23.7408,-46.5981,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/303710956
+w310229718,Unidade de Pronto Atendimento André Dias,-23.6709,-46.5831,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/310229718
+w313850657,Pronto Socorro Doutor Conrado Cesarino Nuvolini,-23.5547,-46.802,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/313850657
+w317854305,Hospital Geral Cachoeirinha,-23.4814,-46.6718,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/317854305
+w318404108,Hospital Municipal Doutor Fernando Mauro Pires da Rocha,-23.6488,-46.7487,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/318404108
+w318404110,Hospital Regional Sul,-23.6554,-46.7059,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/318404110
+w318405623,Pronto Socorro Santa Casa de Santo Amaro,-23.6506,-46.7041,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/318405623
+w319430061,H.Olhos ABC,-23.695,-46.5534,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/319430061
+w319792790,Hospital Santa Marcelina do Itaim Paulista O.S.S,-23.4924,-46.389,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/319792790
+w320141806,Hospital Central Sorocabana,-23.5243,-46.7013,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/320141806
+w326793805,Hospital e Maternidade Santa Elisa,-23.1829,-46.8924,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/326793805
+w33910102,Instituto Dante Pazzanese de Cardiologia,-23.5846,-46.6516,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/33910102
+w346317018,Ambulatório Regional Sul,-23.6515,-46.7047,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/346317018
+w346956403,Hospital Alvorada,-23.6504,-46.7096,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/346956403
+w34875563,Unidade de Pronto Atendimento Lapa,-23.5378,-46.7219,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/34875563
+w351250947,Unidade de Pronto Atendimento Luzita,-23.6993,-46.5071,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/351250947
+w353276807,Hospital Regional de Jundiaí,-23.1824,-46.8898,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/353276807
+w356723156,HCor - Hospital do Coração,-23.5731,-46.6436,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/356723156
+w357570514,Hospital Santa Cruz,-23.5975,-46.6325,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/357570514
+w362292177,Hospital Pitangueiras,-23.2022,-46.8836,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/362292177
+w363004051,Instituto de Tratamento do Câncer Infantil,-23.552,-46.677,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/363004051
+w364822999,Hospital Regional do Alto Tietê,-23.541,-46.2915,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/364822999
+w369787169,Hospital Alemão Oswaldo Cruz,-23.5693,-46.643,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/369787169
+w371980083,Hospital São Caetano,-23.6189,-46.5724,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/371980083
+w374182770,Hospital de Caridade São Vicente de Paulo,-23.184,-46.8898,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/374182770
+w375977786,Hospital Municipal Doutor Cármino Caricchio,-23.5331,-46.5664,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/375977786
+w383097744,Hospital e Maternidade Salvalus,-23.5467,-46.6046,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/383097744
+w403388660,Unidade de Pronto Atendimento Doutor Akira Tada,-23.6148,-46.7782,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/403388660
+w403397421,Ambulatório Médico de Especialidades Taboão da Serra,-23.6195,-46.7695,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/403397421
+w409092700,Hospital Geral de Pirajussara,-23.6406,-46.8098,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/409092700
+w410222563,Hospital Samaritano,-23.539,-46.6622,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/410222563
+w412604184,Hospital Santa Catarina,-23.5696,-46.6453,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/412604184
+w414831650,Hospital Estadual de Diadema,-23.7066,-46.6089,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/414831650
+w420088968,Departamento de Cirurgia,-23.5422,-46.6507,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/420088968
+w420088990,Hospital Santa Isabel,-23.5427,-46.6507,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/420088990
+w420089010,Hospital Santa Isabel,-23.5427,-46.6509,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/420089010
+w420089033,Departamento de Obstetrícia e Ginecologia,-23.5432,-46.6508,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/420089033
+w420089048,Pronto Socorro Central - Santa Casa de São Paulo,-23.5432,-46.6499,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/420089048
+w423652359,Hospital Maternidade Cachoeirinha,-23.4802,-46.6715,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/423652359
+w423734886,Hospital Municipal Infantil Menino Jesus,-23.5603,-46.6474,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/423734886
+w423876249,Hospital Nipo-Brasileiro,-23.5075,-46.569,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/423876249
+w424631095,Ambulatório do Sindicato dos Metalúrgicos de São Paulo,-23.5521,-46.6301,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/424631095
+w424941734,Unidade de Pronto Atendimento Municipal Centro,-23.5313,-46.7764,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/424941734
+w424946527,Hospital Municipal Antônio Giglio,-23.5322,-46.7772,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/424946527
+w425330495,Hospital Ruben Berta,-23.6024,-46.6518,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/425330495
+w425535627,Unidade de Pronto Atendimento Rudge Ramos,-23.6552,-46.5741,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/425535627
+w425537735,HRIM – Hospital do Rim,-23.5965,-46.6458,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/425537735
+w426008304,Hospital e Maternidade São Luiz Osasco,-23.5318,-46.7815,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/426008304
+w426849375,Hospital Municipal de Emergência Albert Sabin,-23.6179,-46.5565,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/426849375
+w427243761,HOlhos,-23.5737,-46.644,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/427243761
+w429910975,Hospital Nossa Senhora do Rosário,-23.2072,-46.8017,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/429910975
+w430116684,Unidade de Pronto Atendimento Atalaia,-23.6076,-46.9466,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/430116684
+w431470580,Hospital Adventista de São Paulo,-23.5635,-46.6342,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/431470580
+w435935865,Hospital Sancta Maggiore,-23.5524,-46.6249,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/435935865
+w437199936,Hospital Municipal Professor Doutor Alípio Corrêa Netto,-23.4996,-46.4726,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/437199936
+w437648955,Hospital Geral de São Mateus,-23.5947,-46.4867,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/437648955
+w438157726,Pronto Socorro Municipal Julio Tupy,-23.5275,-46.4113,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/438157726
+w440021508,,-23.5674,-46.6428,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/440021508
+w440022776,Hospital Filantrópico A Beneficência Portuguesa,-23.5284,-46.5503,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/440022776
+w440676906,Hospital Dia Rede Hora Certa,-23.5265,-46.5506,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/440676906
+w441462654,Hospital Cruz Azul Ambulatório,-23.4435,-46.5353,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/441462654
+w442804134,Hospital Municipal Doutor Alexandre Zaio,-23.5428,-46.5018,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/442804134
+w444207364,Hospital Santa Marcelina,-23.5543,-46.4614,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/444207364
+w448194268,Hospital São Bernardo,-23.6931,-46.5537,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/448194268
+w449143350,Hospital Estadual Doutor Albano da Franca Rocha Sobrinho,-23.3397,-46.7306,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/449143350
+w450167620,Hospital Jardins,-23.5658,-46.6866,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/450167620
+w452872359,Hospital Municipal Manuel de Paiva,-23.4406,-46.4099,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/452872359
+w455336051,Hospital Heliópolis,-23.6087,-46.5934,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/455336051
+w460241940,AACD,-23.5005,-46.1778,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/460241940
+w463546957,Pronto Atendimento Sancta Maggiore Tatuapé,-23.5429,-46.5831,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/463546957
+w463619231,Hospital Maternidade Leonor Mendes de Barros,-23.5359,-46.5887,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/463619231
+w463948609,Hospital e Maternidade Albert Sabin,-23.1141,-46.5709,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/463948609
+w464431791,Hospital Santa Helena,-23.6678,-46.5205,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/464431791
+w467681159,Hospital Ipiranga,-23.5843,-46.6116,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/467681159
+w467706619,Hospital Monumento,-23.5942,-46.5968,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/467706619
+w468420898,Policlínica Dona Leonil Crê Bortolosso/ Zona Norte,-23.5139,-46.789,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/468420898
+w470368857,Unidade de Pronto Atendimento Alves Dias/Assunção,-23.7246,-46.5769,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/470368857
+w473642322,Unidade de Pronto Atendimento Doutor João Eduardo Charles,-23.6998,-46.5438,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/473642322
+w475556498,Hospital Geral de Itaquaquecetuba,-23.4722,-46.3457,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/475556498
+w477214805,Hospital Ana Costa,-23.8798,-46.4214,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/477214805
+w485729221,Hospital Regional de Ferraz de Vasconcelos Doutor Osiris Florindo Coelho,-23.5384,-46.3585,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/485729221
+w488774150,Hospital Universitário de Jundiaí,-23.2053,-46.8921,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/488774150
+w491622663,Hospital Maternidade Vitalina Francisca Ventura,-23.3659,-46.7496,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/491622663
+w491622666,Hospital Mista Rosa Santa Pasin Aguiar,-23.3666,-46.7504,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/491622666
+w495256331,Hospital e Maternidade Santa Joana,-23.5746,-46.6386,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/495256331
+w495778264,Hospital Santana,-23.5334,-46.2052,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/495778264
+w495888948,Unidade de Pronto Atendimento Doutor Franco da Rocha,-23.3335,-46.7248,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/495888948
+w495894012,Hospital Previna,-23.3302,-46.728,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/495894012
+w496553682,Unidade de Pronto Atendimento - 24 horas- Cezar de Souza,-23.5007,-46.1767,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/496553682
+w497712460,"CURE - Central de Urgências, Remoções e Emergências",-23.518,-46.1869,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/497712460
+w498441142,Vagalume Saúde Infantil,-23.5091,-46.1939,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/498441142
+w504649304,Hospital Santa Maria de Suzano,-23.5352,-46.3135,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/504649304
+w506848526,AME Ambulatório Médico,-23.1133,-46.5419,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/506848526
+w51387571,Hospital das Clínicas,-23.557,-46.6699,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/51387571
+w519782243,Pronto Socorro Itamaraty Perdizes,-23.5326,-46.6774,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/519782243
+w520832975,,-23.531,-46.6642,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/520832975
+w520833353,,-23.5312,-46.6642,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/520833353
+w520833364,,-23.5313,-46.6643,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/520833364
+w529087417,Complexo Hospitalar Padre Bento,-23.4658,-46.5503,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/529087417
+w531293322,Hospital Stella Maris,-23.4786,-46.5513,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/531293322
+w531469578,Hospital Geral do Grajaú Professor Liberato John Alphonse de Dio,-23.7291,-46.6908,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/531469578
+w536237836,Pronto Socorro Municipal de Itapevi,-23.5403,-46.9338,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/536237836
+w536240108,Hospital Geral de Itapevi,-23.5378,-46.9428,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/536240108
+w536944415,Pronto Socorro Municipal Dona Maria Antonieta Ferreira de Barros,-23.7489,-46.6907,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/536944415
+w540792006,Pronto Socorro e Maternidade Doutor Frederico de Figueiredo Monte,-23.8382,-46.8113,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/540792006
+w541439610,Maternidade Maria do Espírito Santo Martins,-23.8387,-46.8116,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/541439610
+w541461062,AMA Jardim Icaraí,-23.7441,-46.7053,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/541461062
+w543914193,Unidade de Pronto Atendimento Portão,-23.5967,-46.9045,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/543914193
+w546125776,Hospital Geral de Carapicuíba Doutor Francisco de Moura Coutinho Filho,-23.5341,-46.8303,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/546125776
+w548382726,Hospital e Maternidade São Lucas,-23.7059,-46.4157,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/548382726
+w548713559,Casa de Saúde de Guarulhos,-23.4733,-46.5402,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/548713559
+w548889178,Hospital Ipiranga,-23.529,-46.198,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/548889178
+w549193784,Hospital e Maternidade Ribeirão Pires,-23.7139,-46.4205,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/549193784
+w549623564,Unidade Pronto Atendimento Maria Dirce,-23.4342,-46.4265,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/549623564
+w554172843,Hospital Sirio Libanes Unidade Itaim,-23.585,-46.6749,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/554172843
+w555488653,Unidade de Pronto Atendimento Fazendinha,-23.4109,-46.8835,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/555488653
+w568347746,AME Ambulatório Médico,-23.1131,-46.5414,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/568347746
+w572716259,Hospital Municipal Doutor Guido Guida,-23.5154,-46.3472,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/572716259
+w584954468,Santa Casa Mogi das Cruzes,-23.5215,-46.1867,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/584954468
+w585997946,Hospital Estadual de Sapopemba,-23.6107,-46.4925,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/585997946
+w599507017,Unidade de Pronto Atendimento Cohab II,-23.5302,-46.8277,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/599507017
+w599509089,Policlínica Carapicuíba,-23.5712,-46.824,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/599509089
+w603888345,Hospital da Graça,-23.6573,-46.9482,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/603888345
+w605391570,Unidade de Pronto Atendimento II - Oropó,-23.5735,-46.2159,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/605391570
+w605949135,Hospital Municipal de Mogi das Cruzes Prefeito Waldemar Costa Filho,-23.5416,-46.221,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/605949135
+w608116085,Mogi-Mater Hospital e Maternidade,-23.5255,-46.1891,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/608116085
+w610575842,UPA Paraíso,-23.4217,-46.5056,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/610575842
+w618173044,Hospital dos Olhos,-23.4874,-46.6222,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/618173044
+w619540617,Municipal Hospital of the Children and Teenager,-23.4669,-46.5324,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/619540617
+w622379738,Hospital Municipal Professor Doutor Waldomiro de Paula,-23.5311,-46.4445,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/622379738
+w622915666,Pronto Socorro Engenho Novo,-23.4878,-46.8923,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/622915666
+w623216660,Hospital Santo Expedito,-23.5785,-46.4421,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/623216660
+w623665599,AMA/UBS Jardim Elba,-23.6213,-46.5093,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/623665599
+w624095687,Hospital do Humaita,-23.9501,-46.4596,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/624095687
+w627179318,Unidade de Pronto Atendimento Barão de Mauá,-23.6667,-46.4292,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/627179318
+w627249428,Unidade de Pronto Atendimento Vila São Pedro,-23.7183,-46.5271,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/627249428
+w627271180,Hospital de Clínicas Doutor Radamés Nardini,-23.6727,-46.4503,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/627271180
+w627282848,Unidade de Pronto Atendimento 24H Zaíra,-23.655,-46.4481,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/627282848
+w627449228,Hospital Sagrada Família,-23.6835,-46.4602,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/627449228
+w633160131,Pronto Atendimento Antônio Tanoeiro,-23.6431,-46.3176,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/633160131
+w636607756,UPA Parelheiros,-23.8159,-46.7355,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/636607756
+w641688037,Hospital Nossa Senhora de Fátima,-23.5366,-46.7815,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/641688037
+w647536288,Pronto-Socorro e Maternidade Nair Fonseca Leitão Arantes,-23.5114,-46.8721,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/647536288
+w647536289,Pronto Socorro Infantil,-23.511,-46.8716,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/647536289
+w648725385,Hospital Ipiranga - Unidade Avançada,-23.5528,-46.3072,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/648725385
+w672938979,Pronto Socorro André Sacco,-23.5419,-46.801,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/672938979
+w674307153,Pronto Socorro Adulto e Infantil,-23.3928,-46.7132,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/674307153
+w674749360,Unidade de Pronto de Atendimento 24H,-23.3383,-46.839,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/674749360
+w677541950,Pronto Socorro Muncipal Arnaldo de Figueiredo Freitas,-23.5321,-46.8915,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/677541950
+w678966520,Pronto Socorro José Agostinho dos Santos,-23.4859,-46.8045,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/678966520
+w682318862,Hospital Geral de Taipas,-23.4437,-46.7179,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/682318862
+w684058620,Clinica Santo Antonio,-23.5409,-46.368,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/684058620
+w685107075,Hospital Municipal Santa Ana,-23.4424,-46.9251,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/685107075
+w688215314,Unidade de Pronto Atendimento 24H,-23.5365,-46.9014,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/688215314
+w692901375,Clinica de Todos,-23.5386,-46.3634,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/692901375
+w697850917,"Hospital Geral ""Dr. José Pangella"" de Vila Penteado",-23.4857,-46.6952,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/697850917
+w698116002,Hospital São Camilo,-23.4876,-46.6275,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/698116002
+w699010708,Hapvida NotreDrame Intermédica,-23.5492,-46.9361,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/699010708
+w704404176,Hospital Espírita Fabiano de Cristo,-23.3873,-46.7161,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/704404176
+w707157357,,-23.415,-46.7514,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/707157357
+w707446775,Pronto Socorro Municipal,-23.5525,-46.3062,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/707446775
+w707446776,Pronto Socorro Infantil,-23.5525,-46.3059,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/707446776
+w716836733,Centro Médico São Gabriel,-23.5228,-46.5428,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/716836733
+w717204057,Assistência Médica Ambulatorial Sítio da Casa Pintada,-23.5101,-46.4467,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/717204057
+w717892300,Unidade de Pronto Atendimento Magini Centro,-23.6625,-46.4597,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/717892300
+w718132867,Unidade de Pronto Atendimento,-23.6868,-46.46,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/718132867
+w719029766,Hospital São Luiz Gonzaga,-23.4589,-46.582,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/719029766
+w720399974,Itaci,-23.5521,-46.6771,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/720399974
+w720944352,Hospital Dom Alvarenga,-23.5964,-46.6089,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/720944352
+w722312861,Hospital São Camilo,-23.534,-46.6884,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/722312861
+w722332135,Hospital e Maternidade Metropolitano,-23.5306,-46.6972,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/722332135
+w722756944,Hospital Sancta Maggiore,-23.5414,-46.6493,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/722756944
+w723285940,Hospital San Paolo,-23.4958,-46.6251,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/723285940
+w723288481,Hospital e Maternidade Nossa Senhora do Rosário,-23.5117,-46.5839,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/723288481
+w723555769,Hospital e Maternidade São Luiz Anália Franco,-23.5489,-46.5582,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/723555769
+w723566678,Hospital CEMA,-23.545,-46.5908,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/723566678
+w723677120,Hospital Villa-Lobos,-23.5633,-46.59,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/723677120
+w724003859,Pronto Socorro Vanderson César de Almeida,-23.5407,-46.8813,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/724003859
+w727512728,HospitalIs,-23.5029,-46.878,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/727512728
+w730903734,Hospital Brasil,-23.6682,-46.5315,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/730903734
+w736826824,Hospital Israelita Albert Einstein,-23.5909,-46.621,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/736826824
+w736837545,Hospital e Maternidade Sepaco Vila Mariana,-23.5952,-46.6275,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/736837545
+w739167117,Hospital Municipal Doutor Benedicto Montenegro,-23.5882,-46.5144,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/739167117
+w743185590,Hospital Estadual Mário Covas,-23.6709,-46.5332,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/743185590
+w743455342,Hospital Sancta Maggiore,-23.664,-46.57,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/743455342
+w744172182,Centro Hospitalar Municipal de Santo André,-23.6656,-46.5275,0,1,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/744172182
+w749831140,Maternidade Municipal Alice Campos Mendes Machado,-23.649,-46.8475,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/749831140
+w75490092,Albert Einstein Israelite Hospital,-23.5998,-46.7154,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/75490092
+w75978324,,-23.4886,-46.7382,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/75978324
+w769067122,Unidade de Pronto Atendimento Santa Luzia,-23.6939,-46.3974,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/769067122
+w778308923,Hospital e Maternidade América,-23.6701,-46.4495,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/778308923
+w778389562,Hospital Santa Casa de Mauá,-23.6806,-46.4611,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/778389562
+w778404529,,-23.4418,-46.4724,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/778404529
+w778404530,,-23.442,-46.4723,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/778404530
+w781353717,Hospital Municipal de Parelheiros,-23.8247,-46.7264,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/781353717
+w783175300,Hospital e Maternidade Paulo Sacramento,-23.1895,-46.8792,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/783175300
+w785459956,Hospital Sao Luis Morumbi,-23.5909,-46.7038,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/785459956
+w785740797,Hospital Municipal Integrado Santo Amaro,-23.6497,-46.7043,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/785740797
+w790375361,Hospital de Clinicas Municipal de São Bernardo do Campo,-23.7328,-46.5776,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/790375361
+w79392965,Casa de Saúde Nossa Senhora de Fátima,-23.4878,-46.761,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/79392965
+w79442277,Hospital Municipal Doutor José Soares Hungria,-23.4846,-46.7275,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/79442277
+w79877355,Centro de Atenção Integrada à Saúde Mental Philippe Pinel,-23.4868,-46.724,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/79877355
+w798979870,Hospital Premier,-23.6152,-46.6943,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/798979870
+w804968984,Unidade de Pronto Atendimento Jardim Santo André,-23.7073,-46.4955,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/804968984
+w807535623,Hospital Estadual de Francisco Morato Professor Carlos da Silva Lacaz,-23.284,-46.7471,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/807535623
+w813320042,Santa Casa de Misericórdia de Diadema,-23.6803,-46.6093,1,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/813320042
+w816792425,Hospital Luz Butantã,-23.5782,-46.7081,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/816792425
+w827253914,A.C. Camargo,-23.6583,-46.5353,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/827253914
+w828106699,Hospital e Maternidade São Luiz,-23.5907,-46.6736,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/828106699
+w828605118,Hospital São Lucas,-23.686,-46.6267,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/828605118
+w831723066,Hospital Israelita Albert Einstein,-23.5002,-46.858,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/831723066
+w832843045,UPA Doutor Mário Ruivo,-23.9246,-46.4166,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/832843045
+w837675272,Hospital Doutor Adib Jatene,-23.4766,-46.6981,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/837675272
+w846560981,Hospital Saint Patrick Portinari,-23.5084,-46.7512,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/846560981
+w869777503,Hospital Cometa,-23.5173,-46.5771,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/869777503
+w892361733,Pronto Atendimento Luiz Gonzaga da Rocha,-23.6083,-47.0173,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/892361733
+w899150548,Hospital Santa Luzia,-23.6929,-46.3975,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/899150548
+w910154959,Hospital Guarapiranga,-23.7061,-46.7425,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/910154959
+w937881699,,-23.6936,-46.3974,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/937881699
+w938182457,Pronto Socorro Infantil,-23.7137,-46.4206,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/938182457
+w960013795,Albert Einstein Medicina Diagnóstica,-23.5729,-46.6688,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/960013795
+w960605948,Unidade de Pronto Atendimento Reynaldo Gregório,-23.3809,-46.3278,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/960605948
+w964390812,Maternidade Municipal Dalila Ferreira Barbosa,-23.3924,-46.3149,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/964390812
+w964684237,Instituto do Coração,-23.5569,-46.668,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/964684237
+w966611970,Pronto Socorro Doutor Álvaro Fernandes,-23.7446,-46.7996,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/966611970
+w966760845,Hospital Geral de Itapecerica da Serra,-23.7005,-46.848,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/966760845
+w974088795,AMAE Campo LImpo,-23.6141,-46.7249,0,0,0,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/974088795
+w992025208,Pronto Socorro Vila Dirce,-23.5531,-46.8363,1,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/992025208
+w995748036,Pronto Socorro e Maternidade de Taboão da Serra,-23.6286,-46.7932,0,0,1,FL1104332,Flood in Brazil,https://www.openstreetmap.org/way/995748036
 n13208798641,Ancien Hopital de Kyabe,9.4532,18.9389,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/node/13208798641
 w203539271,Hôpital Central de Sarh مستشفى صارح المركزي,9.1388,18.3902,0,0,0,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/203539271
 w241995048,Centre de Santé de Maíngara مركز ماينكرا الصحي,9.1175,18.3919,0,0,1,WF1034539,Forest fires in Chad,https://www.openstreetmap.org/way/241995048

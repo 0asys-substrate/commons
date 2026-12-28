@@ -347,14 +347,14 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 50199,,MEDIUM,35.716,71.7704,89,80,2026-12-27T21:05:21.303Z,https://tasks.hotosm.org/projects/50199
 50265,,MEDIUM,14.6387,-90.0081,24,0,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50265
 50298,,MEDIUM,0.6027,32.4756,100,61,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50298
-50365,Mapa de afectaciones proyecto Chivor II Norte Bacatá,HIGH,5.0213,-74.0645,89,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/50365
+50365,Mapa de afectaciones proyecto Chivor II Norte Bacatá,HIGH,5.0213,-74.0645,89,0,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/50365
 50496,,MEDIUM,6.2214,4.8693,95,43,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50496
 50529,,LOW,21.7103,72.6096,68,2,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50529
 50562,,LOW,16.7451,-92.6075,85,0,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50562
 50694,,MEDIUM,-1.2633,37.0364,91,2,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50694
 50826,,MEDIUM,-29.8048,30.617,100,24,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50826
 50859,,MEDIUM,6.2769,-75.5382,13,0,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/50859
-51024,Kyengera Town Council - Climate Change Mapping.,HIGH,0.267,32.4721,100,37,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/51024
+51024,Kyengera Town Council - Climate Change Mapping.,HIGH,0.267,32.4721,100,37,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/51024
 51223,,LOW,-4.7707,-40.7487,9,0,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/51223
 51288,,MEDIUM,11.9984,8.5127,57,44,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/51288
 51453,,LOW,-33.7644,-61.9588,88,2,2026-12-27T21:09:30.345Z,https://tasks.hotosm.org/projects/51453
@@ -419,7 +419,7 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 53962,,MEDIUM,-7.2659,-77.0733,100,1,2026-12-27T21:13:38.776Z,https://tasks.hotosm.org/projects/53962
 53963,,MEDIUM,-6.8647,-76.689,100,5,2026-12-27T21:13:38.776Z,https://tasks.hotosm.org/projects/53963
 53964,,MEDIUM,-6.4454,-76.6144,100,5,2026-12-27T21:13:38.776Z,https://tasks.hotosm.org/projects/53964
-53965,Mapping the Unmapped: Buildings and roads in 36 Bangsamoro Barangays (2/2),HIGH,6.9387,124.6885,93,90,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/53965
+53965,Mapping the Unmapped: Buildings and roads in 36 Bangsamoro Barangays (2/2),HIGH,6.9387,124.6885,94,90,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/53965
 53966,,MEDIUM,-6.165,-76.8138,100,11,2026-12-27T21:13:38.776Z,https://tasks.hotosm.org/projects/53966
 53967,,MEDIUM,-6.2383,-77.1986,100,4,2026-12-27T21:13:38.776Z,https://tasks.hotosm.org/projects/53967
 53968,,MEDIUM,-6.2782,-77.9217,100,3,2026-12-27T21:13:38.776Z,https://tasks.hotosm.org/projects/53968
@@ -555,97 +555,97 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 57694,,MEDIUM,-2.2108,-77.5673,100,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/57694
 57695,,MEDIUM,-3.9923,-78.7081,100,0,2026-12-27T22:30:43.464Z,https://tasks.hotosm.org/projects/57695
 57696,,MEDIUM,-1.8847,-79.5361,100,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/57696
-57697,,MEDIUM,-2.694,-80.2834,,,,https://tasks.hotosm.org/projects/57697
-57723,,MEDIUM,-1.4023,-76.9922,,,,https://tasks.hotosm.org/projects/57723
-57756,,MEDIUM,-2.1183,-76.8598,,,,https://tasks.hotosm.org/projects/57756
-57757,,MEDIUM,-0.0967,-75.5855,,,,https://tasks.hotosm.org/projects/57757
-57789,,MEDIUM,-0.3994,-76.8851,,,,https://tasks.hotosm.org/projects/57789
-57822,,MEDIUM,-0.117,-76.8177,,,,https://tasks.hotosm.org/projects/57822
-57855,,MEDIUM,12.1065,8.2364,,,,https://tasks.hotosm.org/projects/57855
-57856,,MEDIUM,11.8003,8.2299,,,,https://tasks.hotosm.org/projects/57856
-57987,"Missing Maps: Residential Areas in Kano, Nigeria (1)",HIGH,12.1065,8.2364,74,72,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57987
-58054,,MEDIUM,12.1046,8.8019,,,,https://tasks.hotosm.org/projects/58054
+57697,,MEDIUM,-2.694,-80.2834,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57697
+57723,,MEDIUM,-1.4023,-76.9922,100,40,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57723
+57756,,MEDIUM,-2.1183,-76.8598,100,21,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57756
+57757,,MEDIUM,-0.0967,-75.5855,100,23,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57757
+57789,,MEDIUM,-0.3994,-76.8851,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57789
+57822,,MEDIUM,-0.117,-76.8177,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57822
+57855,,MEDIUM,12.1065,8.2364,92,92,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57855
+57856,,MEDIUM,11.8003,8.2299,23,23,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/57856
+57987,"Missing Maps: Residential Areas in Kano, Nigeria (1)",HIGH,12.1065,8.2364,80,76,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/57987
+58054,,MEDIUM,12.1046,8.8019,55,28,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58054
 58086,,MEDIUM,-0.4736,-76.9781,100,1,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58086
-58119,,MEDIUM,14.8192,-89.3724,,,,https://tasks.hotosm.org/projects/58119
+58119,,MEDIUM,14.8192,-89.3724,100,10,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58119
 58120,,MEDIUM,15.2397,-91.8443,100,63,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58120
-58157,,MEDIUM,15.4137,-89.8218,,,,https://tasks.hotosm.org/projects/58157
-58158,,MEDIUM,15.7892,-89.5994,,,,https://tasks.hotosm.org/projects/58158
-58185,,MEDIUM,14.8057,-90.9523,,,,https://tasks.hotosm.org/projects/58185
+58157,,MEDIUM,15.4137,-89.8218,100,9,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58157
+58158,,MEDIUM,15.7892,-89.5994,100,4,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58158
+58185,,MEDIUM,14.8057,-90.9523,100,3,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58185
 58187,,MEDIUM,14.4722,-90.8995,95,3,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58187
-58219,,MEDIUM,14.4464,-90.5766,,,,https://tasks.hotosm.org/projects/58219
+58219,,MEDIUM,14.4464,-90.5766,83,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58219
 58221,,MEDIUM,14.7925,-91.5459,100,2,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58221
-58350,,MEDIUM,16.6459,-92.2643,,,,https://tasks.hotosm.org/projects/58350
-58351,,MEDIUM,16.9293,-92.58,,,,https://tasks.hotosm.org/projects/58351
-58383,,MEDIUM,15.7283,-89.5852,,,,https://tasks.hotosm.org/projects/58383
+58350,,MEDIUM,16.6459,-92.2643,100,1,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58350
+58351,,MEDIUM,16.9293,-92.58,100,1,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58351
+58383,,MEDIUM,15.7283,-89.5852,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58383
 58384,,MEDIUM,14.7403,-91.5577,100,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58384
 58385,,MEDIUM,14.3893,-90.5949,100,1,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58385
 58386,,MEDIUM,14.4986,-90.8842,100,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58386
-58416,,MEDIUM,20.3448,-98.2168,,,,https://tasks.hotosm.org/projects/58416
-58417,,MEDIUM,20.4908,-98.0756,,,,https://tasks.hotosm.org/projects/58417
-58581,,MEDIUM,-15.2553,39.2503,,,,https://tasks.hotosm.org/projects/58581
+58416,,MEDIUM,20.3448,-98.2168,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58416
+58417,,MEDIUM,20.4908,-98.0756,100,45,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58417
+58581,,MEDIUM,-15.2553,39.2503,61,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58581
 58614,,MEDIUM,20.1537,-98.0534,100,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58614
-58647,,MEDIUM,20.4872,-98.0749,,,,https://tasks.hotosm.org/projects/58647
-58680,,MEDIUM,20.3148,-97.9141,,,,https://tasks.hotosm.org/projects/58680
-58779,,MEDIUM,-26.8133,32.8562,,,,https://tasks.hotosm.org/projects/58779
+58647,,MEDIUM,20.4872,-98.0749,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58647
+58680,,MEDIUM,20.3148,-97.9141,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58680
+58779,,MEDIUM,-26.8133,32.8562,100,10,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/58779
 58878,,MEDIUM,34.1227,73.2529,21,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58878
 58911,,MEDIUM,-2.6311,-78.0706,100,1,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/58911
-59010,,MEDIUM,17.903,-93.2065,,,,https://tasks.hotosm.org/projects/59010
-59011,,MEDIUM,17.4327,-93.4022,,,,https://tasks.hotosm.org/projects/59011
-59043,,MEDIUM,17.3008,-92.9943,,,,https://tasks.hotosm.org/projects/59043
-59044,,MEDIUM,33.2728,35.2845,,,,https://tasks.hotosm.org/projects/59044
-59076,,MEDIUM,33.2642,35.4712,,,,https://tasks.hotosm.org/projects/59076
-59077,,MEDIUM,17.3134,-93.0802,,,,https://tasks.hotosm.org/projects/59077
-59142,,MEDIUM,17.3699,-92.9953,,,,https://tasks.hotosm.org/projects/59142
-59175,,MEDIUM,17.5549,-93.277,,,,https://tasks.hotosm.org/projects/59175
-59208,,MEDIUM,17.7533,-93.2453,,,,https://tasks.hotosm.org/projects/59208
-59209,,MEDIUM,8.6382,-80.2154,,,,https://tasks.hotosm.org/projects/59209
-59210,,MEDIUM,8.8467,-80.2543,,,,https://tasks.hotosm.org/projects/59210
-59241,,MEDIUM,17.4897,-93.0057,,,,https://tasks.hotosm.org/projects/59241
-59274,,MEDIUM,-23.4098,44.479,,,,https://tasks.hotosm.org/projects/59274
-59373,,MEDIUM,17.4232,-93.1042,,,,https://tasks.hotosm.org/projects/59373
-59374,,MEDIUM,17.3956,-92.8453,,,,https://tasks.hotosm.org/projects/59374
-59406,,MEDIUM,17.5011,-93.245,,,,https://tasks.hotosm.org/projects/59406
-59439,,MEDIUM,20.8818,-98.9595,,,,https://tasks.hotosm.org/projects/59439
-59472,,MEDIUM,20.6355,-98.6138,,,,https://tasks.hotosm.org/projects/59472
-59473,,MEDIUM,21.0336,-98.2533,,,,https://tasks.hotosm.org/projects/59473
-59474,,MEDIUM,20.7773,-98.5546,,,,https://tasks.hotosm.org/projects/59474
-59475,,MEDIUM,21.0311,-98.6531,,,,https://tasks.hotosm.org/projects/59475
-59476,,MEDIUM,5.393,-76.5336,,,,https://tasks.hotosm.org/projects/59476
-59505,,MEDIUM,17.2099,-93.0512,,,,https://tasks.hotosm.org/projects/59505
-59604,,MEDIUM,6.3912,-76.9882,,,,https://tasks.hotosm.org/projects/59604
-59637,,MEDIUM,-4.6072,-78.8447,,,,https://tasks.hotosm.org/projects/59637
-59638,,MEDIUM,1.6294,-72.3948,,,,https://tasks.hotosm.org/projects/59638
-59639,,MEDIUM,1.3299,-75.427,,,,https://tasks.hotosm.org/projects/59639
+59010,,MEDIUM,17.903,-93.2065,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59010
+59011,,MEDIUM,17.4327,-93.4022,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59011
+59043,,MEDIUM,17.3008,-92.9943,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59043
+59044,,MEDIUM,33.2728,35.2845,92,9,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59044
+59076,,MEDIUM,33.2642,35.4712,69,15,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59076
+59077,,MEDIUM,17.3134,-93.0802,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59077
+59142,,MEDIUM,17.3699,-92.9953,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59142
+59175,,MEDIUM,17.5549,-93.277,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59175
+59208,,MEDIUM,17.7533,-93.2453,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59208
+59209,,MEDIUM,8.6382,-80.2154,100,2,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59209
+59210,,MEDIUM,8.8467,-80.2543,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59210
+59241,,MEDIUM,17.4897,-93.0057,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59241
+59274,,MEDIUM,-23.4098,44.479,100,54,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59274
+59373,,MEDIUM,17.4232,-93.1042,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59373
+59374,,MEDIUM,17.3956,-92.8453,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59374
+59406,,MEDIUM,17.5011,-93.245,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59406
+59439,,MEDIUM,20.8818,-98.9595,100,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/59439
+59472,,MEDIUM,20.6355,-98.6138,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59472
+59473,,MEDIUM,21.0336,-98.2533,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59473
+59474,,MEDIUM,20.7773,-98.5546,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59474
+59475,,MEDIUM,21.0311,-98.6531,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59475
+59476,,MEDIUM,5.393,-76.5336,100,2,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59476
+59505,,MEDIUM,17.2099,-93.0512,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59505
+59604,,MEDIUM,6.3912,-76.9882,100,1,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59604
+59637,,MEDIUM,-4.6072,-78.8447,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59637
+59638,,MEDIUM,1.6294,-72.3948,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59638
+59639,,MEDIUM,1.3299,-75.427,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59639
 59640,,MEDIUM,1.1807,-75.7786,100,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/59640
-59670,,MEDIUM,17.4599,-92.2726,,,,https://tasks.hotosm.org/projects/59670
-59671,,MEDIUM,8.7049,-80.5708,,,,https://tasks.hotosm.org/projects/59671
-59672,,MEDIUM,8.6951,-80.4844,,,,https://tasks.hotosm.org/projects/59672
-59703,,MEDIUM,8.664,-80.4002,,,,https://tasks.hotosm.org/projects/59703
-59736,,MEDIUM,17.2016,-92.8562,,,,https://tasks.hotosm.org/projects/59736
-59737,,MEDIUM,17.1971,-92.9855,,,,https://tasks.hotosm.org/projects/59737
-59769,,MEDIUM,17.1692,-92.7325,,,,https://tasks.hotosm.org/projects/59769
-59835,,MEDIUM,17.2419,-93.1202,,,,https://tasks.hotosm.org/projects/59835
-59868,,MEDIUM,17.2546,-93.0007,,,,https://tasks.hotosm.org/projects/59868
-59901,,MEDIUM,17.2284,-92.9502,,,,https://tasks.hotosm.org/projects/59901
-59902,,MEDIUM,20.8729,-98.2811,,,,https://tasks.hotosm.org/projects/59902
-59903,,MEDIUM,20.9127,-98.3772,,,,https://tasks.hotosm.org/projects/59903
-59934,,MEDIUM,17.0922,-92.1208,,,,https://tasks.hotosm.org/projects/59934
-59935,,MEDIUM,17.2944,-92.5857,,,,https://tasks.hotosm.org/projects/59935
-59936,,MEDIUM,17.0445,-92.3428,,,,https://tasks.hotosm.org/projects/59936
-59967,,MEDIUM,8.5259,-80.3801,,,,https://tasks.hotosm.org/projects/59967
-60000,,MEDIUM,8.5165,-80.6318,,,,https://tasks.hotosm.org/projects/60000
-60001,,MEDIUM,17.3486,-92.4954,,,,https://tasks.hotosm.org/projects/60001
-60033,,MEDIUM,17.1788,-92.3438,,,,https://tasks.hotosm.org/projects/60033
-60066,,MEDIUM,20.5894,-100.381,,,,https://tasks.hotosm.org/projects/60066
-60099,,MEDIUM,20.5915,-100.3714,,,,https://tasks.hotosm.org/projects/60099
-60100,,MEDIUM,20.5993,-100.3526,,,,https://tasks.hotosm.org/projects/60100
-60198,,MEDIUM,-18.5311,32.134,,,,https://tasks.hotosm.org/projects/60198
-60231,,MEDIUM,20.9664,-97.6938,,,,https://tasks.hotosm.org/projects/60231
-60232,,MEDIUM,21.7529,-98.4218,,,,https://tasks.hotosm.org/projects/60232
-60264,,MEDIUM,20.7257,-98.3182,,,,https://tasks.hotosm.org/projects/60264
-60297,,MEDIUM,8.3544,-80.577,,,,https://tasks.hotosm.org/projects/60297
-60330,,MEDIUM,8.4152,-80.6064,,,,https://tasks.hotosm.org/projects/60330
-60396,,MEDIUM,20.5571,-97.881,,,,https://tasks.hotosm.org/projects/60396
+59670,,MEDIUM,17.4599,-92.2726,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59670
+59671,,MEDIUM,8.7049,-80.5708,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59671
+59672,,MEDIUM,8.6951,-80.4844,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59672
+59703,,MEDIUM,8.664,-80.4002,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59703
+59736,,MEDIUM,17.2016,-92.8562,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59736
+59737,,MEDIUM,17.1971,-92.9855,100,5,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59737
+59769,,MEDIUM,17.1692,-92.7325,100,1,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59769
+59835,,MEDIUM,17.2419,-93.1202,100,5,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59835
+59868,,MEDIUM,17.2546,-93.0007,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59868
+59901,,MEDIUM,17.2284,-92.9502,100,1,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59901
+59902,,MEDIUM,20.8729,-98.2811,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59902
+59903,,MEDIUM,20.9127,-98.3772,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59903
+59934,,MEDIUM,17.0922,-92.1208,100,2,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59934
+59935,,MEDIUM,17.2944,-92.5857,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59935
+59936,,MEDIUM,17.0445,-92.3428,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59936
+59967,,MEDIUM,8.5259,-80.3801,100,100,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/59967
+60000,,MEDIUM,8.5165,-80.6318,100,11,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60000
+60001,,MEDIUM,17.3486,-92.4954,100,4,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60001
+60033,,MEDIUM,17.1788,-92.3438,100,24,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60033
+60066,,MEDIUM,20.5894,-100.381,100,11,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60066
+60099,,MEDIUM,20.5915,-100.3714,98,33,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60099
+60100,,MEDIUM,20.5993,-100.3526,100,19,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60100
+60198,,MEDIUM,-18.5311,32.134,100,100,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60198
+60231,,MEDIUM,20.9664,-97.6938,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60231
+60232,,MEDIUM,21.7529,-98.4218,100,1,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60232
+60264,,MEDIUM,20.7257,-98.3182,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60264
+60297,,MEDIUM,8.3544,-80.577,100,100,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60297
+60330,,MEDIUM,8.4152,-80.6064,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60330
+60396,,MEDIUM,20.5571,-97.881,100,0,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/60396
 60429,,MEDIUM,8.4828,-80.2239,,,,https://tasks.hotosm.org/projects/60429
 60462,,MEDIUM,8.5168,-80.373,,,,https://tasks.hotosm.org/projects/60462
 60528,,MEDIUM,8.4796,-81.513,,,,https://tasks.hotosm.org/projects/60528
@@ -682,11 +682,11 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 61821,,LOW,-20.1552,47.5595,,,,https://tasks.hotosm.org/projects/61821
 61822,,LOW,-20.3635,47.5594,,,,https://tasks.hotosm.org/projects/61822
 61881,,MEDIUM,-25.5811,32.6515,,,,https://tasks.hotosm.org/projects/61881
-62013,"Missing Maps: Waterways in Betioky Atsimo, Madagascar (1)",HIGH,-23.4098,44.479,81,20,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/62013
-62112,"Missing Maps: Roads in Ampanihy Ouest, Madagascar (1)",HIGH,-24.2377,44.1254,48,0,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/62112
+62013,"Missing Maps: Waterways in Betioky Atsimo, Madagascar (1)",HIGH,-23.4098,44.479,81,20,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/62013
+62112,"Missing Maps: Roads in Ampanihy Ouest, Madagascar (1)",HIGH,-24.2377,44.1254,52,0,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/62112
 62310,,MEDIUM,36.6753,72.9528,75,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/62310
 62343,,MEDIUM,36.2678,72.2379,35,5,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/62343
-62541,Mapping for Sudan : Khartoum 1,HIGH,15.5849,32.435,94,82,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/62541
+62541,Mapping for Sudan : Khartoum 1,HIGH,15.5849,32.435,94,83,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/62541
 62706,,MEDIUM,0.3331,32.7856,,,,https://tasks.hotosm.org/projects/62706
 62805,,MEDIUM,4.8533,31.5981,97,0,2026-12-27T17:20:51.332Z,https://tasks.hotosm.org/projects/62805
 62937,,MEDIUM,14.9843,-16.7337,,,,https://tasks.hotosm.org/projects/62937
@@ -777,7 +777,7 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 65281,,LOW,-8.515,29.0043,,,,https://tasks.hotosm.org/projects/65281
 65544,,MEDIUM,49.0696,-122.3507,,,,https://tasks.hotosm.org/projects/65544
 65610,,MEDIUM,11.8775,13.1283,,,,https://tasks.hotosm.org/projects/65610
-65709,,MEDIUM,11.7442,32.6762,,,,https://tasks.hotosm.org/projects/65709
+65709,,MEDIUM,11.7442,32.6762,82,74,2026-12-28T11:21:30.821Z,https://tasks.hotosm.org/projects/65709
 66072,,MEDIUM,11.158,-4.246,100,0,2026-12-27T17:23:01.073Z,https://tasks.hotosm.org/projects/66072
 66106,,MEDIUM,16.3454,95.2669,,,,https://tasks.hotosm.org/projects/66106
 66138,,LOW,15.7026,32.4881,,,,https://tasks.hotosm.org/projects/66138
@@ -792,17 +792,17 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 66534,,LOW,0.4499,33.2299,,,,https://tasks.hotosm.org/projects/66534
 66600,,MEDIUM,40.7407,31.6017,,,,https://tasks.hotosm.org/projects/66600
 66798,,MEDIUM,1.3625,32.3467,,,,https://tasks.hotosm.org/projects/66798
-67260,Respuesta al terremoto de Colombia de 2026: Pereira - Risaralda (14),URGENT,4.8114,-75.6955,99,46,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/67260
+67260,Respuesta al terremoto de Colombia de 2026: Pereira - Risaralda (14),URGENT,4.8114,-75.6955,100,47,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/67260
 67326,,MEDIUM,7.9506,-11.7588,,,,https://tasks.hotosm.org/projects/67326
 67458,,MEDIUM,-4.5953,-42.795,,,,https://tasks.hotosm.org/projects/67458
 67459,,MEDIUM,-7.7989,-42.0214,,,,https://tasks.hotosm.org/projects/67459
 67460,,MEDIUM,-6.3703,-42.7878,,,,https://tasks.hotosm.org/projects/67460
 67461,,MEDIUM,-4.5227,-41.901,,,,https://tasks.hotosm.org/projects/67461
-67491,Mapping for Sudan : Khartoum Locality 9,HIGH,15.4948,32.5891,92,29,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/67491
+67491,Mapping for Sudan : Khartoum Locality 9,HIGH,15.4948,32.5891,94,29,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/67491
 67524,,MEDIUM,8.2986,27.9694,79,3,2026-12-27T17:23:01.073Z,https://tasks.hotosm.org/projects/67524
 67755,,MEDIUM,11.8924,13.1882,98,49,2026-12-27T17:23:01.073Z,https://tasks.hotosm.org/projects/67755
 67986,,LOW,15.7989,-16.4766,,,,https://tasks.hotosm.org/projects/67986
-68118,Mapping for Climate Resilience BZLSE - Chimanimani Zimbabwe,HIGH,-19.7838,32.7215,100,7,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/68118
+68118,Mapping for Climate Resilience BZLSE - Chimanimani Zimbabwe,HIGH,-19.7838,32.7215,100,7,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/68118
 68250,,MEDIUM,-32.9373,-60.7189,,,,https://tasks.hotosm.org/projects/68250
 68316,,LOW,-15.2117,28.6321,,,,https://tasks.hotosm.org/projects/68316
 68382,,MEDIUM,0.8395,32.4944,,,,https://tasks.hotosm.org/projects/68382
@@ -815,7 +815,7 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 69075,,MEDIUM,20.4604,95.0095,,,,https://tasks.hotosm.org/projects/69075
 69108,,MEDIUM,-2.171,30.2001,,,,https://tasks.hotosm.org/projects/69108
 69207,,MEDIUM,4.9996,7.8903,,,,https://tasks.hotosm.org/projects/69207
-69372,"Missing Maps: Buildings in Borno, Nigeria (2)",HIGH,11.828,12.9174,92,66,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/69372
+69372,"Missing Maps: Buildings in Borno, Nigeria (2)",HIGH,11.828,12.9174,93,67,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/69372
 69504,,MEDIUM,-21.5436,47.4966,,,,https://tasks.hotosm.org/projects/69504
 69537,,MEDIUM,40.988,29.0275,,,,https://tasks.hotosm.org/projects/69537
 69603,,LOW,9.7876,118.7352,,,,https://tasks.hotosm.org/projects/69603
@@ -825,8 +825,8 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 69834,,MEDIUM,23.7861,90.4121,,,,https://tasks.hotosm.org/projects/69834
 69868,,MEDIUM,-10.6844,35.6747,,,,https://tasks.hotosm.org/projects/69868
 69900,,MEDIUM,52.0805,-101.2533,,,,https://tasks.hotosm.org/projects/69900
-69934,Respuesta al terremoto de Colombia de 2026: Pereira Comfamiliar - Risaralda (19),URGENT,4.8068,-75.6798,100,12,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/69934
-69966,Respuesta al terremoto de Colombia de 2026: Pereira Zona Cuba - Risaralda (18),URGENT,4.8014,-75.7392,98,17,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/69966
+69934,Respuesta al terremoto de Colombia de 2026: Pereira Comfamiliar - Risaralda (19),URGENT,4.8068,-75.6798,100,12,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/69934
+69966,Respuesta al terremoto de Colombia de 2026: Pereira Zona Cuba - Risaralda (18),URGENT,4.8014,-75.7392,100,17,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/69966
 69999,,LOW,-6.8164,37.6416,,,,https://tasks.hotosm.org/projects/69999
 70098,,LOW,10.9919,0.416,,,,https://tasks.hotosm.org/projects/70098
 70197,,MEDIUM,18.0853,95.178,,,,https://tasks.hotosm.org/projects/70197
@@ -845,7 +845,7 @@ id,name,priority,latitude,longitude,percent_mapped,percent_validated,checked,pag
 70560,,MEDIUM,6.9034,10.584,4,0,2026-12-27T17:23:01.073Z,https://tasks.hotosm.org/projects/70560
 70824,,MEDIUM,-8.0328,31.6425,,,,https://tasks.hotosm.org/projects/70824
 70857,,MEDIUM,0.0577,32.4541,,,,https://tasks.hotosm.org/projects/70857
-70923,"Missing Maps: Roads in Fagnimbogna, Madagascar (3)",HIGH,-21.6394,47.4657,53,2,2026-12-27T23:17:04.042Z,https://tasks.hotosm.org/projects/70923
+70923,"Missing Maps: Roads in Fagnimbogna, Madagascar (3)",HIGH,-21.6394,47.4657,48,2,2026-12-28T17:17:03.095Z,https://tasks.hotosm.org/projects/70923
 70956,,LOW,2.4343,35.9459,,,,https://tasks.hotosm.org/projects/70956
 70957,,LOW,-11.4112,33.9858,,,,https://tasks.hotosm.org/projects/70957
 71154,,LOW,7.651,5.2537,88,72,2026-12-27T17:23:01.073Z,https://tasks.hotosm.org/projects/71154
