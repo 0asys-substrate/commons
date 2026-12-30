@@ -1064,6 +1064,10 @@ w684256913,Centro de Salud San Antonio,6.8428,-72.6946,0,0,0,EQ1584994,Earthquak
 w724397961,coosalud,6.5003,-72.7391,0,0,0,EQ1584994,Earthquake in Colombia,https://www.openstreetmap.org/way/724397961
 w893187231,Clinica Santa Cruz de la Loma,6.5526,-73.135,0,0,0,EQ1584994,Earthquake in Colombia,https://www.openstreetmap.org/way/893187231
 w947538797,Centro de Salud la Rioja,6.9977,-73.0553,0,0,1,EQ1584994,Earthquake in Colombia,https://www.openstreetmap.org/way/947538797
+w1396840554,Siargao Island Medical Center,9.7587,126.0574,0,1,1,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/1396840554
+w1539756125,Madrid District Hospital,9.2658,125.9619,0,0,0,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/1539756125
+w455050285,Adela Serra Ty Memorial Medical Center,9.0687,126.1903,1,0,0,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/455050285
+w782857476,Cortes Municipal Hospital,9.2549,126.1723,0,0,0,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/782857476
 n14127584971,hospital viejo Delfina Torres de Concha,0.9766,-79.6541,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14127584971
 n14138506837,centro de salud,0.5016,-79.4304,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14138506837
 n14277997501,Solca Esmeraldas,0.9258,-79.6604,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14277997501
@@ -1717,3 +1721,7 @@ n7910211709,General Hospital Ribah,11.4019,5.4702,0,0,0,WF1034780,Forest fires i
 n7923035764,Nasara Medical Clinic,11.3967,5.4839,0,0,0,WF1034780,Forest fires in Nigeria,https://www.openstreetmap.org/node/7923035764
 w847723876,General Hospital Wasagu,11.3667,5.8067,0,0,0,WF1034780,Forest fires in Nigeria,https://www.openstreetmap.org/way/847723876
 w847731489,General Hospital Bena,11.2965,5.9399,0,0,0,WF1034780,Forest fires in Nigeria,https://www.openstreetmap.org/way/847731489
+n13979015988,Rubkona Military Hospital,9.2858,29.795,0,0,0,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/node/13979015988
+w1019500661,Guit Primary Health Care Centre,9.1583,29.9109,0,0,0,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/way/1019500661
+w1020011567,Rubkona Primary Health Care Centre,9.2905,29.7898,0,0,0,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/way/1020011567
+w255525260,Bentiu State Hospital,9.2536,29.8029,0,0,1,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/way/255525260
