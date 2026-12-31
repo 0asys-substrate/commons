@@ -1068,6 +1068,18 @@ w1396840554,Siargao Island Medical Center,9.7587,126.0574,0,1,1,EQ1585202,Earthq
 w1539756125,Madrid District Hospital,9.2658,125.9619,0,0,0,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/1539756125
 w455050285,Adela Serra Ty Memorial Medical Center,9.0687,126.1903,1,0,0,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/455050285
 w782857476,Cortes Municipal Hospital,9.2549,126.1723,0,0,0,EQ1585202,Earthquake in Philippines,https://www.openstreetmap.org/way/782857476
+n13143853639,Hospital Royal Care,18.3456,-99.5354,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/13143853639
+n2717566231,Issste,18.341,-99.5277,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/2717566231
+n5579177571,Hospital General Dr. Jorge Soberón Acevedo,18.3449,-99.5234,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/5579177571
+n5581796777,UCI ALMATER,18.3461,-99.54,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/5581796777
+n5581807127,San Francisco,18.3455,-99.5396,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/5581807127
+n5737827228,Centro de salud de Quetzalapa,18.3344,-99.1882,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/5737827228
+n5738275888,,18.2967,-99.3304,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/node/5738275888
+w1561098632,CH Iguala de la Independencia,18.3407,-99.5277,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/way/1561098632
+w583523852,Hospital General Jorge Soberón Acevedo,18.3444,-99.5236,0,0,1,EQ1585266,Earthquake in México,https://www.openstreetmap.org/way/583523852
+w583853843,IMSS,18.3472,-99.5312,0,0,1,EQ1585266,Earthquake in México,https://www.openstreetmap.org/way/583853843
+w604781160,,18.3344,-99.1881,0,0,1,EQ1585266,Earthquake in México,https://www.openstreetmap.org/way/604781160
+w924717947,Sanatorio Padre Jesús,18.3433,-99.5387,0,0,0,EQ1585266,Earthquake in México,https://www.openstreetmap.org/way/924717947
 n14127584971,hospital viejo Delfina Torres de Concha,0.9766,-79.6541,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14127584971
 n14138506837,centro de salud,0.5016,-79.4304,0,0,1,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14138506837
 n14277997501,Solca Esmeraldas,0.9258,-79.6604,0,0,0,FL1104167,Flood in Ecuador,https://www.openstreetmap.org/node/14277997501
@@ -1725,3 +1737,5 @@ n13979015988,Rubkona Military Hospital,9.2858,29.795,0,0,0,WF1034793,Forest fire
 w1019500661,Guit Primary Health Care Centre,9.1583,29.9109,0,0,0,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/way/1019500661
 w1020011567,Rubkona Primary Health Care Centre,9.2905,29.7898,0,0,0,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/way/1020011567
 w255525260,Bentiu State Hospital,9.2536,29.8029,0,0,1,WF1034793,Forest fires in South Sudan,https://www.openstreetmap.org/way/255525260
+w1518978969,General Hospital Kontagora,10.4012,5.4705,0,0,0,WF1034806,Forest fires in Nigeria,https://www.openstreetmap.org/way/1518978969
+w1518978969,General Hospital Kontagora,10.4012,5.4705,0,0,0,WF1034812,Forest fires in Nigeria,https://www.openstreetmap.org/way/1518978969
